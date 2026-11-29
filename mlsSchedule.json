@@ -1,166 +1,34 @@
 [ 
   
   {
-    "id": "mls_2026112022",
-    "league": "MLS",
-    "team": "Orlando City",
-    "opponent": "FC Cincinnati",
-    "arena": "Inter&Co Stadium",
-    "city": "Orlando, Florida",
-    "date": "2026-11-20T00:30Z"
-  },
-  
-  {
-    "id": "mls_2026112023",
-    "league": "MLS",
-    "team": "Seattle Sounders",
-    "opponent": "Real Salt Lake",
-    "arena": "Lumen Field",
-    "city": "Seattle, Washington",
-    "date": "2026-11-20T03:00Z"
-  },
-  
-  {
-    "id": "mls_2026112124",
-    "league": "MLS",
-    "team": "New England Revolution",
-    "opponent": "Philadelphia Union",
-    "arena": "Gillette Stadium",
-    "city": "Foxborough, Massachusetts",
-    "date": "2026-11-21T19:00Z"
-  },
-  
-  {
-    "id": "mls_2026112125",
-    "league": "MLS",
-    "team": "FC Dallas",
-    "opponent": "Portland Timbers",
-    "arena": "Toyota Stadium",
-    "city": "Frisco, Texas",
-    "date": "2026-11-21T21:00Z"
-  },
-  
-  {
-    "id": "mls_2026112126",
-    "league": "MLS",
-    "team": "Inter Miami",
-    "opponent": "Columbus Crew",
-    "arena": "Nu Stadium",
-    "city": "Miami, Florida",
-    "date": "2026-11-21T23:00Z"
-  },
-  
-  {
-    "id": "mls_2026112227",
-    "league": "MLS",
-    "team": "Nashville",
-    "opponent": "TBD Away",
-    "arena": "Geodis Park",
-    "city": "Nashville, Tennessee",
-    "date": "2026-11-22T21:00Z"
-  },
-  
-  {
-    "id": "mls_2026112228",
-    "league": "MLS",
-    "team": "Chicago Fire",
-    "opponent": "Charlotte",
-    "arena": "Soldier Field",
-    "city": "Chicago, Illinois",
-    "date": "2026-11-22T23:30Z"
-  },
-  
-  {
-    "id": "mls_2026112329",
-    "league": "MLS",
-    "team": "Vancouver Whitecaps",
-    "opponent": "TBD Away",
-    "arena": "BC Place",
-    "city": "Vancouver, British Columbia",
-    "date": "2026-11-23T01:30Z"
-  },
-  
-  {
-    "id": "mls_2026112430",
-    "league": "MLS",
-    "team": "St. Louis City",
-    "opponent": "Los Angeles FC",
-    "arena": "Energizer Park",
-    "city": "St. Louis, Missouri",
-    "date": "2026-11-24T01:00Z"
-  },
-  
-  {
-    "id": "mls_2026112531",
-    "league": "MLS",
-    "team": "San Jose Earthquakes",
-    "opponent": "Houston Dynamo",
-    "arena": "PayPal Park",
-    "city": "San Jose, California",
-    "date": "2026-11-25T03:00Z"
-  },
-  
-  {
-    "id": "mls_2026112832",
-    "league": "MLS",
-    "team": "Columbus Crew",
-    "opponent": "Inter Miami",
-    "arena": "ScottsMiracle-Gro Field",
-    "city": "Columbus, Ohio",
-    "date": "2026-11-28T01:00Z"
-  },
-  
+  "id": "mls_2026120301",
+  "league": "MLS",
+  "team": "New England Revolution",
+  "opponent": "Philadelphia Union",
+  "arena": "Gillette Stadium",
+  "city": "Foxborough, Massachusetts",
+  "date": "2026-12-03T00:00Z"
+},
 
-  {
-    "id": "mls_2026112833",
-    "league": "MLS",
-    "team": "Charlotte",
-    "opponent": "Chicago Fire",
-    "arena": "Bank of America Stadium",
-    "city": "Charlotte, North Carolina",
-    "date": "2026-11-28T17:30Z"
-  },
-  
-  {
-    "id": "mls_2026112834",
-    "league": "MLS",
-    "team": "Houston Dynamo",
-    "opponent": "San Jose Earthquakes",
-    "arena": "Shell Energy Stadium",
-    "city": "Houston, Texas",
-    "date": "2026-11-28T19:30Z"
-  },
-  
-  {
-    "id": "mls_2026112835",
-    "league": "MLS",
-    "team": "Philadelphia Union",
-    "opponent": "New England Revolution",
-    "arena": "Subaru Park",
-    "city": "Chester, Pennsylvania",
-    "date": "2026-11-28T21:30Z"
-  },
-  
-  
-  {
-    "id": "mls_2026112936",
-    "league": "MLS",
-    "team": "Los Angeles FC",
-    "opponent": "St. Louis City",
-    "arena": "BMO Stadium",
-    "city": "Los Angeles, California",
-    "date": "2026-11-29T01:30Z"
-  },
-  
-  {
-    "id": "mls_2026112937",
-    "league": "MLS",
-    "team": "Portland Timbers",
-    "opponent": "FC Dallas",
-    "arena": "Providence Park",
-    "city": "Portland, Oregon",
-    "date": "2026-11-29T03:30Z"
-  } 
+{
+  "id": "mls_2026120306",
+  "league": "MLS",
+  "team": "St. Louis City",
+  "opponent": "Los Angeles FC",
+  "arena": "Energizer Park",
+  "city": "St. Louis, Missouri",
+  "date": "2026-12-03T01:00Z"
+},
+
+{
+  "id": "mls_2026120308",
+  "league": "MLS",
+  "team": "San Jose Earthquakes",
+  "opponent": "Houston Dynamo",
+  "arena": "PayPal Park",
+  "city": "San Jose, California",
+  "date": "2026-12-03T03:00Z"
+}
   
 
 ]
