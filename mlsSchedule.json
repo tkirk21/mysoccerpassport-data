@@ -1,33 +1,43 @@
 [ 
   
   {
-  "id": "mls_2026120301",
+  "id": "mls_2026120604",
   "league": "MLS",
   "team": "New England Revolution",
-  "opponent": "Philadelphia Union",
+  "opponent": "Columbus Crew",
   "arena": "Gillette Stadium",
   "city": "Foxborough, Massachusetts",
-  "date": "2026-12-03T00:00Z"
+  "date": "2026-12-06T00:30Z"
 },
 
 {
-  "id": "mls_2026120306",
+  "id": "mls_2026120605",
   "league": "MLS",
-  "team": "St. Louis City",
-  "opponent": "Los Angeles FC",
-  "arena": "Energizer Park",
-  "city": "St. Louis, Missouri",
-  "date": "2026-12-03T01:00Z"
+  "team": "Charlotte",
+  "opponent": "FC Cincinnati",
+  "arena": "Bank of America Stadium",
+  "city": "Charlotte, North Carolina",
+  "date": "2026-12-06T17:00Z"
 },
 
 {
-  "id": "mls_2026120308",
+  "id": "mls_2026120606",
   "league": "MLS",
-  "team": "San Jose Earthquakes",
-  "opponent": "Houston Dynamo",
-  "arena": "PayPal Park",
-  "city": "San Jose, California",
-  "date": "2026-12-03T03:00Z"
+  "team": "FC Dallas",
+  "opponent": "St. Louis City",
+  "arena": "Toyota Stadium",
+  "city": "Frisco, Texas",
+  "date": "2026-12-06T20:30Z"
+},
+
+{
+  "id": "mls_2026120607",
+  "league": "MLS",
+  "team": "Vancouver Whitecaps",
+  "opponent": "San Jose Earthquakes",
+  "arena": "BC Place",
+  "city": "Vancouver, British Columbia",
+  "date": "2026-12-06T23:30Z"
 }
   
 
