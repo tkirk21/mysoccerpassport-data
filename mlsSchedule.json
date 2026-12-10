@@ -1,43 +1,23 @@
 [ 
   
   {
-  "id": "mls_2026120604",
+  "id": "mls_2026121208",
   "league": "MLS",
   "team": "New England Revolution",
-  "opponent": "Columbus Crew",
+  "opponent": "Charlotte",
   "arena": "Gillette Stadium",
   "city": "Foxborough, Massachusetts",
-  "date": "2026-12-06T00:30Z"
+  "date": "2026-12-12T23:30Z"
 },
 
 {
-  "id": "mls_2026120605",
-  "league": "MLS",
-  "team": "Charlotte",
-  "opponent": "FC Cincinnati",
-  "arena": "Bank of America Stadium",
-  "city": "Charlotte, North Carolina",
-  "date": "2026-12-06T17:00Z"
-},
-
-{
-  "id": "mls_2026120606",
-  "league": "MLS",
-  "team": "FC Dallas",
-  "opponent": "St. Louis City",
-  "arena": "Toyota Stadium",
-  "city": "Frisco, Texas",
-  "date": "2026-12-06T20:30Z"
-},
-
-{
-  "id": "mls_2026120607",
+  "id": "mls_2026121309",
   "league": "MLS",
   "team": "Vancouver Whitecaps",
-  "opponent": "San Jose Earthquakes",
+  "opponent": "St. Louis City",
   "arena": "BC Place",
   "city": "Vancouver, British Columbia",
-  "date": "2026-12-06T23:30Z"
+  "date": "2026-12-13T02:00Z"
 }
   
 
