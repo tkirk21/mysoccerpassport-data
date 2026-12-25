@@ -1436,5 +1436,2214 @@
   "arena": "Pallet-Track Bescot Stadium",
   "city": "Walsall, England",
   "date": "2027-01-30T15:00Z"
+},
+  {
+  "id": "EFL2_2027020201",
+  "league": "EFL2",
+  "team": "Rotherham United",
+  "opponent": "Crawley Town",
+  "arena": "AESSEAL New York Stadium",
+  "city": "Rotherham, England",
+  "date": "2027-02-02T19:45Z"
+},
+
+{
+  "id": "EFL2_2027020202",
+  "league": "EFL2",
+  "team": "Walsall",
+  "opponent": "Barnet",
+  "arena": "Pallet-Track Bescot Stadium",
+  "city": "Walsall, England",
+  "date": "2027-02-02T19:45Z"
+},
+
+{
+  "id": "EFL2_2027020603",
+  "league": "EFL2",
+  "team": "Crewe Alexandra",
+  "opponent": "Port Vale",
+  "arena": "Mornflake Stadium",
+  "city": "Crewe, England",
+  "date": "2027-02-06T12:30Z"
+},
+
+{
+  "id": "EFL2_2027020604",
+  "league": "EFL2",
+  "team": "Tranmere Rovers",
+  "opponent": "Newport County",
+  "arena": "Prenton Park",
+  "city": "Birkenhead, England",
+  "date": "2027-02-06T12:30Z"
+},
+
+{
+  "id": "EFL2_2027020605",
+  "league": "EFL2",
+  "team": "Accrington Stanley",
+  "opponent": "Walsall",
+  "arena": "Crown Ground",
+  "city": "Accrington, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "EFL2_2027020606",
+  "league": "EFL2",
+  "team": "Bristol Rovers",
+  "opponent": "Crawley Town",
+  "arena": "Memorial Stadium",
+  "city": "Bristol, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "EFL2_2027020607",
+  "league": "EFL2",
+  "team": "Cheltenham Town",
+  "opponent": "Barnet",
+  "arena": "EV Charger Points Stadium",
+  "city": "Cheltenham, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "EFL2_2027020608",
+  "league": "EFL2",
+  "team": "Chesterfield",
+  "opponent": "Rotherham United",
+  "arena": "SMH Group Stadium",
+  "city": "Chesterfield, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "EFL2_2027020609",
+  "league": "EFL2",
+  "team": "Exeter City",
+  "opponent": "York City",
+  "arena": "St James Park",
+  "city": "Exeter, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "EFL2_2027020610",
+  "league": "EFL2",
+  "team": "Fleetwood Town",
+  "opponent": "Grimsby Town",
+  "arena": "Highbury Stadium",
+  "city": "Fleetwood, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "EFL2_2027020611",
+  "league": "EFL2",
+  "team": "Northampton Town",
+  "opponent": "Gillingham",
+  "arena": "Sixfields Stadium",
+  "city": "Northampton, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "EFL2_2027020612",
+  "league": "EFL2",
+  "team": "Rochdale",
+  "opponent": "Colchester United",
+  "arena": "Spotland Stadium",
+  "city": "Rochdale, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "EFL2_2027020613",
+  "league": "EFL2",
+  "team": "Salford City",
+  "opponent": "Shrewsbury Town",
+  "arena": "AIG Stadium",
+  "city": "Salford, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "EFL2_2027020614",
+  "league": "EFL2",
+  "team": "Swindon Town",
+  "opponent": "Oldham Athletic",
+  "arena": "Nigel Eady County Ground",
+  "city": "Swindon, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "EFL2_2027020915",
+  "league": "EFL2",
+  "team": "Barnet",
+  "opponent": "Exeter City",
+  "arena": "The Hive",
+  "city": "London, England",
+  "date": "2027-02-09T19:45Z"
+},
+
+{
+  "id": "EFL2_2027020916",
+  "league": "EFL2",
+  "team": "Colchester United",
+  "opponent": "Bristol Rovers",
+  "arena": "JobServe Community Stadium",
+  "city": "Colchester, England",
+  "date": "2027-02-09T19:45Z"
+},
+
+{
+  "id": "EFL2_2027020917",
+  "league": "EFL2",
+  "team": "Crawley Town",
+  "opponent": "Northampton Town",
+  "arena": "Broadfield Stadium",
+  "city": "Crawley, England",
+  "date": "2027-02-09T19:45Z"
+},
+
+{
+  "id": "EFL2_2027020918",
+  "league": "EFL2",
+  "team": "Gillingham",
+  "opponent": "Chesterfield",
+  "arena": " MEMS Priestfield Stadium",
+  "city": "Gillingham, England",
+  "date": "2027-02-09T19:45Z"
+},
+
+{
+  "id": "EFL2_2027020919",
+  "league": "EFL2",
+  "team": "Grimsby Town",
+  "opponent": "Accrington Stanley",
+  "arena": "Blundell Park",
+  "city": "Cleethorpes, England",
+  "date": "2027-02-09T19:45Z"
+},
+
+{
+  "id": "EFL2_2027020920",
+  "league": "EFL2",
+  "team": "Newport County",
+  "opponent": "Salford City",
+  "arena": "Rodney Parade",
+  "city": "Newport, Wales",
+  "date": "2027-02-09T19:45Z"
+},
+
+{
+  "id": "EFL2_2027020921",
+  "league": "EFL2",
+  "team": "Oldham Athletic",
+  "opponent": "Fleetwood Town",
+  "arena": "Boundary Park",
+  "city": "Oldham, England",
+  "date": "2027-02-09T19:45Z"
+},
+
+{
+  "id": "EFL2_2027020922",
+  "league": "EFL2",
+  "team": "Port Vale",
+  "opponent": "Swindon Town",
+  "arena": "Vale Park",
+  "city": "Stoke-On-Trent, England",
+  "date": "2027-02-09T19:45Z"
+},
+
+{
+  "id": "EFL2_2027020923",
+  "league": "EFL2",
+  "team": "Rotherham United",
+  "opponent": "Tranmere Rovers",
+  "arena": "AESSEAL New York Stadium",
+  "city": "Rotherham, England",
+  "date": "2027-02-09T19:45Z"
+},
+
+{
+  "id": "EFL2_2027020924",
+  "league": "EFL2",
+  "team": "Shrewsbury Town",
+  "opponent": "Rochdale",
+  "arena": "The Croud Meadow",
+  "city": "Shrewsbury, England",
+  "date": "2027-02-09T19:45Z"
+},
+
+{
+  "id": "EFL2_2027020925",
+  "league": "EFL2",
+  "team": "York City",
+  "opponent": "Cheltenham Town",
+  "arena": "LNER Community Stadium",
+  "city": "York, England",
+  "date": "2027-02-09T19:45Z"
+},
+
+{
+  "id": "EFL2_2027020926",
+  "league": "EFL2",
+  "team": "Walsall",
+  "opponent": "Crewe Alexandra",
+  "arena": "Pallet-Track Bescot Stadium",
+  "city": "Walsall, England",
+  "date": "2027-02-09T20:00Z"
+},
+
+{
+  "id": "EFL2_2027021327",
+  "league": "EFL2",
+  "team": "Oldham Athletic",
+  "opponent": "Tranmere Rovers",
+  "arena": "Boundary Park",
+  "city": "Oldham, England",
+  "date": "2027-02-13T12:30Z"
+},
+
+{
+  "id": "EFL2_2027021328",
+  "league": "EFL2",
+  "team": "Port Vale",
+  "opponent": "Salford City",
+  "arena": "Vale Park",
+  "city": "Stoke-On-Trent, England",
+  "date": "2027-02-13T12:30Z"
+},
+
+{
+  "id": "EFL2_2027021329",
+  "league": "EFL2",
+  "team": "Barnet",
+  "opponent": "Chesterfield",
+  "arena": "The Hive",
+  "city": "London, England",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "EFL2_2027021330",
+  "league": "EFL2",
+  "team": "Colchester United",
+  "opponent": "Swindon Town",
+  "arena": "JobServe Community Stadium",
+  "city": "Colchester, England",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "EFL2_2027021331",
+  "league": "EFL2",
+  "team": "Crawley Town",
+  "opponent": "Accrington Stanley",
+  "arena": "Broadfield Stadium",
+  "city": "Crawley, England",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "EFL2_2027021332",
+  "league": "EFL2",
+  "team": "Gillingham",
+  "opponent": "Rochdale",
+  "arena": " MEMS Priestfield Stadium",
+  "city": "Gillingham, England",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "EFL2_2027021333",
+  "league": "EFL2",
+  "team": "Grimsby Town",
+  "opponent": "Cheltenham Town",
+  "arena": "Blundell Park",
+  "city": "Cleethorpes, England",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "EFL2_2027021334",
+  "league": "EFL2",
+  "team": "Newport County",
+  "opponent": "Northampton Town",
+  "arena": "Rodney Parade",
+  "city": "Newport, Wales",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "EFL2_2027021335",
+  "league": "EFL2",
+  "team": "Rotherham United",
+  "opponent": "Bristol Rovers",
+  "arena": "AESSEAL New York Stadium",
+  "city": "Rotherham, England",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "EFL2_2027021336",
+  "league": "EFL2",
+  "team": "Shrewsbury Town",
+  "opponent": "Fleetwood Town",
+  "arena": "The Croud Meadow",
+  "city": "Shrewsbury, England",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "EFL2_2027021337",
+  "league": "EFL2",
+  "team": "Walsall",
+  "opponent": "Exeter City",
+  "arena": "Pallet-Track Bescot Stadium",
+  "city": "Walsall, England",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "EFL2_2027021338",
+  "league": "EFL2",
+  "team": "York City",
+  "opponent": "Crewe Alexandra",
+  "arena": "LNER Community Stadium",
+  "city": "York, England",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "EFL2_2027021639",
+  "league": "EFL2",
+  "team": "Oldham Athletic",
+  "opponent": "Newport County",
+  "arena": "Boundary Park",
+  "city": "Oldham, England",
+  "date": "2027-02-16T19:45Z"
+},
+
+{
+  "id": "EFL2_2027021840",
+  "league": "EFL2",
+  "team": "Rochdale",
+  "opponent": "Walsall",
+  "arena": "Spotland Stadium",
+  "city": "Rochdale, England",
+  "date": "2027-02-18T20:00Z"
+},
+
+{
+  "id": "EFL2_2027022041",
+  "league": "EFL2",
+  "team": "Cheltenham Town",
+  "opponent": "Crawley Town",
+  "arena": "EV Charger Points Stadium",
+  "city": "Cheltenham, England",
+  "date": "2027-02-20T12:30Z"
+},
+
+{
+  "id": "EFL2_2027022042",
+  "league": "EFL2",
+  "team": "Exeter City",
+  "opponent": "Port Vale",
+  "arena": "St James Park",
+  "city": "Exeter, England",
+  "date": "2027-02-20T12:30Z"
+},
+
+{
+  "id": "EFL2_2027022043",
+  "league": "EFL2",
+  "team": "Accrington Stanley",
+  "opponent": "Barnet",
+  "arena": "Crown Ground",
+  "city": "Accrington, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "EFL2_2027022044",
+  "league": "EFL2",
+  "team": "Bristol Rovers",
+  "opponent": "Grimsby Town",
+  "arena": "Memorial Stadium",
+  "city": "Bristol, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "EFL2_2027022045",
+  "league": "EFL2",
+  "team": "Chesterfield",
+  "opponent": "Oldham Athletic",
+  "arena": "SMH Group Stadium",
+  "city": "Chesterfield, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "EFL2_2027022046",
+  "league": "EFL2",
+  "team": "Crewe Alexandra",
+  "opponent": "Colchester United",
+  "arena": "Mornflake Stadium",
+  "city": "Crewe, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "EFL2_2027022047",
+  "league": "EFL2",
+  "team": "Fleetwood Town",
+  "opponent": "Newport County",
+  "arena": "Highbury Stadium",
+  "city": "Fleetwood, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "EFL2_2027022048",
+  "league": "EFL2",
+  "team": "Northampton Town",
+  "opponent": "Shrewsbury Town",
+  "arena": "Sixfields Stadium",
+  "city": "Northampton, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "EFL2_2027022049",
+  "league": "EFL2",
+  "team": "Salford City",
+  "opponent": "Rotherham United",
+  "arena": "AIG Stadium",
+  "city": "Salford, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "EFL2_2027022050",
+  "league": "EFL2",
+  "team": "Swindon Town",
+  "opponent": "York City",
+  "arena": "Nigel Eady County Ground",
+  "city": "Swindon, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "EFL2_2027022051",
+  "league": "EFL2",
+  "team": "Tranmere Rovers",
+  "opponent": "Gillingham",
+  "arena": "Prenton Park",
+  "city": "Birkenhead, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "EFL2_2027022352",
+  "league": "EFL2",
+  "team": "Exeter City",
+  "opponent": "Northampton Town",
+  "arena": "St James Park",
+  "city": "Exeter, England",
+  "date": "2027-02-23T19:45Z"
+},
+
+{
+  "id": "EFL2_2027022753",
+  "league": "EFL2",
+  "team": "Barnet",
+  "opponent": "Walsall",
+  "arena": "The Hive",
+  "city": "London, England",
+  "date": "2027-02-27T12:30Z"
+},
+
+{
+  "id": "EFL2_2027022754",
+  "league": "EFL2",
+  "team": "Gillingham",
+  "opponent": "Colchester United",
+  "arena": " MEMS Priestfield Stadium",
+  "city": "Gillingham, England",
+  "date": "2027-02-27T12:30Z"
+},
+
+{
+  "id": "EFL2_2027022755",
+  "league": "EFL2",
+  "team": "Accrington Stanley",
+  "opponent": "Port Vale",
+  "arena": "Crown Ground",
+  "city": "Accrington, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "EFL2_2027022756",
+  "league": "EFL2",
+  "team": "Cheltenham Town",
+  "opponent": "Exeter City",
+  "arena": "EV Charger Points Stadium",
+  "city": "Cheltenham, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "EFL2_2027022757",
+  "league": "EFL2",
+  "team": "Chesterfield",
+  "opponent": "Bristol Rovers",
+  "arena": "SMH Group Stadium",
+  "city": "Chesterfield, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "EFL2_2027022758",
+  "league": "EFL2",
+  "team": "Crawley Town",
+  "opponent": "Rotherham United",
+  "arena": "Broadfield Stadium",
+  "city": "Crawley, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "EFL2_2027022759",
+  "league": "EFL2",
+  "team": "Grimsby Town",
+  "opponent": "Swindon Town",
+  "arena": "Blundell Park",
+  "city": "Cleethorpes, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "EFL2_2027022760",
+  "league": "EFL2",
+  "team": "Newport County",
+  "opponent": "Crewe Alexandra",
+  "arena": "Rodney Parade",
+  "city": "Newport, Wales",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "EFL2_2027022761",
+  "league": "EFL2",
+  "team": "Northampton Town",
+  "opponent": "Salford City",
+  "arena": "Sixfields Stadium",
+  "city": "Northampton, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "EFL2_2027022762",
+  "league": "EFL2",
+  "team": "Oldham Athletic",
+  "opponent": "Shrewsbury Town",
+  "arena": "Boundary Park",
+  "city": "Oldham, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "EFL2_2027022763",
+  "league": "EFL2",
+  "team": "Tranmere Rovers",
+  "opponent": "Fleetwood Town",
+  "arena": "Prenton Park",
+  "city": "Birkenhead, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "EFL2_2027022764",
+  "league": "EFL2",
+  "team": "York City",
+  "opponent": "Rochdale",
+  "arena": "LNER Community Stadium",
+  "city": "York, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "EFL2_2027030201",
+  "league": "EFL2",
+  "team": "Rotherham United",
+  "opponent": "Port Vale",
+  "arena": "AESSEAL New York Stadium",
+  "city": "Rotherham, England",
+  "date": "2027-03-02T19:45Z"
+},
+
+{
+  "id": "EFL2_2027030602",
+  "league": "EFL2",
+  "team": "Bristol Rovers",
+  "opponent": "York City",
+  "arena": "Memorial Stadium",
+  "city": "Bristol, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFL2_2027030603",
+  "league": "EFL2",
+  "team": "Colchester United",
+  "opponent": "Accrington Stanley",
+  "arena": "JobServe Community Stadium",
+  "city": "Colchester, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFL2_2027030604",
+  "league": "EFL2",
+  "team": "Crewe Alexandra",
+  "opponent": "Crawley Town",
+  "arena": "Mornflake Stadium",
+  "city": "Crewe, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFL2_2027030605",
+  "league": "EFL2",
+  "team": "Exeter City",
+  "opponent": "Grimsby Town",
+  "arena": "St James Park",
+  "city": "Exeter, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFL2_2027030606",
+  "league": "EFL2",
+  "team": "Fleetwood Town",
+  "opponent": "Chesterfield",
+  "arena": "Highbury Stadium",
+  "city": "Fleetwood, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFL2_2027030607",
+  "league": "EFL2",
+  "team": "Port Vale",
+  "opponent": "Oldham Athletic",
+  "arena": "Vale Park",
+  "city": "Stoke-On-Trent, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFL2_2027030608",
+  "league": "EFL2",
+  "team": "Rochdale",
+  "opponent": "Newport County",
+  "arena": "Spotland Stadium",
+  "city": "Rochdale, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFL2_2027030609",
+  "league": "EFL2",
+  "team": "Rotherham United",
+  "opponent": "Cheltenham Town",
+  "arena": "AESSEAL New York Stadium",
+  "city": "Rotherham, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFL2_2027030610",
+  "league": "EFL2",
+  "team": "Salford City",
+  "opponent": "Barnet",
+  "arena": "AIG Stadium",
+  "city": "Salford, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFL2_2027030611",
+  "league": "EFL2",
+  "team": "Shrewsbury Town",
+  "opponent": "Tranmere Rovers",
+  "arena": "The Croud Meadow",
+  "city": "Shrewsbury, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFL2_2027030612",
+  "league": "EFL2",
+  "team": "Swindon Town",
+  "opponent": "Northampton Town",
+  "arena": "Nigel Eady County Ground",
+  "city": "Swindon, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFL2_2027030613",
+  "league": "EFL2",
+  "team": "Walsall",
+  "opponent": "Gillingham",
+  "arena": "Pallet-Track Bescot Stadium",
+  "city": "Walsall, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFL2_2027031314",
+  "league": "EFL2",
+  "team": "Accrington Stanley",
+  "opponent": "Exeter City",
+  "arena": "Crown Ground",
+  "city": "Accrington, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFL2_2027031315",
+  "league": "EFL2",
+  "team": "Barnet",
+  "opponent": "Shrewsbury Town",
+  "arena": "The Hive",
+  "city": "London, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFL2_2027031316",
+  "league": "EFL2",
+  "team": "Cheltenham Town",
+  "opponent": "Swindon Town",
+  "arena": "EV Charger Points Stadium",
+  "city": "Cheltenham, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFL2_2027031317",
+  "league": "EFL2",
+  "team": "Chesterfield",
+  "opponent": "Salford City",
+  "arena": "SMH Group Stadium",
+  "city": "Chesterfield, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFL2_2027031318",
+  "league": "EFL2",
+  "team": "Crawley Town",
+  "opponent": "Rochdale",
+  "arena": "Broadfield Stadium",
+  "city": "Crawley, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFL2_2027031319",
+  "league": "EFL2",
+  "team": "Gillingham",
+  "opponent": "Fleetwood Town",
+  "arena": " MEMS Priestfield Stadium",
+  "city": "Gillingham, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFL2_2027031320",
+  "league": "EFL2",
+  "team": "Grimsby Town",
+  "opponent": "Walsall",
+  "arena": "Blundell Park",
+  "city": "Cleethorpes, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFL2_2027031321",
+  "league": "EFL2",
+  "team": "Newport County",
+  "opponent": "Bristol Rovers",
+  "arena": "Rodney Parade",
+  "city": "Newport, Wales",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFL2_2027031322",
+  "league": "EFL2",
+  "team": "Northampton Town",
+  "opponent": "Crewe Alexandra",
+  "arena": "Sixfields Stadium",
+  "city": "Northampton, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFL2_2027031323",
+  "league": "EFL2",
+  "team": "Oldham Athletic",
+  "opponent": "Colchester United",
+  "arena": "Boundary Park",
+  "city": "Oldham, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFL2_2027031324",
+  "league": "EFL2",
+  "team": "Tranmere Rovers",
+  "opponent": "Port Vale",
+  "arena": "Prenton Park",
+  "city": "Birkenhead, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFL2_2027031325",
+  "league": "EFL2",
+  "team": "York City",
+  "opponent": "Rotherham United",
+  "arena": "LNER Community Stadium",
+  "city": "York, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032026",
+  "league": "EFL2",
+  "team": "Bristol Rovers",
+  "opponent": "Cheltenham Town",
+  "arena": "Memorial Stadium",
+  "city": "Bristol, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032027",
+  "league": "EFL2",
+  "team": "Colchester United",
+  "opponent": "Tranmere Rovers",
+  "arena": "JobServe Community Stadium",
+  "city": "Colchester, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032028",
+  "league": "EFL2",
+  "team": "Crewe Alexandra",
+  "opponent": "Gillingham",
+  "arena": "Mornflake Stadium",
+  "city": "Crewe, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032029",
+  "league": "EFL2",
+  "team": "Exeter City",
+  "opponent": "Oldham Athletic",
+  "arena": "St James Park",
+  "city": "Exeter, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032030",
+  "league": "EFL2",
+  "team": "Fleetwood Town",
+  "opponent": "Crawley Town",
+  "arena": "Highbury Stadium",
+  "city": "Fleetwood, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032031",
+  "league": "EFL2",
+  "team": "Port Vale",
+  "opponent": "Barnet",
+  "arena": "Vale Park",
+  "city": "Stoke-On-Trent, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032032",
+  "league": "EFL2",
+  "team": "Rochdale",
+  "opponent": "Northampton Town",
+  "arena": "Spotland Stadium",
+  "city": "Rochdale, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032033",
+  "league": "EFL2",
+  "team": "Rotherham United",
+  "opponent": "Grimsby Town",
+  "arena": "AESSEAL New York Stadium",
+  "city": "Rotherham, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032034",
+  "league": "EFL2",
+  "team": "Salford City",
+  "opponent": "Accrington Stanley",
+  "arena": "AIG Stadium",
+  "city": "Salford, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032035",
+  "league": "EFL2",
+  "team": "Shrewsbury Town",
+  "opponent": "Chesterfield",
+  "arena": "The Croud Meadow",
+  "city": "Shrewsbury, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032036",
+  "league": "EFL2",
+  "team": "Swindon Town",
+  "opponent": "Newport County",
+  "arena": "Nigel Eady County Ground",
+  "city": "Swindon, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032037",
+  "league": "EFL2",
+  "team": "Walsall",
+  "opponent": "York City",
+  "arena": "Pallet-Track Bescot Stadium",
+  "city": "Walsall, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032638",
+  "league": "EFL2",
+  "team": "Barnet",
+  "opponent": "Newport County",
+  "arena": "The Hive",
+  "city": "London, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032639",
+  "league": "EFL2",
+  "team": "Bristol Rovers",
+  "opponent": "Northampton Town",
+  "arena": "Memorial Stadium",
+  "city": "Bristol, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032640",
+  "league": "EFL2",
+  "team": "Cheltenham Town",
+  "opponent": "Walsall",
+  "arena": "EV Charger Points Stadium",
+  "city": "Cheltenham, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032641",
+  "league": "EFL2",
+  "team": "Chesterfield",
+  "opponent": "Rochdale",
+  "arena": "SMH Group Stadium",
+  "city": "Chesterfield, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032642",
+  "league": "EFL2",
+  "team": "Crawley Town",
+  "opponent": "Swindon Town",
+  "arena": "Broadfield Stadium",
+  "city": "Crawley, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032643",
+  "league": "EFL2",
+  "team": "Exeter City",
+  "opponent": "Gillingham",
+  "arena": "St James Park",
+  "city": "Exeter, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032644",
+  "league": "EFL2",
+  "team": "Fleetwood Town",
+  "opponent": "Port Vale",
+  "arena": "Highbury Stadium",
+  "city": "Fleetwood, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032645",
+  "league": "EFL2",
+  "team": "Oldham Athletic",
+  "opponent": "Crewe Alexandra",
+  "arena": "Boundary Park",
+  "city": "Oldham, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032646",
+  "league": "EFL2",
+  "team": "Rotherham United",
+  "opponent": "Colchester United",
+  "arena": "AESSEAL New York Stadium",
+  "city": "Rotherham, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032647",
+  "league": "EFL2",
+  "team": "Salford City",
+  "opponent": "York City",
+  "arena": "AIG Stadium",
+  "city": "Salford, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032648",
+  "league": "EFL2",
+  "team": "Shrewsbury Town",
+  "opponent": "Accrington Stanley",
+  "arena": "The Croud Meadow",
+  "city": "Shrewsbury, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032649",
+  "league": "EFL2",
+  "team": "Tranmere Rovers",
+  "opponent": "Grimsby Town",
+  "arena": "Prenton Park",
+  "city": "Birkenhead, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "EFL2_2027032950",
+  "league": "EFL2",
+  "team": "Accrington Stanley",
+  "opponent": "Tranmere Rovers",
+  "arena": "Crown Ground",
+  "city": "Accrington, England",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "EFL2_2027032951",
+  "league": "EFL2",
+  "team": "Colchester United",
+  "opponent": "Barnet",
+  "arena": "JobServe Community Stadium",
+  "city": "Colchester, England",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "EFL2_2027032952",
+  "league": "EFL2",
+  "team": "Crewe Alexandra",
+  "opponent": "Fleetwood Town",
+  "arena": "Mornflake Stadium",
+  "city": "Crewe, England",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "EFL2_2027032953",
+  "league": "EFL2",
+  "team": "Gillingham",
+  "opponent": "Crawley Town",
+  "arena": " MEMS Priestfield Stadium",
+  "city": "Gillingham, England",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "EFL2_2027032954",
+  "league": "EFL2",
+  "team": "Grimsby Town",
+  "opponent": "Salford City",
+  "arena": "Blundell Park",
+  "city": "Cleethorpes, England",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "EFL2_2027032955",
+  "league": "EFL2",
+  "team": "Newport County",
+  "opponent": "Exeter City",
+  "arena": "Rodney Parade",
+  "city": "Newport, Wales",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "EFL2_2027032956",
+  "league": "EFL2",
+  "team": "Northampton Town",
+  "opponent": "Chesterfield",
+  "arena": "Sixfields Stadium",
+  "city": "Northampton, England",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "EFL2_2027032957",
+  "league": "EFL2",
+  "team": "Port Vale",
+  "opponent": "Cheltenham Town",
+  "arena": "Vale Park",
+  "city": "Stoke-On-Trent, England",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "EFL2_2027032958",
+  "league": "EFL2",
+  "team": "Rochdale",
+  "opponent": "Rotherham United",
+  "arena": "Spotland Stadium",
+  "city": "Rochdale, England",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "EFL2_2027032959",
+  "league": "EFL2",
+  "team": "Swindon Town",
+  "opponent": "Shrewsbury Town",
+  "arena": "Nigel Eady County Ground",
+  "city": "Swindon, England",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "EFL2_2027032960",
+  "league": "EFL2",
+  "team": "Walsall",
+  "opponent": "Bristol Rovers",
+  "arena": "Pallet-Track Bescot Stadium",
+  "city": "Walsall, England",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "EFL2_2027032961",
+  "league": "EFL2",
+  "team": "York City",
+  "opponent": "Oldham Athletic",
+  "arena": "LNER Community Stadium",
+  "city": "York, England",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "EFL2_2027040301",
+  "league": "EFL2",
+  "team": "Barnet",
+  "opponent": "Gillingham",
+  "arena": "The Hive",
+  "city": "London, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "EFL2_2027040302",
+  "league": "EFL2",
+  "team": "Bristol Rovers",
+  "opponent": "Port Vale",
+  "arena": "Memorial Stadium",
+  "city": "Bristol, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "EFL2_2027040303",
+  "league": "EFL2",
+  "team": "Cheltenham Town",
+  "opponent": "Northampton Town",
+  "arena": "EV Charger Points Stadium",
+  "city": "Cheltenham, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "EFL2_2027040304",
+  "league": "EFL2",
+  "team": "Chesterfield",
+  "opponent": "Walsall",
+  "arena": "SMH Group Stadium",
+  "city": "Chesterfield, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "EFL2_2027040305",
+  "league": "EFL2",
+  "team": "Crawley Town",
+  "opponent": "Colchester United",
+  "arena": "Broadfield Stadium",
+  "city": "Crawley, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "EFL2_2027040306",
+  "league": "EFL2",
+  "team": "Exeter City",
+  "opponent": "Swindon Town",
+  "arena": "St James Park",
+  "city": "Exeter, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "EFL2_2027040307",
+  "league": "EFL2",
+  "team": "Fleetwood Town",
+  "opponent": "York City",
+  "arena": "Highbury Stadium",
+  "city": "Fleetwood, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "EFL2_2027040308",
+  "league": "EFL2",
+  "team": "Oldham Athletic",
+  "opponent": "Grimsby Town",
+  "arena": "Boundary Park",
+  "city": "Oldham, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "EFL2_2027040309",
+  "league": "EFL2",
+  "team": "Rotherham United",
+  "opponent": "Accrington Stanley",
+  "arena": "AESSEAL New York Stadium",
+  "city": "Rotherham, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "EFL2_2027040310",
+  "league": "EFL2",
+  "team": "Salford City",
+  "opponent": "Rochdale",
+  "arena": "AIG Stadium",
+  "city": "Salford, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "EFL2_2027040311",
+  "league": "EFL2",
+  "team": "Shrewsbury Town",
+  "opponent": "Newport County",
+  "arena": "The Croud Meadow",
+  "city": "Shrewsbury, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "EFL2_2027040312",
+  "league": "EFL2",
+  "team": "Tranmere Rovers",
+  "opponent": "Crewe Alexandra",
+  "arena": "Prenton Park",
+  "city": "Birkenhead, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "EFL2_2027041013",
+  "league": "EFL2",
+  "team": "Accrington Stanley",
+  "opponent": "Bristol Rovers",
+  "arena": "Crown Ground",
+  "city": "Accrington, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFL2_2027041014",
+  "league": "EFL2",
+  "team": "Colchester United",
+  "opponent": "Salford City",
+  "arena": "JobServe Community Stadium",
+  "city": "Colchester, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFL2_2027041015",
+  "league": "EFL2",
+  "team": "Crewe Alexandra",
+  "opponent": "Cheltenham Town",
+  "arena": "Mornflake Stadium",
+  "city": "Crewe, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFL2_2027041016",
+  "league": "EFL2",
+  "team": "Gillingham",
+  "opponent": "Oldham Athletic",
+  "arena": " MEMS Priestfield Stadium",
+  "city": "Gillingham, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFL2_2027041017",
+  "league": "EFL2",
+  "team": "Grimsby Town",
+  "opponent": "Chesterfield",
+  "arena": "Blundell Park",
+  "city": "Cleethorpes, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFL2_2027041018",
+  "league": "EFL2",
+  "team": "Newport County",
+  "opponent": "Crawley Town",
+  "arena": "Rodney Parade",
+  "city": "Newport, Wales",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFL2_2027041019",
+  "league": "EFL2",
+  "team": "Northampton Town",
+  "opponent": "Barnet",
+  "arena": "Sixfields Stadium",
+  "city": "Northampton, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFL2_2027041020",
+  "league": "EFL2",
+  "team": "Port Vale",
+  "opponent": "Shrewsbury Town",
+  "arena": "Vale Park",
+  "city": "Stoke-On-Trent, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFL2_2027041021",
+  "league": "EFL2",
+  "team": "Rochdale",
+  "opponent": "Exeter City",
+  "arena": "Spotland Stadium",
+  "city": "Rochdale, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFL2_2027041022",
+  "league": "EFL2",
+  "team": "Swindon Town",
+  "opponent": "Fleetwood Town",
+  "arena": "Nigel Eady County Ground",
+  "city": "Swindon, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFL2_2027041023",
+  "league": "EFL2",
+  "team": "Walsall",
+  "opponent": "Rotherham United",
+  "arena": "Pallet-Track Bescot Stadium",
+  "city": "Walsall, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFL2_2027041024",
+  "league": "EFL2",
+  "team": "York City",
+  "opponent": "Tranmere Rovers",
+  "arena": "LNER Community Stadium",
+  "city": "York, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFL2_2027041325",
+  "league": "EFL2",
+  "team": "Accrington Stanley",
+  "opponent": "Oldham Athletic",
+  "arena": "Crown Ground",
+  "city": "Accrington, England",
+  "date": "2027-04-13T18:45Z"
+},
+
+{
+  "id": "EFL2_2027041326",
+  "league": "EFL2",
+  "team": "Barnet",
+  "opponent": "Bristol Rovers",
+  "arena": "The Hive",
+  "city": "London, England",
+  "date": "2027-04-13T18:45Z"
+},
+
+{
+  "id": "EFL2_2027041327",
+  "league": "EFL2",
+  "team": "Chesterfield",
+  "opponent": "Crawley Town",
+  "arena": "SMH Group Stadium",
+  "city": "Chesterfield, England",
+  "date": "2027-04-13T18:45Z"
+},
+
+{
+  "id": "EFL2_2027041328",
+  "league": "EFL2",
+  "team": "Colchester United",
+  "opponent": "Newport County",
+  "arena": "JobServe Community Stadium",
+  "city": "Colchester, England",
+  "date": "2027-04-13T18:45Z"
+},
+
+{
+  "id": "EFL2_2027041329",
+  "league": "EFL2",
+  "team": "Crewe Alexandra",
+  "opponent": "Swindon Town",
+  "arena": "Mornflake Stadium",
+  "city": "Crewe, England",
+  "date": "2027-04-13T18:45Z"
+},
+
+{
+  "id": "EFL2_2027041330",
+  "league": "EFL2",
+  "team": "Exeter City",
+  "opponent": "Shrewsbury Town",
+  "arena": "St James Park",
+  "city": "Exeter, England",
+  "date": "2027-04-13T18:45Z"
+},
+
+{
+  "id": "EFL2_2027041331",
+  "league": "EFL2",
+  "team": "Gillingham",
+  "opponent": "Rotherham United",
+  "arena": " MEMS Priestfield Stadium",
+  "city": "Gillingham, England",
+  "date": "2027-04-13T18:45Z"
+},
+
+{
+  "id": "EFL2_2027041332",
+  "league": "EFL2",
+  "team": "Grimsby Town",
+  "opponent": "Port Vale",
+  "arena": "Blundell Park",
+  "city": "Cleethorpes, England",
+  "date": "2027-04-13T18:45Z"
+},
+
+{
+  "id": "EFL2_2027041333",
+  "league": "EFL2",
+  "team": "Northampton Town",
+  "opponent": "York City",
+  "arena": "Sixfields Stadium",
+  "city": "Northampton, England",
+  "date": "2027-04-13T18:45Z"
+},
+
+{
+  "id": "EFL2_2027041334",
+  "league": "EFL2",
+  "team": "Rochdale",
+  "opponent": "Tranmere Rovers",
+  "arena": "Spotland Stadium",
+  "city": "Rochdale, England",
+  "date": "2027-04-13T18:45Z"
+},
+
+{
+  "id": "EFL2_2027041335",
+  "league": "EFL2",
+  "team": "Salford City",
+  "opponent": "Cheltenham Town",
+  "arena": "AIG Stadium",
+  "city": "Salford, England",
+  "date": "2027-04-13T18:45Z"
+},
+
+{
+  "id": "EFL2_2027041336",
+  "league": "EFL2",
+  "team": "Walsall",
+  "opponent": "Fleetwood Town",
+  "arena": "Pallet-Track Bescot Stadium",
+  "city": "Walsall, England",
+  "date": "2027-04-13T18:45Z"
+},
+
+{
+  "id": "EFL2_2027041737",
+  "league": "EFL2",
+  "team": "Oldham Athletic",
+  "opponent": "Rochdale",
+  "arena": "Boundary Park",
+  "city": "Oldham, England",
+  "date": "2027-04-17T11:30Z"
+},
+
+{
+  "id": "EFL2_2027041738",
+  "league": "EFL2",
+  "team": "Bristol Rovers",
+  "opponent": "Gillingham",
+  "arena": "Memorial Stadium",
+  "city": "Bristol, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "EFL2_2027041739",
+  "league": "EFL2",
+  "team": "Cheltenham Town",
+  "opponent": "Colchester United",
+  "arena": "EV Charger Points Stadium",
+  "city": "Cheltenham, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "EFL2_2027041740",
+  "league": "EFL2",
+  "team": "Crawley Town",
+  "opponent": "Grimsby Town",
+  "arena": "Broadfield Stadium",
+  "city": "Crawley, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "EFL2_2027041741",
+  "league": "EFL2",
+  "team": "Fleetwood Town",
+  "opponent": "Barnet",
+  "arena": "Highbury Stadium",
+  "city": "Fleetwood, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "EFL2_2027041742",
+  "league": "EFL2",
+  "team": "Newport County",
+  "opponent": "Accrington Stanley",
+  "arena": "Rodney Parade",
+  "city": "Newport, Wales",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "EFL2_2027041743",
+  "league": "EFL2",
+  "team": "Port Vale",
+  "opponent": "Walsall",
+  "arena": "Vale Park",
+  "city": "Stoke-On-Trent, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "EFL2_2027041744",
+  "league": "EFL2",
+  "team": "Rotherham United",
+  "opponent": "Northampton Town",
+  "arena": "AESSEAL New York Stadium",
+  "city": "Rotherham, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "EFL2_2027041745",
+  "league": "EFL2",
+  "team": "Shrewsbury Town",
+  "opponent": "Crewe Alexandra",
+  "arena": "The Croud Meadow",
+  "city": "Shrewsbury, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "EFL2_2027041746",
+  "league": "EFL2",
+  "team": "Swindon Town",
+  "opponent": "Salford City",
+  "arena": "Nigel Eady County Ground",
+  "city": "Swindon, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "EFL2_2027041747",
+  "league": "EFL2",
+  "team": "Tranmere Rovers",
+  "opponent": "Exeter City",
+  "arena": "Prenton Park",
+  "city": "Birkenhead, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "EFL2_2027041748",
+  "league": "EFL2",
+  "team": "York City",
+  "opponent": "Chesterfield",
+  "arena": "LNER Community Stadium",
+  "city": "York, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "EFL2_2027042449",
+  "league": "EFL2",
+  "team": "Accrington Stanley",
+  "opponent": "Swindon Town",
+  "arena": "Crown Ground",
+  "city": "Accrington, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFL2_2027042450",
+  "league": "EFL2",
+  "team": "Barnet",
+  "opponent": "Crawley Town",
+  "arena": "The Hive",
+  "city": "London, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFL2_2027042451",
+  "league": "EFL2",
+  "team": "Chesterfield",
+  "opponent": "Cheltenham Town",
+  "arena": "SMH Group Stadium",
+  "city": "Chesterfield, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFL2_2027042452",
+  "league": "EFL2",
+  "team": "Colchester United",
+  "opponent": "Shrewsbury Town",
+  "arena": "JobServe Community Stadium",
+  "city": "Colchester, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFL2_2027042453",
+  "league": "EFL2",
+  "team": "Crewe Alexandra",
+  "opponent": "Rotherham United",
+  "arena": "Mornflake Stadium",
+  "city": "Crewe, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFL2_2027042454",
+  "league": "EFL2",
+  "team": "Exeter City",
+  "opponent": "Bristol Rovers",
+  "arena": "St James Park",
+  "city": "Exeter, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFL2_2027042455",
+  "league": "EFL2",
+  "team": "Gillingham",
+  "opponent": "York City",
+  "arena": " MEMS Priestfield Stadium",
+  "city": "Gillingham, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFL2_2027042456",
+  "league": "EFL2",
+  "team": "Grimsby Town",
+  "opponent": "Newport County",
+  "arena": "Blundell Park",
+  "city": "Cleethorpes, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFL2_2027042457",
+  "league": "EFL2",
+  "team": "Northampton Town",
+  "opponent": "Port Vale",
+  "arena": "Sixfields Stadium",
+  "city": "Northampton, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFL2_2027042458",
+  "league": "EFL2",
+  "team": "Rochdale",
+  "opponent": "Fleetwood Town",
+  "arena": "Spotland Stadium",
+  "city": "Rochdale, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFL2_2027042459",
+  "league": "EFL2",
+  "team": "Salford City",
+  "opponent": "Oldham Athletic",
+  "arena": "AIG Stadium",
+  "city": "Salford, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFL2_2027042460",
+  "league": "EFL2",
+  "team": "Walsall",
+  "opponent": "Tranmere Rovers",
+  "arena": "Pallet-Track Bescot Stadium",
+  "city": "Walsall, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFL2_2027042761",
+  "league": "EFL2",
+  "team": "Bristol Rovers",
+  "opponent": "Crewe Alexandra",
+  "arena": "Memorial Stadium",
+  "city": "Bristol, England",
+  "date": "2027-04-27T18:45Z"
+},
+
+{
+  "id": "EFL2_2027042762",
+  "league": "EFL2",
+  "team": "Cheltenham Town",
+  "opponent": "Accrington Stanley",
+  "arena": "EV Charger Points Stadium",
+  "city": "Cheltenham, England",
+  "date": "2027-04-27T18:45Z"
+},
+
+{
+  "id": "EFL2_2027042763",
+  "league": "EFL2",
+  "team": "Crawley Town",
+  "opponent": "Walsall",
+  "arena": "Broadfield Stadium",
+  "city": "Crawley, England",
+  "date": "2027-04-27T18:45Z"
+},
+
+{
+  "id": "EFL2_2027042764",
+  "league": "EFL2",
+  "team": "Fleetwood Town",
+  "opponent": "Salford City",
+  "arena": "Highbury Stadium",
+  "city": "Fleetwood, England",
+  "date": "2027-04-27T18:45Z"
+},
+
+{
+  "id": "EFL2_2027042765",
+  "league": "EFL2",
+  "team": "Newport County",
+  "opponent": "Gillingham",
+  "arena": "Rodney Parade",
+  "city": "Newport, Wales",
+  "date": "2027-04-27T18:45Z"
+},
+
+{
+  "id": "EFL2_2027042766",
+  "league": "EFL2",
+  "team": "Oldham Athletic",
+  "opponent": "Northampton Town",
+  "arena": "Boundary Park",
+  "city": "Oldham, England",
+  "date": "2027-04-27T18:45Z"
+},
+
+{
+  "id": "EFL2_2027042767",
+  "league": "EFL2",
+  "team": "Port Vale",
+  "opponent": "Colchester United",
+  "arena": "Vale Park",
+  "city": "Stoke-On-Trent, England",
+  "date": "2027-04-27T18:45Z"
+},
+
+{
+  "id": "EFL2_2027042768",
+  "league": "EFL2",
+  "team": "Rotherham United",
+  "opponent": "Exeter City",
+  "arena": "AESSEAL New York Stadium",
+  "city": "Rotherham, England",
+  "date": "2027-04-27T18:45Z"
+},
+
+{
+  "id": "EFL2_2027042769",
+  "league": "EFL2",
+  "team": "Shrewsbury Town",
+  "opponent": "Grimsby Town",
+  "arena": "The Croud Meadow",
+  "city": "Shrewsbury, England",
+  "date": "2027-04-27T18:45Z"
+},
+
+{
+  "id": "EFL2_2027042770",
+  "league": "EFL2",
+  "team": "Swindon Town",
+  "opponent": "Rochdale",
+  "arena": "Nigel Eady County Ground",
+  "city": "Swindon, England",
+  "date": "2027-04-27T18:45Z"
+},
+
+{
+  "id": "EFL2_2027042771",
+  "league": "EFL2",
+  "team": "Tranmere Rovers",
+  "opponent": "Chesterfield",
+  "arena": "Prenton Park",
+  "city": "Birkenhead, England",
+  "date": "2027-04-27T18:45Z"
+},
+
+{
+  "id": "EFL2_2027042772",
+  "league": "EFL2",
+  "team": "York City",
+  "opponent": "Barnet",
+  "arena": "LNER Community Stadium",
+  "city": "York, England",
+  "date": "2027-04-27T18:45Z"
+},
+
+{
+  "id": "EFL2_2027050101",
+  "league": "EFL2",
+  "team": "Accrington Stanley",
+  "opponent": "Fleetwood Town",
+  "arena": "Crown Ground",
+  "city": "Accrington, England",
+  "date": "2027-05-01T14:00Z"
+},
+
+{
+  "id": "EFL2_2027050102",
+  "league": "EFL2",
+  "team": "Barnet",
+  "opponent": "Rochdale",
+  "arena": "The Hive",
+  "city": "London, England",
+  "date": "2027-05-01T14:00Z"
+},
+
+{
+  "id": "EFL2_2027050103",
+  "league": "EFL2",
+  "team": "Cheltenham Town",
+  "opponent": "Shrewsbury Town",
+  "arena": "EV Charger Points Stadium",
+  "city": "Cheltenham, England",
+  "date": "2027-05-01T14:00Z"
+},
+
+{
+  "id": "EFL2_2027050104",
+  "league": "EFL2",
+  "team": "Chesterfield",
+  "opponent": "Swindon Town",
+  "arena": "SMH Group Stadium",
+  "city": "Chesterfield, England",
+  "date": "2027-05-01T14:00Z"
+},
+
+{
+  "id": "EFL2_2027050105",
+  "league": "EFL2",
+  "team": "Crawley Town",
+  "opponent": "Exeter City",
+  "arena": "Broadfield Stadium",
+  "city": "Crawley, England",
+  "date": "2027-05-01T14:00Z"
+},
+
+{
+  "id": "EFL2_2027050106",
+  "league": "EFL2",
+  "team": "Gillingham",
+  "opponent": "Salford City",
+  "arena": " MEMS Priestfield Stadium",
+  "city": "Gillingham, England",
+  "date": "2027-05-01T14:00Z"
+},
+
+{
+  "id": "EFL2_2027050107",
+  "league": "EFL2",
+  "team": "Grimsby Town",
+  "opponent": "Crewe Alexandra",
+  "arena": "Blundell Park",
+  "city": "Cleethorpes, England",
+  "date": "2027-05-01T14:00Z"
+},
+
+{
+  "id": "EFL2_2027050108",
+  "league": "EFL2",
+  "team": "Newport County",
+  "opponent": "Port Vale",
+  "arena": "Rodney Parade",
+  "city": "Newport, Wales",
+  "date": "2027-05-01T14:00Z"
+},
+
+{
+  "id": "EFL2_2027050109",
+  "league": "EFL2",
+  "team": "Northampton Town",
+  "opponent": "Walsall",
+  "arena": "Sixfields Stadium",
+  "city": "Northampton, England",
+  "date": "2027-05-01T14:00Z"
+},
+
+{
+  "id": "EFL2_2027050110",
+  "league": "EFL2",
+  "team": "Oldham Athletic",
+  "opponent": "Rotherham United",
+  "arena": "Boundary Park",
+  "city": "Oldham, England",
+  "date": "2027-05-01T14:00Z"
+},
+
+{
+  "id": "EFL2_2027050111",
+  "league": "EFL2",
+  "team": "Tranmere Rovers",
+  "opponent": "Bristol Rovers",
+  "arena": "Prenton Park",
+  "city": "Birkenhead, England",
+  "date": "2027-05-01T14:00Z"
+},
+
+{
+  "id": "EFL2_2027050112",
+  "league": "EFL2",
+  "team": "York City",
+  "opponent": "Colchester United",
+  "arena": "LNER Community Stadium",
+  "city": "York, England",
+  "date": "2027-05-01T14:00Z"
+},
+
+{
+  "id": "EFL2_2027050813",
+  "league": "EFL2",
+  "team": "Bristol Rovers",
+  "opponent": "Oldham Athletic",
+  "arena": "Memorial Stadium",
+  "city": "Bristol, England",
+  "date": "2027-05-08T14:00Z"
+},
+
+{
+  "id": "EFL2_2027050814",
+  "league": "EFL2",
+  "team": "Colchester United",
+  "opponent": "Grimsby Town",
+  "arena": "JobServe Community Stadium",
+  "city": "Colchester, England",
+  "date": "2027-05-08T14:00Z"
+},
+
+{
+  "id": "EFL2_2027050815",
+  "league": "EFL2",
+  "team": "Crewe Alexandra",
+  "opponent": "Accrington Stanley",
+  "arena": "Mornflake Stadium",
+  "city": "Crewe, England",
+  "date": "2027-05-08T14:00Z"
+},
+
+{
+  "id": "EFL2_2027050816",
+  "league": "EFL2",
+  "team": "Exeter City",
+  "opponent": "Chesterfield",
+  "arena": "St James Park",
+  "city": "Exeter, England",
+  "date": "2027-05-08T14:00Z"
+},
+
+{
+  "id": "EFL2_2027050817",
+  "league": "EFL2",
+  "team": "Fleetwood Town",
+  "opponent": "Northampton Town",
+  "arena": "Highbury Stadium",
+  "city": "Fleetwood, England",
+  "date": "2027-05-08T14:00Z"
+},
+
+{
+  "id": "EFL2_2027050818",
+  "league": "EFL2",
+  "team": "Port Vale",
+  "opponent": "Crawley Town",
+  "arena": "Vale Park",
+  "city": "Stoke-On-Trent, England",
+  "date": "2027-05-08T14:00Z"
+},
+
+{
+  "id": "EFL2_2027050819",
+  "league": "EFL2",
+  "team": "Rochdale",
+  "opponent": "Cheltenham Town",
+  "arena": "Spotland Stadium",
+  "city": "Rochdale, England",
+  "date": "2027-05-08T14:00Z"
+},
+
+{
+  "id": "EFL2_2027050820",
+  "league": "EFL2",
+  "team": "Rotherham United",
+  "opponent": "Barnet",
+  "arena": "AESSEAL New York Stadium",
+  "city": "Rotherham, England",
+  "date": "2027-05-08T14:00Z"
+},
+
+{
+  "id": "EFL2_2027050821",
+  "league": "EFL2",
+  "team": "Salford City",
+  "opponent": "Tranmere Rovers",
+  "arena": "AIG Stadium",
+  "city": "Salford, England",
+  "date": "2027-05-08T14:00Z"
+},
+
+{
+  "id": "EFL2_2027050822",
+  "league": "EFL2",
+  "team": "Shrewsbury Town",
+  "opponent": "York City",
+  "arena": "The Croud Meadow",
+  "city": "Shrewsbury, England",
+  "date": "2027-05-08T14:00Z"
+},
+
+{
+  "id": "EFL2_2027050823",
+  "league": "EFL2",
+  "team": "Swindon Town",
+  "opponent": "Gillingham",
+  "arena": "Nigel Eady County Ground",
+  "city": "Swindon, England",
+  "date": "2027-05-08T14:00Z"
+},
+
+{
+  "id": "EFL2_2027050824",
+  "league": "EFL2",
+  "team": "Walsall",
+  "opponent": "Newport County",
+  "arena": "Pallet-Track Bescot Stadium",
+  "city": "Walsall, England",
+  "date": "2027-05-08T14:00Z"
 }
 ]
