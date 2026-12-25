@@ -1,270 +1,1801 @@
 [
   {
-  "id": "L1_2026112724",
+  "id": "L1_2027010201",
   "league": "L1",
   "team": "Brest",
-  "opponent": "Paris",
+  "opponent": "Marseille",
   "arena": "Stade Francis-Le Blé",
   "city": "Brest, France",
-  "date": "2026-11-27T19:45Z"
+  "date": "2027-01-02T16:00Z"
 },
 
 {
-  "id": "L1_2026112825",
-  "league": "L1",
-  "team": "Angers",
-  "opponent": "RC Lens",
-  "arena": "Stade Raymond Kopa",
-  "city": "Angers, France",
-  "date": "2026-11-28T16:15Z"
-},
-
-{
-  "id": "L1_2026112826",
-  "league": "L1",
-  "team": "Le Havre",
-  "opponent": "Strasbourg",
-  "arena": "Stade CMA CGM Océane",
-  "city": "Le Havre, France",
-  "date": "2026-11-28T19:45Z"
-},
-
-{
-  "id": "L1_2026112827",
-  "league": "L1",
-  "team": "Le Mans",
-  "opponent": "Lille",
-  "arena": "Stade Marie-Marvingt",
-  "city": "Le Mans, France",
-  "date": "2026-11-28T19:45Z"
-},
-
-{
-  "id": "L1_2026112828",
-  "league": "L1",
-  "team": "Nice",
-  "opponent": "Troyes",
-  "arena": "Allianz Riviera",
-  "city": "Nice, France",
-  "date": "2026-11-28T19:45Z"
-},
-
-{
-  "id": "L1_2026112829",
-  "league": "L1",
-  "team": "Paris Saint-Germain",
-  "opponent": "Lorient",
-  "arena": "Parc des Princes",
-  "city": "Paris, France",
-  "date": "2026-11-28T19:45Z"
-},
-
-{
-  "id": "L1_2026112930",
-  "league": "L1",
-  "team": "Auxerre",
-  "opponent": "Marseille",
-  "arena": "Stade de l'Abbé-Deschamps",
-  "city": "Auxerre, France",
-  "date": "2026-11-29T14:00Z"
-},
-
-{
-  "id": "L1_2026112931",
-  "league": "L1",
-  "team": "Toulouse",
-  "opponent": "Stade Rennais",
-  "arena": "Stadium de Toulouse",
-  "city": "Toulouse, France",
-  "date": "2026-11-29T16:15Z"
-},
-
-{
-  "id": "L1_2026112932",
-  "league": "L1",
-  "team": "Lyon",
-  "opponent": "Monaco",
-  "arena": "Groupama Stadium",
-  "city": "Décines-Charpieu, France",
-  "date": "2026-11-29T19:45Z"
-},
-  {
-  "id": "L1_2026120401",
-  "league": "L1",
-  "team": "Toulouse",
-  "opponent": "Paris Saint-Germain",
-  "arena": "Stadium de Toulouse",
-  "city": "Toulouse, France",
-  "date": "2026-12-04T19:45Z"
-},
-
-{
-  "id": "L1_2026120502",
-  "league": "L1",
-  "team": "Lille",
-  "opponent": "Auxerre",
-  "arena": "Decathlon Arena – Stade Pierre-Mauroy",
-  "city": "Villeneuve-d'Ascq, France",
-  "date": "2026-12-05T16:15Z"
-},
-
-{
-  "id": "L1_2026120503",
+  "id": "L1_2027010202",
   "league": "L1",
   "team": "Monaco",
-  "opponent": "Angers",
+  "opponent": "Nice",
   "arena": "Stade Louis II",
   "city": "Monaco",
-  "date": "2026-12-05T19:45Z"
+  "date": "2027-01-02T20:00Z"
 },
 
 {
-  "id": "L1_2026120504",
-  "league": "L1",
-  "team": "RC Lens",
-  "opponent": "Le Havre",
-  "arena": "Stade Bollaert-Delelis",
-  "city": "Lens, France",
-  "date": "2026-12-05T19:45Z"
-},
-
-{
-  "id": "L1_2026120505",
-  "league": "L1",
-  "team": "Paris",
-  "opponent": "Le Mans",
-  "arena": "Stade Jean-Bouin",
-  "city": "Paris, France",
-  "date": "2026-12-05T19:45Z"
-},
-
-{
-  "id": "L1_2026120506",
-  "league": "L1",
-  "team": "Strasbourg",
-  "opponent": "Lorient",
-  "arena": "Stade de la Meinau",
-  "city": "Strasbourg, France",
-  "date": "2026-12-05T19:45Z"
-},
-
-{
-  "id": "L1_2026120607",
-  "league": "L1",
-  "team": "Troyes",
-  "opponent": "Lyon",
-  "arena": "Stade de l'Aube",
-  "city": "Troyes, France",
-  "date": "2026-12-06T14:00Z"
-},
-
-{
-  "id": "L1_2026120608",
-  "league": "L1",
-  "team": "Stade Rennais",
-  "opponent": "Brest",
-  "arena": "Roazhon Park",
-  "city": "Rennes, France",
-  "date": "2026-12-06T16:15Z"
-},
-
-{
-  "id": "L1_2026120609",
-  "league": "L1",
-  "team": "Marseille",
-  "opponent": "Nice",
-  "arena": "CEPAC Vélodrome",
-  "city": "Marseille, France",
-  "date": "2026-12-06T19:45Z"
-},
-
-{
-  "id": "L1_2026121110",
-  "league": "L1",
-  "team": "Auxerre",
-  "opponent": "Toulouse",
-  "arena": "Stade de l'Abbé-Deschamps",
-  "city": "Auxerre, France",
-  "date": "2026-12-11T19:45Z"
-},
-
-{
-  "id": "L1_2026121211",
-  "league": "L1",
-  "team": "Paris Saint-Germain",
-  "opponent": "Paris",
-  "arena": "Parc des Princes",
-  "city": "Paris, France",
-  "date": "2026-12-12T16:15Z"
-},
-
-{
-  "id": "L1_2026121212",
-  "league": "L1",
-  "team": "Angers",
-  "opponent": "Strasbourg",
-  "arena": "Stade Raymond Kopa",
-  "city": "Angers, France",
-  "date": "2026-12-12T19:45Z"
-},
-
-{
-  "id": "L1_2026121213",
-  "league": "L1",
-  "team": "Brest",
-  "opponent": "Troyes",
-  "arena": "Stade Francis-Le Blé",
-  "city": "Brest, France",
-  "date": "2026-12-12T19:45Z"
-},
-
-{
-  "id": "L1_2026121214",
-  "league": "L1",
-  "team": "Le Havre",
-  "opponent": "Le Mans",
-  "arena": "Stade CMA CGM Océane",
-  "city": "Le Havre, France",
-  "date": "2026-12-12T19:45Z"
-},
-
-{
-  "id": "L1_2026121215",
-  "league": "L1",
-  "team": "Nice",
-  "opponent": "RC Lens",
-  "arena": "Allianz Riviera",
-  "city": "Nice, France",
-  "date": "2026-12-12T19:45Z"
-},
-
-{
-  "id": "L1_2026121316",
+  "id": "L1_2027010203",
   "league": "L1",
   "team": "Lorient",
-  "opponent": "Lille",
+  "opponent": "Auxerre",
   "arena": "Stade du Moustoir - Yves Allainmat",
   "city": "Lorient, France",
-  "date": "2026-12-13T14:00Z"
+  "date": "2027-01-02T20:00Z"
 },
 
 {
-  "id": "L1_2026121317",
+  "id": "L1_2027010204",
+  "league": "L1",
+  "team": "Toulouse",
+  "opponent": "Angers",
+  "arena": "Stadium de Toulouse",
+  "city": "Toulouse, France",
+  "date": "2027-01-02T20:00Z"
+},
+
+{
+  "id": "L1_2027010205",
+  "league": "L1",
+  "team": "Troyes",
+  "opponent": "Stade Rennais",
+  "arena": "Stade de l'Aube",
+  "city": "Troyes, France",
+  "date": "2027-01-02T20:00Z"
+},
+
+{
+  "id": "L1_2027010306",
+  "league": "L1",
+  "team": "Le Mans",
+  "opponent": "Lyon",
+  "arena": "Stade Marie-Marvingt",
+  "city": "Le Mans, France",
+  "date": "2027-01-03T14:00Z"
+},
+
+{
+  "id": "L1_2027010307",
+  "league": "L1",
+  "team": "Lille",
+  "opponent": "Strasbourg",
+  "arena": "Decathlon Arena – Stade Pierre-Mauroy",
+  "city": "Villeneuve-d'Ascq, France",
+  "date": "2027-01-03T16:15Z"
+},
+
+{
+  "id": "L1_2027010308",
+  "league": "L1",
+  "team": "Paris",
+  "opponent": "Le Havre",
+  "arena": "Stade Jean-Bouin",
+  "city": "Paris, France",
+  "date": "2027-01-03T16:15Z"
+},
+
+{
+  "id": "L1_2027010309",
+  "league": "L1",
+  "team": "RC Lens",
+  "opponent": "Paris Saint-Germain",
+  "arena": "Stade Bollaert-Delelis",
+  "city": "Lens, France",
+  "date": "2027-01-03T19:45Z"
+},
+
+{
+  "id": "L1_2027011510",
+  "league": "L1",
+  "team": "Marseille",
+  "opponent": "Lille",
+  "arena": "CEPAC Vélodrome",
+  "city": "Marseille, France",
+  "date": "2027-01-15T19:45Z"
+},
+
+{
+  "id": "L1_2027011611",
+  "league": "L1",
+  "team": "Angers",
+  "opponent": "Paris Saint-Germain",
+  "arena": "Stade Raymond Kopa",
+  "city": "Angers, France",
+  "date": "2027-01-16T16:15Z"
+},
+
+{
+  "id": "L1_2027011612",
+  "league": "L1",
+  "team": "Auxerre",
+  "opponent": "Troyes",
+  "arena": "Stade de l'Abbé-Deschamps",
+  "city": "Auxerre, France",
+  "date": "2027-01-16T19:45Z"
+},
+
+{
+  "id": "L1_2027011613",
+  "league": "L1",
+  "team": "Nice",
+  "opponent": "Le Havre",
+  "arena": "Allianz Riviera",
+  "city": "Nice, France",
+  "date": "2027-01-16T19:45Z"
+},
+
+{
+  "id": "L1_2027011614",
   "league": "L1",
   "team": "Stade Rennais",
-  "opponent": "Monaco",
+  "opponent": "RC Lens",
   "arena": "Roazhon Park",
   "city": "Rennes, France",
-  "date": "2026-12-13T16:15Z"
+  "date": "2027-01-16T19:45Z"
 },
 
 {
-  "id": "L1_2026121318",
+  "id": "L1_2027011615",
+  "league": "L1",
+  "team": "Strasbourg",
+  "opponent": "Le Mans",
+  "arena": "Stade de la Meinau",
+  "city": "Strasbourg, France",
+  "date": "2027-01-16T19:45Z"
+},
+
+{
+  "id": "L1_2027011716",
+  "league": "L1",
+  "team": "Paris",
+  "opponent": "Toulouse",
+  "arena": "Stade Jean-Bouin",
+  "city": "Paris, France",
+  "date": "2027-01-17T14:00Z"
+},
+
+{
+  "id": "L1_2027011717",
+  "league": "L1",
+  "team": "Monaco",
+  "opponent": "Brest",
+  "arena": "Stade Louis II",
+  "city": "Monaco",
+  "date": "2027-01-17T16:15Z"
+},
+
+{
+  "id": "L1_2027011718",
   "league": "L1",
   "team": "Lyon",
-  "opponent": "Marseille",
+  "opponent": "Lorient",
   "arena": "Groupama Stadium",
   "city": "Décines-Charpieu, France",
-  "date": "2026-12-13T19:45Z"
+  "date": "2027-01-17T19:45Z"
+},
+
+{
+  "id": "L1_2027012219",
+  "league": "L1",
+  "team": "Troyes",
+  "opponent": "Monaco",
+  "arena": "Stade de l'Aube",
+  "city": "Troyes, France",
+  "date": "2027-01-22T19:45Z"
+},
+
+{
+  "id": "L1_2027012320",
+  "league": "L1",
+  "team": "Lille",
+  "opponent": "Paris",
+  "arena": "Decathlon Arena – Stade Pierre-Mauroy",
+  "city": "Villeneuve-d'Ascq, France",
+  "date": "2027-01-23T16:15Z"
+},
+
+{
+  "id": "L1_2027012321",
+  "league": "L1",
+  "team": "Le Mans",
+  "opponent": "Angers",
+  "arena": "Stade Marie-Marvingt",
+  "city": "Le Mans, France",
+  "date": "2027-01-23T19:45Z"
+},
+
+{
+  "id": "L1_2027012322",
+  "league": "L1",
+  "team": "RC Lens",
+  "opponent": "Brest",
+  "arena": "Stade Bollaert-Delelis",
+  "city": "Lens, France",
+  "date": "2027-01-23T19:45Z"
+},
+
+{
+  "id": "L1_2027012323",
+  "league": "L1",
+  "team": "Paris Saint-Germain",
+  "opponent": "Auxerre",
+  "arena": "Parc des Princes",
+  "city": "Paris, France",
+  "date": "2027-01-23T19:45Z"
+},
+
+{
+  "id": "L1_2027012324",
+  "league": "L1",
+  "team": "Toulouse",
+  "opponent": "Nice",
+  "arena": "Stadium de Toulouse",
+  "city": "Toulouse, France",
+  "date": "2027-01-23T19:45Z"
+},
+
+{
+  "id": "L1_2027012425",
+  "league": "L1",
+  "team": "Le Havre",
+  "opponent": "Stade Rennais",
+  "arena": "Stade CMA CGM Océane",
+  "city": "Le Havre, France",
+  "date": "2027-01-24T14:00Z"
+},
+
+{
+  "id": "L1_2027012426",
+  "league": "L1",
+  "team": "Lorient",
+  "opponent": "Marseille",
+  "arena": "Stade du Moustoir - Yves Allainmat",
+  "city": "Lorient, France",
+  "date": "2027-01-24T16:15Z"
+},
+
+{
+  "id": "L1_2027012427",
+  "league": "L1",
+  "team": "Strasbourg",
+  "opponent": "Lyon",
+  "arena": "Stade de la Meinau",
+  "city": "Strasbourg, France",
+  "date": "2027-01-24T19:45Z"
+},
+
+{
+  "id": "L1_2027012928",
+  "league": "L1",
+  "team": "Brest",
+  "opponent": "Strasbourg",
+  "arena": "Stade Francis-Le Blé",
+  "city": "Brest, France",
+  "date": "2027-01-29T19:45Z"
+},
+
+{
+  "id": "L1_2027013029",
+  "league": "L1",
+  "team": "Monaco",
+  "opponent": "Paris Saint-Germain",
+  "arena": "Stade Louis II",
+  "city": "Monaco",
+  "date": "2027-01-30T16:15Z"
+},
+
+{
+  "id": "L1_2027013030",
+  "league": "L1",
+  "team": "Angers",
+  "opponent": "Le Havre",
+  "arena": "Stade Raymond Kopa",
+  "city": "Angers, France",
+  "date": "2027-01-30T19:45Z"
+},
+
+{
+  "id": "L1_2027013031",
+  "league": "L1",
+  "team": "Le Mans",
+  "opponent": "Nice",
+  "arena": "Stade Marie-Marvingt",
+  "city": "Le Mans, France",
+  "date": "2027-01-30T19:45Z"
+},
+
+{
+  "id": "L1_2027013032",
+  "league": "L1",
+  "team": "Paris",
+  "opponent": "Auxerre",
+  "arena": "Stade Jean-Bouin",
+  "city": "Paris, France",
+  "date": "2027-01-30T19:45Z"
+},
+
+{
+  "id": "L1_2027013033",
+  "league": "L1",
+  "team": "Toulouse",
+  "opponent": "RC Lens",
+  "arena": "Stadium de Toulouse",
+  "city": "Toulouse, France",
+  "date": "2027-01-30T19:45Z"
+},
+
+{
+  "id": "L1_2027013134",
+  "league": "L1",
+  "team": "Stade Rennais",
+  "opponent": "Lorient",
+  "arena": "Roazhon Park",
+  "city": "Rennes, France",
+  "date": "2027-01-31T14:00Z"
+},
+
+{
+  "id": "L1_2027013135",
+  "league": "L1",
+  "team": "Marseille",
+  "opponent": "Troyes",
+  "arena": "CEPAC Vélodrome",
+  "city": "Marseille, France",
+  "date": "2027-01-31T16:15Z"
+},
+
+{
+  "id": "L1_2027013136",
+  "league": "L1",
+  "team": "Lyon",
+  "opponent": "Lille",
+  "arena": "Groupama Stadium",
+  "city": "Décines-Charpieu, France",
+  "date": "2027-01-31T19:45Z"
+},
+
+{
+  "id": "L1_2027020601",
+  "league": "L1",
+  "team": "Auxerre",
+  "opponent": "Monaco",
+  "arena": "Stade de l'Abbé-Deschamps",
+  "city": "Auxerre, France",
+  "date": "2027-02-06T20:00Z"
+},
+
+{
+  "id": "L1_2027020602",
+  "league": "L1",
+  "team": "Le Havre",
+  "opponent": "Toulouse",
+  "arena": "Stade CMA CGM Océane",
+  "city": "Le Havre, France",
+  "date": "2027-02-06T20:00Z"
+},
+
+{
+  "id": "L1_2027020603",
+  "league": "L1",
+  "team": "RC Lens",
+  "opponent": "Angers",
+  "arena": "Stade Bollaert-Delelis",
+  "city": "Lens, France",
+  "date": "2027-02-06T20:00Z"
+},
+
+{
+  "id": "L1_2027020604",
+  "league": "L1",
+  "team": "Lorient",
+  "opponent": "Le Mans",
+  "arena": "Stade du Moustoir - Yves Allainmat",
+  "city": "Lorient, France",
+  "date": "2027-02-06T20:00Z"
+},
+
+{
+  "id": "L1_2027020605",
+  "league": "L1",
+  "team": "Nice",
+  "opponent": "Brest",
+  "arena": "Allianz Riviera",
+  "city": "Nice, France",
+  "date": "2027-02-06T20:00Z"
+},
+
+{
+  "id": "L1_2027020606",
+  "league": "L1",
+  "team": "Stade Rennais",
+  "opponent": "Lyon",
+  "arena": "Roazhon Park",
+  "city": "Rennes, France",
+  "date": "2027-02-06T20:00Z"
+},
+
+{
+  "id": "L1_2027020607",
+  "league": "L1",
+  "team": "Strasbourg",
+  "opponent": "Paris",
+  "arena": "Stade de la Meinau",
+  "city": "Strasbourg, France",
+  "date": "2027-02-06T20:00Z"
+},
+
+{
+  "id": "L1_2027020608",
+  "league": "L1",
+  "team": "Troyes",
+  "opponent": "Lille",
+  "arena": "Stade de l'Aube",
+  "city": "Troyes, France",
+  "date": "2027-02-06T20:00Z"
+},
+
+{
+  "id": "L1_2027020709",
+  "league": "L1",
+  "team": "Paris Saint-Germain",
+  "opponent": "Marseille",
+  "arena": "Parc des Princes",
+  "city": "Paris, France",
+  "date": "2027-02-07T19:45Z"
+},
+
+{
+  "id": "L1_2027021310",
+  "league": "L1",
+  "team": "Auxerre",
+  "opponent": "Strasbourg",
+  "arena": "Stade de l'Abbé-Deschamps",
+  "city": "Auxerre, France",
+  "date": "2027-02-13T20:00Z"
+},
+
+{
+  "id": "L1_2027021311",
+  "league": "L1",
+  "team": "Brest",
+  "opponent": "Stade Rennais",
+  "arena": "Stade Francis-Le Blé",
+  "city": "Brest, France",
+  "date": "2027-02-13T20:00Z"
+},
+
+{
+  "id": "L1_2027021312",
+  "league": "L1",
+  "team": "Le Mans",
+  "opponent": "Paris Saint-Germain",
+  "arena": "Stade Marie-Marvingt",
+  "city": "Le Mans, France",
+  "date": "2027-02-13T20:00Z"
+},
+
+{
+  "id": "L1_2027021313",
+  "league": "L1",
+  "team": "Lille",
+  "opponent": "Nice",
+  "arena": "Decathlon Arena – Stade Pierre-Mauroy",
+  "city": "Villeneuve-d'Ascq, France",
+  "date": "2027-02-13T20:00Z"
+},
+
+{
+  "id": "L1_2027021314",
+  "league": "L1",
+  "team": "Lorient",
+  "opponent": "Le Havre",
+  "arena": "Stade du Moustoir - Yves Allainmat",
+  "city": "Lorient, France",
+  "date": "2027-02-13T20:00Z"
+},
+
+{
+  "id": "L1_2027021315",
+  "league": "L1",
+  "team": "Lyon",
+  "opponent": "RC Lens",
+  "arena": "Groupama Stadium",
+  "city": "Décines-Charpieu, France",
+  "date": "2027-02-13T20:00Z"
+},
+
+{
+  "id": "L1_2027021316",
+  "league": "L1",
+  "team": "Marseille",
+  "opponent": "Angers",
+  "arena": "CEPAC Vélodrome",
+  "city": "Marseille, France",
+  "date": "2027-02-13T20:00Z"
+},
+
+{
+  "id": "L1_2027021317",
+  "league": "L1",
+  "team": "Paris",
+  "opponent": "Troyes",
+  "arena": "Stade Jean-Bouin",
+  "city": "Paris, France",
+  "date": "2027-02-13T20:00Z"
+},
+
+{
+  "id": "L1_2027021318",
+  "league": "L1",
+  "team": "Toulouse",
+  "opponent": "Monaco",
+  "arena": "Stadium de Toulouse",
+  "city": "Toulouse, France",
+  "date": "2027-02-13T20:00Z"
+},
+
+{
+  "id": "L1_2027022019",
+  "league": "L1",
+  "team": "Angers",
+  "opponent": "Paris",
+  "arena": "Stade Raymond Kopa",
+  "city": "Angers, France",
+  "date": "2027-02-20T20:00Z"
+},
+
+{
+  "id": "L1_2027022020",
+  "league": "L1",
+  "team": "Monaco",
+  "opponent": "Le Mans",
+  "arena": "Stade Louis II",
+  "city": "Monaco",
+  "date": "2027-02-20T20:00Z"
+},
+
+{
+  "id": "L1_2027022021",
+  "league": "L1",
+  "team": "Le Havre",
+  "opponent": "Lyon",
+  "arena": "Stade CMA CGM Océane",
+  "city": "Le Havre, France",
+  "date": "2027-02-20T20:00Z"
+},
+
+{
+  "id": "L1_2027022022",
+  "league": "L1",
+  "team": "RC Lens",
+  "opponent": "Troyes",
+  "arena": "Stade Bollaert-Delelis",
+  "city": "Lens, France",
+  "date": "2027-02-20T20:00Z"
+},
+
+{
+  "id": "L1_2027022023",
+  "league": "L1",
+  "team": "Lille",
+  "opponent": "Lorient",
+  "arena": "Decathlon Arena – Stade Pierre-Mauroy",
+  "city": "Villeneuve-d'Ascq, France",
+  "date": "2027-02-20T20:00Z"
+},
+
+{
+  "id": "L1_2027022024",
+  "league": "L1",
+  "team": "Nice",
+  "opponent": "Auxerre",
+  "arena": "Allianz Riviera",
+  "city": "Nice, France",
+  "date": "2027-02-20T20:00Z"
+},
+
+{
+  "id": "L1_2027022025",
+  "league": "L1",
+  "team": "Paris Saint-Germain",
+  "opponent": "Brest",
+  "arena": "Parc des Princes",
+  "city": "Paris, France",
+  "date": "2027-02-20T20:00Z"
+},
+
+{
+  "id": "L1_2027022026",
+  "league": "L1",
+  "team": "Stade Rennais",
+  "opponent": "Toulouse",
+  "arena": "Roazhon Park",
+  "city": "Rennes, France",
+  "date": "2027-02-20T20:00Z"
+},
+
+{
+  "id": "L1_2027022027",
+  "league": "L1",
+  "team": "Strasbourg",
+  "opponent": "Marseille",
+  "arena": "Stade de la Meinau",
+  "city": "Strasbourg, France",
+  "date": "2027-02-20T20:00Z"
+},
+
+{
+  "id": "L1_2027022728",
+  "league": "L1",
+  "team": "Auxerre",
+  "opponent": "Lille",
+  "arena": "Stade de l'Abbé-Deschamps",
+  "city": "Auxerre, France",
+  "date": "2027-02-27T20:00Z"
+},
+
+{
+  "id": "L1_2027022729",
+  "league": "L1",
+  "team": "Brest",
+  "opponent": "Monaco",
+  "arena": "Stade Francis-Le Blé",
+  "city": "Brest, France",
+  "date": "2027-02-27T20:00Z"
+},
+
+{
+  "id": "L1_2027022730",
+  "league": "L1",
+  "team": "Le Mans",
+  "opponent": "Paris",
+  "arena": "Stade Marie-Marvingt",
+  "city": "Le Mans, France",
+  "date": "2027-02-27T20:00Z"
+},
+
+{
+  "id": "L1_2027022731",
+  "league": "L1",
+  "team": "Lorient",
+  "opponent": "Angers",
+  "arena": "Stade du Moustoir - Yves Allainmat",
+  "city": "Lorient, France",
+  "date": "2027-02-27T20:00Z"
+},
+
+{
+  "id": "L1_2027022732",
+  "league": "L1",
+  "team": "Lyon",
+  "opponent": "Toulouse",
+  "arena": "Groupama Stadium",
+  "city": "Décines-Charpieu, France",
+  "date": "2027-02-27T20:00Z"
+},
+
+{
+  "id": "L1_2027022733",
+  "league": "L1",
+  "team": "Marseille",
+  "opponent": "Stade Rennais",
+  "arena": "CEPAC Vélodrome",
+  "city": "Marseille, France",
+  "date": "2027-02-27T20:00Z"
+},
+
+{
+  "id": "L1_2027022734",
+  "league": "L1",
+  "team": "Strasbourg",
+  "opponent": "Le Havre",
+  "arena": "Stade de la Meinau",
+  "city": "Strasbourg, France",
+  "date": "2027-02-27T20:00Z"
+},
+
+{
+  "id": "L1_2027022735",
+  "league": "L1",
+  "team": "Troyes",
+  "opponent": "Nice",
+  "arena": "Stade de l'Aube",
+  "city": "Troyes, France",
+  "date": "2027-02-27T20:00Z"
+},
+
+{
+  "id": "L1_2027022836",
+  "league": "L1",
+  "team": "Paris Saint-Germain",
+  "opponent": "RC Lens",
+  "arena": "Parc des Princes",
+  "city": "Paris, France",
+  "date": "2027-02-28T19:45Z"
+},
+
+{
+  "id": "L1_2027030601",
+  "league": "L1",
+  "team": "Angers",
+  "opponent": "Auxerre",
+  "arena": "Stade Raymond Kopa",
+  "city": "Angers, France",
+  "date": "2027-03-06T20:00Z"
+},
+
+{
+  "id": "L1_2027030602",
+  "league": "L1",
+  "team": "Monaco",
+  "opponent": "Lyon",
+  "arena": "Stade Louis II",
+  "city": "Monaco",
+  "date": "2027-03-06T20:00Z"
+},
+
+{
+  "id": "L1_2027030603",
+  "league": "L1",
+  "team": "Le Havre",
+  "opponent": "Nice",
+  "arena": "Stade CMA CGM Océane",
+  "city": "Le Havre, France",
+  "date": "2027-03-06T20:00Z"
+},
+
+{
+  "id": "L1_2027030604",
+  "league": "L1",
+  "team": "RC Lens",
+  "opponent": "Strasbourg",
+  "arena": "Stade Bollaert-Delelis",
+  "city": "Lens, France",
+  "date": "2027-03-06T20:00Z"
+},
+
+{
+  "id": "L1_2027030605",
+  "league": "L1",
+  "team": "Lille",
+  "opponent": "Marseille",
+  "arena": "Decathlon Arena – Stade Pierre-Mauroy",
+  "city": "Villeneuve-d'Ascq, France",
+  "date": "2027-03-06T20:00Z"
+},
+
+{
+  "id": "L1_2027030606",
+  "league": "L1",
+  "team": "Paris",
+  "opponent": "Brest",
+  "arena": "Stade Jean-Bouin",
+  "city": "Paris, France",
+  "date": "2027-03-06T20:00Z"
+},
+
+{
+  "id": "L1_2027030607",
+  "league": "L1",
+  "team": "Paris Saint-Germain",
+  "opponent": "Stade Rennais",
+  "arena": "Parc des Princes",
+  "city": "Paris, France",
+  "date": "2027-03-06T20:00Z"
+},
+
+{
+  "id": "L1_2027030608",
+  "league": "L1",
+  "team": "Toulouse",
+  "opponent": "Le Mans",
+  "arena": "Stadium de Toulouse",
+  "city": "Toulouse, France",
+  "date": "2027-03-06T20:00Z"
+},
+
+{
+  "id": "L1_2027030609",
+  "league": "L1",
+  "team": "Troyes",
+  "opponent": "Lorient",
+  "arena": "Stade de l'Aube",
+  "city": "Troyes, France",
+  "date": "2027-03-06T20:00Z"
+},
+
+{
+  "id": "L1_2027031310",
+  "league": "L1",
+  "team": "Auxerre",
+  "opponent": "Paris Saint-Germain",
+  "arena": "Stade de l'Abbé-Deschamps",
+  "city": "Auxerre, France",
+  "date": "2027-03-13T20:00Z"
+},
+
+{
+  "id": "L1_2027031311",
+  "league": "L1",
+  "team": "Brest",
+  "opponent": "Lille",
+  "arena": "Stade Francis-Le Blé",
+  "city": "Brest, France",
+  "date": "2027-03-13T20:00Z"
+},
+
+{
+  "id": "L1_2027031312",
+  "league": "L1",
+  "team": "Le Havre",
+  "opponent": "RC Lens",
+  "arena": "Stade CMA CGM Océane",
+  "city": "Le Havre, France",
+  "date": "2027-03-13T20:00Z"
+},
+
+{
+  "id": "L1_2027031313",
+  "league": "L1",
+  "team": "Le Mans",
+  "opponent": "Stade Rennais",
+  "arena": "Stade Marie-Marvingt",
+  "city": "Le Mans, France",
+  "date": "2027-03-13T20:00Z"
+},
+
+{
+  "id": "L1_2027031314",
+  "league": "L1",
+  "team": "Lyon",
+  "opponent": "Troyes",
+  "arena": "Groupama Stadium",
+  "city": "Décines-Charpieu, France",
+  "date": "2027-03-13T20:00Z"
+},
+
+{
+  "id": "L1_2027031315",
+  "league": "L1",
+  "team": "Marseille",
+  "opponent": "Monaco",
+  "arena": "CEPAC Vélodrome",
+  "city": "Marseille, France",
+  "date": "2027-03-13T20:00Z"
+},
+
+{
+  "id": "L1_2027031316",
+  "league": "L1",
+  "team": "Nice",
+  "opponent": "Toulouse",
+  "arena": "Allianz Riviera",
+  "city": "Nice, France",
+  "date": "2027-03-13T20:00Z"
+},
+
+{
+  "id": "L1_2027031317",
+  "league": "L1",
+  "team": "Paris",
+  "opponent": "Lorient",
+  "arena": "Stade Jean-Bouin",
+  "city": "Paris, France",
+  "date": "2027-03-13T20:00Z"
+},
+
+{
+  "id": "L1_2027031318",
+  "league": "L1",
+  "team": "Strasbourg",
+  "opponent": "Angers",
+  "arena": "Stade de la Meinau",
+  "city": "Strasbourg, France",
+  "date": "2027-03-13T20:00Z"
+},
+
+{
+  "id": "L1_2027032019",
+  "league": "L1",
+  "team": "Angers",
+  "opponent": "Le Mans",
+  "arena": "Stade Raymond Kopa",
+  "city": "Angers, France",
+  "date": "2027-03-20T18:00Z"
+},
+
+{
+  "id": "L1_2027032020",
+  "league": "L1",
+  "team": "Monaco",
+  "opponent": "Le Havre",
+  "arena": "Stade Louis II",
+  "city": "Monaco",
+  "date": "2027-03-20T18:00Z"
+},
+
+{
+  "id": "L1_2027032021",
+  "league": "L1",
+  "team": "RC Lens",
+  "opponent": "Lille",
+  "arena": "Stade Bollaert-Delelis",
+  "city": "Lens, France",
+  "date": "2027-03-20T18:00Z"
+},
+
+{
+  "id": "L1_2027032022",
+  "league": "L1",
+  "team": "Lorient",
+  "opponent": "Nice",
+  "arena": "Stade du Moustoir - Yves Allainmat",
+  "city": "Lorient, France",
+  "date": "2027-03-20T18:00Z"
+},
+
+{
+  "id": "L1_2027032023",
+  "league": "L1",
+  "team": "Paris Saint-Germain",
+  "opponent": "Strasbourg",
+  "arena": "Parc des Princes",
+  "city": "Paris, France",
+  "date": "2027-03-20T18:00Z"
+},
+
+{
+  "id": "L1_2027032024",
+  "league": "L1",
+  "team": "Stade Rennais",
+  "opponent": "Paris",
+  "arena": "Roazhon Park",
+  "city": "Rennes, France",
+  "date": "2027-03-20T18:00Z"
+},
+
+{
+  "id": "L1_2027032025",
+  "league": "L1",
+  "team": "Toulouse",
+  "opponent": "Brest",
+  "arena": "Stadium de Toulouse",
+  "city": "Toulouse, France",
+  "date": "2027-03-20T18:00Z"
+},
+
+{
+  "id": "L1_2027032026",
+  "league": "L1",
+  "team": "Troyes",
+  "opponent": "Auxerre",
+  "arena": "Stade de l'Aube",
+  "city": "Troyes, France",
+  "date": "2027-03-20T18:00Z"
+},
+
+{
+  "id": "L1_2027032127",
+  "league": "L1",
+  "team": "Marseille",
+  "opponent": "Lyon",
+  "arena": "CEPAC Vélodrome",
+  "city": "Marseille, France",
+  "date": "2027-03-21T19:45Z"
+},
+
+{
+  "id": "L1_2027040301",
+  "league": "L1",
+  "team": "Auxerre",
+  "opponent": "RC Lens",
+  "arena": "Stade de l'Abbé-Deschamps",
+  "city": "Auxerre, France",
+  "date": "2027-04-03T18:00Z"
+},
+
+{
+  "id": "L1_2027040302",
+  "league": "L1",
+  "team": "Angers",
+  "opponent": "Monaco",
+  "arena": "Stade Raymond Kopa",
+  "city": "Angers, France",
+  "date": "2027-04-03T18:00Z"
+},
+
+{
+  "id": "L1_2027040303",
+  "league": "L1",
+  "team": "Brest",
+  "opponent": "Lorient",
+  "arena": "Stade Francis-Le Blé",
+  "city": "Brest, France",
+  "date": "2027-04-03T18:00Z"
+},
+
+{
+  "id": "L1_2027040304",
+  "league": "L1",
+  "team": "Le Havre",
+  "opponent": "Troyes",
+  "arena": "Stade CMA CGM Océane",
+  "city": "Le Havre, France",
+  "date": "2027-04-03T18:00Z"
+},
+
+{
+  "id": "L1_2027040305",
+  "league": "L1",
+  "team": "Le Mans",
+  "opponent": "Marseille",
+  "arena": "Stade Marie-Marvingt",
+  "city": "Le Mans, France",
+  "date": "2027-04-03T18:00Z"
+},
+
+{
+  "id": "L1_2027040306",
+  "league": "L1",
+  "team": "Lille",
+  "opponent": "Stade Rennais",
+  "arena": "Decathlon Arena – Stade Pierre-Mauroy",
+  "city": "Villeneuve-d'Ascq, France",
+  "date": "2027-04-03T18:00Z"
+},
+
+{
+  "id": "L1_2027040307",
+  "league": "L1",
+  "team": "Nice",
+  "opponent": "Lyon",
+  "arena": "Allianz Riviera",
+  "city": "Nice, France",
+  "date": "2027-04-03T18:00Z"
+},
+
+{
+  "id": "L1_2027040308",
+  "league": "L1",
+  "team": "Paris",
+  "opponent": "Paris Saint-Germain",
+  "arena": "Stade Jean-Bouin",
+  "city": "Paris, France",
+  "date": "2027-04-03T18:00Z"
+},
+
+{
+  "id": "L1_2027040309",
+  "league": "L1",
+  "team": "Strasbourg",
+  "opponent": "Toulouse",
+  "arena": "Stade de la Meinau",
+  "city": "Strasbourg, France",
+  "date": "2027-04-03T18:00Z"
+},
+
+{
+  "id": "L1_2027041010",
+  "league": "L1",
+  "team": "Monaco",
+  "opponent": "Stade Rennais",
+  "arena": "Stade Louis II",
+  "city": "Monaco",
+  "date": "2027-04-10T18:00Z"
+},
+
+{
+  "id": "L1_2027041011",
+  "league": "L1",
+  "team": "Le Mans",
+  "opponent": "Auxerre",
+  "arena": "Stade Marie-Marvingt",
+  "city": "Le Mans, France",
+  "date": "2027-04-10T18:00Z"
+},
+
+{
+  "id": "L1_2027041012",
+  "league": "L1",
+  "team": "Lille",
+  "opponent": "Toulouse",
+  "arena": "Decathlon Arena – Stade Pierre-Mauroy",
+  "city": "Villeneuve-d'Ascq, France",
+  "date": "2027-04-10T18:00Z"
+},
+
+{
+  "id": "L1_2027041013",
+  "league": "L1",
+  "team": "Lorient",
+  "opponent": "RC Lens",
+  "arena": "Stade du Moustoir - Yves Allainmat",
+  "city": "Lorient, France",
+  "date": "2027-04-10T18:00Z"
+},
+
+{
+  "id": "L1_2027041014",
+  "league": "L1",
+  "team": "Lyon",
+  "opponent": "Strasbourg",
+  "arena": "Groupama Stadium",
+  "city": "Décines-Charpieu, France",
+  "date": "2027-04-10T18:00Z"
+},
+
+{
+  "id": "L1_2027041015",
+  "league": "L1",
+  "team": "Marseille",
+  "opponent": "Brest",
+  "arena": "CEPAC Vélodrome",
+  "city": "Marseille, France",
+  "date": "2027-04-10T18:00Z"
+},
+
+{
+  "id": "L1_2027041016",
+  "league": "L1",
+  "team": "Nice",
+  "opponent": "Paris",
+  "arena": "Allianz Riviera",
+  "city": "Nice, France",
+  "date": "2027-04-10T18:00Z"
+},
+
+{
+  "id": "L1_2027041017",
+  "league": "L1",
+  "team": "Paris Saint-Germain",
+  "opponent": "Le Havre",
+  "arena": "Parc des Princes",
+  "city": "Paris, France",
+  "date": "2027-04-10T18:00Z"
+},
+
+{
+  "id": "L1_2027041018",
+  "league": "L1",
+  "team": "Troyes",
+  "opponent": "Angers",
+  "arena": "Stade de l'Aube",
+  "city": "Troyes, France",
+  "date": "2027-04-10T18:00Z"
+},
+
+{
+  "id": "L1_2027041719",
+  "league": "L1",
+  "team": "Auxerre",
+  "opponent": "Lorient",
+  "arena": "Stade de l'Abbé-Deschamps",
+  "city": "Auxerre, France",
+  "date": "2027-04-17T18:00Z"
+},
+
+{
+  "id": "L1_2027041720",
+  "league": "L1",
+  "team": "Angers",
+  "opponent": "Lyon",
+  "arena": "Stade Raymond Kopa",
+  "city": "Angers, France",
+  "date": "2027-04-17T18:00Z"
+},
+
+{
+  "id": "L1_2027041721",
+  "league": "L1",
+  "team": "Monaco",
+  "opponent": "Strasbourg",
+  "arena": "Stade Louis II",
+  "city": "Monaco",
+  "date": "2027-04-17T18:00Z"
+},
+
+{
+  "id": "L1_2027041722",
+  "league": "L1",
+  "team": "Brest",
+  "opponent": "Le Mans",
+  "arena": "Stade Francis-Le Blé",
+  "city": "Brest, France",
+  "date": "2027-04-17T18:00Z"
+},
+
+{
+  "id": "L1_2027041723",
+  "league": "L1",
+  "team": "Le Havre",
+  "opponent": "Marseille",
+  "arena": "Stade CMA CGM Océane",
+  "city": "Le Havre, France",
+  "date": "2027-04-17T18:00Z"
+},
+
+{
+  "id": "L1_2027041724",
+  "league": "L1",
+  "team": "RC Lens",
+  "opponent": "Nice",
+  "arena": "Stade Bollaert-Delelis",
+  "city": "Lens, France",
+  "date": "2027-04-17T18:00Z"
+},
+
+{
+  "id": "L1_2027041725",
+  "league": "L1",
+  "team": "Paris Saint-Germain",
+  "opponent": "Lille",
+  "arena": "Parc des Princes",
+  "city": "Paris, France",
+  "date": "2027-04-17T18:00Z"
+},
+
+{
+  "id": "L1_2027041726",
+  "league": "L1",
+  "team": "Stade Rennais",
+  "opponent": "Troyes",
+  "arena": "Roazhon Park",
+  "city": "Rennes, France",
+  "date": "2027-04-17T18:00Z"
+},
+
+{
+  "id": "L1_2027041727",
+  "league": "L1",
+  "team": "Toulouse",
+  "opponent": "Paris",
+  "arena": "Stadium de Toulouse",
+  "city": "Toulouse, France",
+  "date": "2027-04-17T18:00Z"
+},
+
+{
+  "id": "L1_2027042428",
+  "league": "L1",
+  "team": "Le Mans",
+  "opponent": "Le Havre",
+  "arena": "Stade Marie-Marvingt",
+  "city": "Le Mans, France",
+  "date": "2027-04-24T18:00Z"
+},
+
+{
+  "id": "L1_2027042429",
+  "league": "L1",
+  "team": "Lille",
+  "opponent": "Monaco",
+  "arena": "Decathlon Arena – Stade Pierre-Mauroy",
+  "city": "Villeneuve-d'Ascq, France",
+  "date": "2027-04-24T18:00Z"
+},
+
+{
+  "id": "L1_2027042430",
+  "league": "L1",
+  "team": "Lorient",
+  "opponent": "Paris Saint-Germain",
+  "arena": "Stade du Moustoir - Yves Allainmat",
+  "city": "Lorient, France",
+  "date": "2027-04-24T18:00Z"
+},
+
+{
+  "id": "L1_2027042431",
+  "league": "L1",
+  "team": "Lyon",
+  "opponent": "Brest",
+  "arena": "Groupama Stadium",
+  "city": "Décines-Charpieu, France",
+  "date": "2027-04-24T18:00Z"
+},
+
+{
+  "id": "L1_2027042432",
+  "league": "L1",
+  "team": "Marseille",
+  "opponent": "Auxerre",
+  "arena": "CEPAC Vélodrome",
+  "city": "Marseille, France",
+  "date": "2027-04-24T18:00Z"
+},
+
+{
+  "id": "L1_2027042433",
+  "league": "L1",
+  "team": "Nice",
+  "opponent": "Angers",
+  "arena": "Allianz Riviera",
+  "city": "Nice, France",
+  "date": "2027-04-24T18:00Z"
+},
+
+{
+  "id": "L1_2027042434",
+  "league": "L1",
+  "team": "Paris",
+  "opponent": "RC Lens",
+  "arena": "Stade Jean-Bouin",
+  "city": "Paris, France",
+  "date": "2027-04-24T18:00Z"
+},
+
+{
+  "id": "L1_2027042435",
+  "league": "L1",
+  "team": "Strasbourg",
+  "opponent": "Stade Rennais",
+  "arena": "Stade de la Meinau",
+  "city": "Strasbourg, France",
+  "date": "2027-04-24T18:00Z"
+},
+
+{
+  "id": "L1_2027042436",
+  "league": "L1",
+  "team": "Troyes",
+  "opponent": "Toulouse",
+  "arena": "Stade de l'Aube",
+  "city": "Troyes, France",
+  "date": "2027-04-24T18:00Z"
+},
+
+{
+  "id": "L1_2027050101",
+  "league": "L1",
+  "team": "Auxerre",
+  "opponent": "Lyon",
+  "arena": "Stade de l'Abbé-Deschamps",
+  "city": "Auxerre, France",
+  "date": "2027-05-01T18:00Z"
+},
+
+{
+  "id": "L1_2027050102",
+  "league": "L1",
+  "team": "Monaco",
+  "opponent": "Lorient",
+  "arena": "Stade Louis II",
+  "city": "Monaco",
+  "date": "2027-05-01T18:00Z"
+},
+
+{
+  "id": "L1_2027050103",
+  "league": "L1",
+  "team": "Le Havre",
+  "opponent": "Paris",
+  "arena": "Stade CMA CGM Océane",
+  "city": "Le Havre, France",
+  "date": "2027-05-01T18:00Z"
+},
+
+{
+  "id": "L1_2027050104",
+  "league": "L1",
+  "team": "RC Lens",
+  "opponent": "Le Mans",
+  "arena": "Stade Bollaert-Delelis",
+  "city": "Lens, France",
+  "date": "2027-05-01T18:00Z"
+},
+
+{
+  "id": "L1_2027050105",
+  "league": "L1",
+  "team": "Paris Saint-Germain",
+  "opponent": "Angers",
+  "arena": "Parc des Princes",
+  "city": "Paris, France",
+  "date": "2027-05-01T18:00Z"
+},
+
+{
+  "id": "L1_2027050106",
+  "league": "L1",
+  "team": "Stade Rennais",
+  "opponent": "Nice",
+  "arena": "Roazhon Park",
+  "city": "Rennes, France",
+  "date": "2027-05-01T18:00Z"
+},
+
+{
+  "id": "L1_2027050107",
+  "league": "L1",
+  "team": "Strasbourg",
+  "opponent": "Lille",
+  "arena": "Stade de la Meinau",
+  "city": "Strasbourg, France",
+  "date": "2027-05-01T18:00Z"
+},
+
+{
+  "id": "L1_2027050108",
+  "league": "L1",
+  "team": "Toulouse",
+  "opponent": "Marseille",
+  "arena": "Stadium de Toulouse",
+  "city": "Toulouse, France",
+  "date": "2027-05-01T18:00Z"
+},
+
+{
+  "id": "L1_2027050109",
+  "league": "L1",
+  "team": "Troyes",
+  "opponent": "Brest",
+  "arena": "Stade de l'Aube",
+  "city": "Troyes, France",
+  "date": "2027-05-01T18:00Z"
+},
+
+{
+  "id": "L1_2027050810",
+  "league": "L1",
+  "team": "Angers",
+  "opponent": "Toulouse",
+  "arena": "Stade Raymond Kopa",
+  "city": "Angers, France",
+  "date": "2027-05-08T18:00Z"
+},
+
+{
+  "id": "L1_2027050811",
+  "league": "L1",
+  "team": "Brest",
+  "opponent": "Auxerre",
+  "arena": "Stade Francis-Le Blé",
+  "city": "Brest, France",
+  "date": "2027-05-08T18:00Z"
+},
+
+{
+  "id": "L1_2027050812",
+  "league": "L1",
+  "team": "Le Mans",
+  "opponent": "Troyes",
+  "arena": "Stade Marie-Marvingt",
+  "city": "Le Mans, France",
+  "date": "2027-05-08T18:00Z"
+},
+
+{
+  "id": "L1_2027050813",
+  "league": "L1",
+  "team": "RC Lens",
+  "opponent": "Monaco",
+  "arena": "Stade Bollaert-Delelis",
+  "city": "Lens, France",
+  "date": "2027-05-08T18:00Z"
+},
+
+{
+  "id": "L1_2027050814",
+  "league": "L1",
+  "team": "Lorient",
+  "opponent": "Strasbourg",
+  "arena": "Stade du Moustoir - Yves Allainmat",
+  "city": "Lorient, France",
+  "date": "2027-05-08T18:00Z"
+},
+
+{
+  "id": "L1_2027050815",
+  "league": "L1",
+  "team": "Nice",
+  "opponent": "Marseille",
+  "arena": "Allianz Riviera",
+  "city": "Nice, France",
+  "date": "2027-05-08T18:00Z"
+},
+
+{
+  "id": "L1_2027050816",
+  "league": "L1",
+  "team": "Paris",
+  "opponent": "Lille",
+  "arena": "Stade Jean-Bouin",
+  "city": "Paris, France",
+  "date": "2027-05-08T18:00Z"
+},
+
+{
+  "id": "L1_2027050817",
+  "league": "L1",
+  "team": "Stade Rennais",
+  "opponent": "Le Havre",
+  "arena": "Roazhon Park",
+  "city": "Rennes, France",
+  "date": "2027-05-08T18:00Z"
+},
+
+{
+  "id": "L1_2027050918",
+  "league": "L1",
+  "team": "Lyon",
+  "opponent": "Paris Saint-Germain",
+  "arena": "Groupama Stadium",
+  "city": "Décines-Charpieu, France",
+  "date": "2027-05-09T18:45Z"
+},
+
+{
+  "id": "L1_2027051619",
+  "league": "L1",
+  "team": "Auxerre",
+  "opponent": "Stade Rennais",
+  "arena": "Stade de l'Abbé-Deschamps",
+  "city": "Auxerre, France",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "L1_2027051620",
+  "league": "L1",
+  "team": "Monaco",
+  "opponent": "Paris",
+  "arena": "Stade Louis II",
+  "city": "Monaco",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "L1_2027051621",
+  "league": "L1",
+  "team": "Brest",
+  "opponent": "Le Havre",
+  "arena": "Stade Francis-Le Blé",
+  "city": "Brest, France",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "L1_2027051622",
+  "league": "L1",
+  "team": "Lille",
+  "opponent": "Angers",
+  "arena": "Decathlon Arena – Stade Pierre-Mauroy",
+  "city": "Villeneuve-d'Ascq, France",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "L1_2027051623",
+  "league": "L1",
+  "team": "Lyon",
+  "opponent": "Le Mans",
+  "arena": "Groupama Stadium",
+  "city": "Décines-Charpieu, France",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "L1_2027051624",
+  "league": "L1",
+  "team": "Marseille",
+  "opponent": "RC Lens",
+  "arena": "CEPAC Vélodrome",
+  "city": "Marseille, France",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "L1_2027051625",
+  "league": "L1",
+  "team": "Paris Saint-Germain",
+  "opponent": "Nice",
+  "arena": "Parc des Princes",
+  "city": "Paris, France",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "L1_2027051626",
+  "league": "L1",
+  "team": "Strasbourg",
+  "opponent": "Troyes",
+  "arena": "Stade de la Meinau",
+  "city": "Strasbourg, France",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "L1_2027051627",
+  "league": "L1",
+  "team": "Toulouse",
+  "opponent": "Lorient",
+  "arena": "Stadium de Toulouse",
+  "city": "Toulouse, France",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "L1_2027052228",
+  "league": "L1",
+  "team": "Angers",
+  "opponent": "Brest",
+  "arena": "Stade Raymond Kopa",
+  "city": "Angers, France",
+  "date": "2027-05-22T18:00Z"
+},
+
+{
+  "id": "L1_2027052229",
+  "league": "L1",
+  "team": "Le Havre",
+  "opponent": "Lille",
+  "arena": "Stade CMA CGM Océane",
+  "city": "Le Havre, France",
+  "date": "2027-05-22T18:00Z"
+},
+
+{
+  "id": "L1_2027052230",
+  "league": "L1",
+  "team": "Le Mans",
+  "opponent": "Strasbourg",
+  "arena": "Stade Marie-Marvingt",
+  "city": "Le Mans, France",
+  "date": "2027-05-22T18:00Z"
+},
+
+{
+  "id": "L1_2027052231",
+  "league": "L1",
+  "team": "RC Lens",
+  "opponent": "Stade Rennais",
+  "arena": "Stade Bollaert-Delelis",
+  "city": "Lens, France",
+  "date": "2027-05-22T18:00Z"
+},
+
+{
+  "id": "L1_2027052232",
+  "league": "L1",
+  "team": "Lorient",
+  "opponent": "Lyon",
+  "arena": "Stade du Moustoir - Yves Allainmat",
+  "city": "Lorient, France",
+  "date": "2027-05-22T18:00Z"
+},
+
+{
+  "id": "L1_2027052233",
+  "league": "L1",
+  "team": "Nice",
+  "opponent": "Monaco",
+  "arena": "Allianz Riviera",
+  "city": "Nice, France",
+  "date": "2027-05-22T18:00Z"
+},
+
+{
+  "id": "L1_2027052234",
+  "league": "L1",
+  "team": "Paris",
+  "opponent": "Marseille",
+  "arena": "Stade Jean-Bouin",
+  "city": "Paris, France",
+  "date": "2027-05-22T18:00Z"
+},
+
+{
+  "id": "L1_2027052235",
+  "league": "L1",
+  "team": "Toulouse",
+  "opponent": "Auxerre",
+  "arena": "Stadium de Toulouse",
+  "city": "Toulouse, France",
+  "date": "2027-05-22T18:00Z"
+},
+
+{
+  "id": "L1_2027052236",
+  "league": "L1",
+  "team": "Troyes",
+  "opponent": "Paris Saint-Germain",
+  "arena": "Stade de l'Aube",
+  "city": "Troyes, France",
+  "date": "2027-05-22T18:00Z"
+},
+
+{
+  "id": "L1_2027052937",
+  "league": "L1",
+  "team": "Auxerre",
+  "opponent": "Le Havre",
+  "arena": "Stade de l'Abbé-Deschamps",
+  "city": "Auxerre, France",
+  "date": "2027-05-29T18:00Z"
+},
+
+{
+  "id": "L1_2027052938",
+  "league": "L1",
+  "team": "Monaco",
+  "opponent": "Troyes",
+  "arena": "Stade Louis II",
+  "city": "Monaco",
+  "date": "2027-05-29T18:00Z"
+},
+
+{
+  "id": "L1_2027052939",
+  "league": "L1",
+  "team": "Brest",
+  "opponent": "RC Lens",
+  "arena": "Stade Francis-Le Blé",
+  "city": "Brest, France",
+  "date": "2027-05-29T18:00Z"
+},
+
+{
+  "id": "L1_2027052940",
+  "league": "L1",
+  "team": "Lille",
+  "opponent": "Le Mans",
+  "arena": "Decathlon Arena – Stade Pierre-Mauroy",
+  "city": "Villeneuve-d'Ascq, France",
+  "date": "2027-05-29T18:00Z"
+},
+
+{
+  "id": "L1_2027052941",
+  "league": "L1",
+  "team": "Lyon",
+  "opponent": "Paris",
+  "arena": "Groupama Stadium",
+  "city": "Décines-Charpieu, France",
+  "date": "2027-05-29T18:00Z"
+},
+
+{
+  "id": "L1_2027052942",
+  "league": "L1",
+  "team": "Marseille",
+  "opponent": "Lorient",
+  "arena": "CEPAC Vélodrome",
+  "city": "Marseille, France",
+  "date": "2027-05-29T18:00Z"
+},
+
+{
+  "id": "L1_2027052943",
+  "league": "L1",
+  "team": "Paris Saint-Germain",
+  "opponent": "Toulouse",
+  "arena": "Parc des Princes",
+  "city": "Paris, France",
+  "date": "2027-05-29T18:00Z"
+},
+
+{
+  "id": "L1_2027052944",
+  "league": "L1",
+  "team": "Stade Rennais",
+  "opponent": "Angers",
+  "arena": "Roazhon Park",
+  "city": "Rennes, France",
+  "date": "2027-05-29T18:00Z"
+},
+
+{
+  "id": "L1_2027052945",
+  "league": "L1",
+  "team": "Strasbourg",
+  "opponent": "Nice",
+  "arena": "Stade de la Meinau",
+  "city": "Strasbourg, France",
+  "date": "2027-05-29T18:00Z"
 }  
 ]
