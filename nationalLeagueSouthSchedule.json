@@ -1047,5 +1047,1014 @@
   "arena": "The Optima Stadium",
   "city": "Weston-super-Mare, England",
   "date": "2026-12-28T15:00:00Z"
-}  
+},
+  {
+  "id": "ENLS_2027010201",
+  "league": "ENLS",
+  "team": "AFC Totton",
+  "opponent": "Truro City",
+  "arena": "Testwood Stadium",
+  "city": "Southampton, England",
+  "date": "2027-01-02T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027010202",
+  "league": "ENLS",
+  "team": "Billericay Town",
+  "opponent": "Folkestone",
+  "arena": "New Lodge",
+  "city": "Billericy, England",
+  "date": "2027-01-02T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027010203",
+  "league": "ENLS",
+  "team": "Braintree Town",
+  "opponent": "Ebbsfleet United",
+  "arena": "Cressing Road",
+  "city": "Braintree, England",
+  "date": "2027-01-02T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027010204",
+  "league": "ENLS",
+  "team": "Chesham United",
+  "opponent": "Dorking Wanderers",
+  "arena": "The Meadow",
+  "city": "Chesham, England",
+  "date": "2027-01-02T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027010205",
+  "league": "ENLS",
+  "team": "Dagenham & Redbridge",
+  "opponent": "Chelmsford City",
+  "arena": "Chigwell Construction Stadium",
+  "city": "Dagenham, England",
+  "date": "2027-01-02T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027010206",
+  "league": "ENLS",
+  "team": "Dover Athletic",
+  "opponent": "Maidstone United",
+  "arena": "Crabble",
+  "city": "Dover, England",
+  "date": "2027-01-02T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027010207",
+  "league": "ENLS",
+  "team": "Farnham Town",
+  "opponent": "Walton & Hersham",
+  "arena": "The Memorial Ground",
+  "city": "Farnham, England",
+  "date": "2027-01-02T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027010208",
+  "league": "ENLS",
+  "team": "Hampton & Richmond Borough",
+  "opponent": "Tonbridge Angels",
+  "arena": "The Cleo Saul Beveree Stadium",
+  "city": "Hampton, England",
+  "date": "2027-01-02T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027010209",
+  "league": "ENLS",
+  "team": "Horsham",
+  "opponent": "Hemel Hempstead Town",
+  "arena": "The Fusion Aviation Community Stadium",
+  "city": "Horsham, England",
+  "date": "2027-01-02T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027010210",
+  "league": "ENLS",
+  "team": "Maidenhead United",
+  "opponent": "Salisbury",
+  "arena": "York Road",
+  "city": "Maidenhead, England",
+  "date": "2027-01-02T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027010211",
+  "league": "ENLS",
+  "team": "Torquay United",
+  "opponent": "Farnborough",
+  "arena": "Plainmoor",
+  "city": "Torquay, England",
+  "date": "2027-01-02T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027010212",
+  "league": "ENLS",
+  "team": "Weston-super-Mare",
+  "opponent": "Slough Town",
+  "arena": "The Optima Stadium",
+  "city": "Weston-super-Mare, England",
+  "date": "2027-01-02T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027010913",
+  "league": "ENLS",
+  "team": "Chelmsford City",
+  "opponent": "Chesham United",
+  "arena": "The Dunmow Group Community Stadium",
+  "city": "Chelmsford, England",
+  "date": "2027-01-09T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027010914",
+  "league": "ENLS",
+  "team": "Dorking Wanderers",
+  "opponent": "Dover Athletic",
+  "arena": "Meadowbank Stadium",
+  "city": "Dorking, England",
+  "date": "2027-01-09T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027010915",
+  "league": "ENLS",
+  "team": "Ebbsfleet United",
+  "opponent": "Hampton & Richmond Borough",
+  "arena": "Stonebridge Road",
+  "city": "Gravesend, England",
+  "date": "2027-01-09T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027010916",
+  "league": "ENLS",
+  "team": "Farnborough",
+  "opponent": "Billericay Town",
+  "arena": "Saunders Transport Community Stadium",
+  "city": "Farnborough, England",
+  "date": "2027-01-09T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027010917",
+  "league": "ENLS",
+  "team": "Folkestone",
+  "opponent": "Weston-super-Mare",
+  "arena": "",
+  "city": "",
+  "date": "2027-01-09T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027010918",
+  "league": "ENLS",
+  "team": "Hemel Hempstead Town",
+  "opponent": "Dagenham & Redbridge",
+  "arena": "Vauxhall Road",
+  "city": "Hemel Hempstead, England",
+  "date": "2027-01-09T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027010919",
+  "league": "ENLS",
+  "team": "Maidstone United",
+  "opponent": "Horsham",
+  "arena": "Gallagher Stadium",
+  "city": "Maidstone, England",
+  "date": "2027-01-09T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027010920",
+  "league": "ENLS",
+  "team": "Salisbury",
+  "opponent": "Farnham Town",
+  "arena": "The Raymond McEnhill Stadium",
+  "city": "Salisbury, England",
+  "date": "2027-01-09T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027010921",
+  "league": "ENLS",
+  "team": "Slough Town",
+  "opponent": "Torquay United",
+  "arena": "Arbour Park",
+  "city": "Slough, England",
+  "date": "2027-01-09T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027010922",
+  "league": "ENLS",
+  "team": "Tonbridge Angels",
+  "opponent": "Maidenhead United",
+  "arena": "Longmead Stadium",
+  "city": "Tonbridge, England",
+  "date": "2027-01-09T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027010923",
+  "league": "ENLS",
+  "team": "Truro City",
+  "opponent": "Braintree Town",
+  "arena": "Truro City Stadium",
+  "city": "Truro, England",
+  "date": "2027-01-09T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027010924",
+  "league": "ENLS",
+  "team": "Walton & Hersham",
+  "opponent": "AFC Totton",
+  "arena": "Elmbridge Xcel Sports Hub",
+  "city": "Walton-on-Thames, England",
+  "date": "2027-01-09T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027011225",
+  "league": "ENLS",
+  "team": "Chesham United",
+  "opponent": "Salisbury",
+  "arena": "The Meadow",
+  "city": "Chesham, England",
+  "date": "2027-01-12T19:45:00Z"
+},
+
+{
+  "id": "ENLS_2027011226",
+  "league": "ENLS",
+  "team": "Folkestone",
+  "opponent": "Truro City",
+  "arena": "",
+  "city": "",
+  "date": "2027-01-12T19:45:00Z"
+},
+
+{
+  "id": "ENLS_2027011227",
+  "league": "ENLS",
+  "team": "Walton & Hersham",
+  "opponent": "Dover Athletic",
+  "arena": "Elmbridge Xcel Sports Hub",
+  "city": "Walton-on-Thames, England",
+  "date": "2027-01-12T19:45:00Z"
+},
+
+{
+  "id": "ENLS_2027011628",
+  "league": "ENLS",
+  "team": "AFC Totton",
+  "opponent": "Dover Athletic",
+  "arena": "Testwood Stadium",
+  "city": "Southampton, England",
+  "date": "2027-01-16T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027011629",
+  "league": "ENLS",
+  "team": "Braintree Town",
+  "opponent": "Dorking Wanderers",
+  "arena": "Cressing Road",
+  "city": "Braintree, England",
+  "date": "2027-01-16T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027011630",
+  "league": "ENLS",
+  "team": "Farnborough",
+  "opponent": "Walton & Hersham",
+  "arena": "Saunders Transport Community Stadium",
+  "city": "Farnborough, England",
+  "date": "2027-01-16T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027011631",
+  "league": "ENLS",
+  "team": "Folkestone",
+  "opponent": "Salisbury",
+  "arena": "",
+  "city": "",
+  "date": "2027-01-16T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027011632",
+  "league": "ENLS",
+  "team": "Hemel Hempstead Town",
+  "opponent": "Slough Town",
+  "arena": "Vauxhall Road",
+  "city": "Hemel Hempstead, England",
+  "date": "2027-01-16T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027011633",
+  "league": "ENLS",
+  "team": "Horsham",
+  "opponent": "Chelmsford City",
+  "arena": "The Fusion Aviation Community Stadium",
+  "city": "Horsham, England",
+  "date": "2027-01-16T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027011634",
+  "league": "ENLS",
+  "team": "Torquay United",
+  "opponent": "Maidenhead United",
+  "arena": "Plainmoor",
+  "city": "Torquay, England",
+  "date": "2027-01-16T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027011635",
+  "league": "ENLS",
+  "team": "Weston-super-Mare",
+  "opponent": "Farnham Town",
+  "arena": "The Optima Stadium",
+  "city": "Weston-super-Mare, England",
+  "date": "2027-01-16T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027011936",
+  "league": "ENLS",
+  "team": "Dover Athletic",
+  "opponent": "Billericay Town",
+  "arena": "Crabble",
+  "city": "Dover, England",
+  "date": "2027-01-19T19:45:00Z"
+},
+
+{
+  "id": "ENLS_2027011937",
+  "league": "ENLS",
+  "team": "Hampton & Richmond Borough",
+  "opponent": "Salisbury",
+  "arena": "The Cleo Saul Beveree Stadium",
+  "city": "Hampton, England",
+  "date": "2027-01-19T19:45:00Z"
+},
+
+{
+  "id": "ENLS_2027012338",
+  "league": "ENLS",
+  "team": "Billericay Town",
+  "opponent": "Maidenhead United",
+  "arena": "New Lodge",
+  "city": "Billericy, England",
+  "date": "2027-01-23T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027012339",
+  "league": "ENLS",
+  "team": "Chelmsford City",
+  "opponent": "Hampton & Richmond Borough",
+  "arena": "The Dunmow Group Community Stadium",
+  "city": "Chelmsford, England",
+  "date": "2027-01-23T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027012340",
+  "league": "ENLS",
+  "team": "Chesham United",
+  "opponent": "Horsham",
+  "arena": "The Meadow",
+  "city": "Chesham, England",
+  "date": "2027-01-23T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027012341",
+  "league": "ENLS",
+  "team": "Dagenham & Redbridge",
+  "opponent": "Weston-super-Mare",
+  "arena": "Chigwell Construction Stadium",
+  "city": "Dagenham, England",
+  "date": "2027-01-23T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027012342",
+  "league": "ENLS",
+  "team": "Dorking Wanderers",
+  "opponent": "Torquay United",
+  "arena": "Meadowbank Stadium",
+  "city": "Dorking, England",
+  "date": "2027-01-23T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027012343",
+  "league": "ENLS",
+  "team": "Dover Athletic",
+  "opponent": "Farnborough",
+  "arena": "Crabble",
+  "city": "Dover, England",
+  "date": "2027-01-23T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027012344",
+  "league": "ENLS",
+  "team": "Farnham Town",
+  "opponent": "Folkestone",
+  "arena": "The Memorial Ground",
+  "city": "Farnham, England",
+  "date": "2027-01-23T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027012345",
+  "league": "ENLS",
+  "team": "Maidstone United",
+  "opponent": "Braintree Town",
+  "arena": "Gallagher Stadium",
+  "city": "Maidstone, England",
+  "date": "2027-01-23T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027012346",
+  "league": "ENLS",
+  "team": "Salisbury",
+  "opponent": "Ebbsfleet United",
+  "arena": "The Raymond McEnhill Stadium",
+  "city": "Salisbury, England",
+  "date": "2027-01-23T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027012347",
+  "league": "ENLS",
+  "team": "Slough Town",
+  "opponent": "AFC Totton",
+  "arena": "Arbour Park",
+  "city": "Slough, England",
+  "date": "2027-01-23T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027012348",
+  "league": "ENLS",
+  "team": "Walton & Hersham",
+  "opponent": "Truro City",
+  "arena": "Elmbridge Xcel Sports Hub",
+  "city": "Walton-on-Thames, England",
+  "date": "2027-01-23T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027012649",
+  "league": "ENLS",
+  "team": "AFC Totton",
+  "opponent": "Salisbury",
+  "arena": "Testwood Stadium",
+  "city": "Southampton, England",
+  "date": "2027-01-26T19:45:00Z"
+},
+
+{
+  "id": "ENLS_2027012650",
+  "league": "ENLS",
+  "team": "Billericay Town",
+  "opponent": "Ebbsfleet United",
+  "arena": "New Lodge",
+  "city": "Billericy, England",
+  "date": "2027-01-26T19:45:00Z"
+},
+
+{
+  "id": "ENLS_2027012651",
+  "league": "ENLS",
+  "team": "Braintree Town",
+  "opponent": "Hemel Hempstead Town",
+  "arena": "Cressing Road",
+  "city": "Braintree, England",
+  "date": "2027-01-26T19:45:00Z"
+},
+
+{
+  "id": "ENLS_2027012652",
+  "league": "ENLS",
+  "team": "Chesham United",
+  "opponent": "Torquay United",
+  "arena": "The Meadow",
+  "city": "Chesham, England",
+  "date": "2027-01-26T19:45:00Z"
+},
+
+{
+  "id": "ENLS_2027012653",
+  "league": "ENLS",
+  "team": "Dorking Wanderers",
+  "opponent": "Folkestone",
+  "arena": "Meadowbank Stadium",
+  "city": "Dorking, England",
+  "date": "2027-01-26T19:45:00Z"
+},
+
+{
+  "id": "ENLS_2027012654",
+  "league": "ENLS",
+  "team": "Dover Athletic",
+  "opponent": "Hampton & Richmond Borough",
+  "arena": "Crabble",
+  "city": "Dover, England",
+  "date": "2027-01-26T19:45:00Z"
+},
+
+{
+  "id": "ENLS_2027012655",
+  "league": "ENLS",
+  "team": "Maidenhead United",
+  "opponent": "Farnham Town",
+  "arena": "York Road",
+  "city": "Maidenhead, England",
+  "date": "2027-01-26T19:45:00Z"
+},
+
+{
+  "id": "ENLS_2027012656",
+  "league": "ENLS",
+  "team": "Maidstone United",
+  "opponent": "Chelmsford City",
+  "arena": "Gallagher Stadium",
+  "city": "Maidstone, England",
+  "date": "2027-01-26T19:45:00Z"
+},
+
+{
+  "id": "ENLS_2027012657",
+  "league": "ENLS",
+  "team": "Tonbridge Angels",
+  "opponent": "Dagenham & Redbridge",
+  "arena": "Longmead Stadium",
+  "city": "Tonbridge, England",
+  "date": "2027-01-26T19:45:00Z"
+},
+
+{
+  "id": "ENLS_2027012658",
+  "league": "ENLS",
+  "team": "Truro City",
+  "opponent": "Horsham",
+  "arena": "Truro City Stadium",
+  "city": "Truro, England",
+  "date": "2027-01-26T19:45:00Z"
+},
+
+{
+  "id": "ENLS_2027012659",
+  "league": "ENLS",
+  "team": "Walton & Hersham",
+  "opponent": "Weston-super-Mare",
+  "arena": "Elmbridge Xcel Sports Hub",
+  "city": "Walton-on-Thames, England",
+  "date": "2027-01-26T19:45:00Z"
+},
+
+{
+  "id": "ENLS_2027012760",
+  "league": "ENLS",
+  "team": "Farnborough",
+  "opponent": "Slough Town",
+  "arena": "Saunders Transport Community Stadium",
+  "city": "Farnborough, England",
+  "date": "2027-01-27T19:45:00Z"
+},
+
+{
+  "id": "ENLS_2027013061",
+  "league": "ENLS",
+  "team": "Chelmsford City",
+  "opponent": "Walton & Hersham",
+  "arena": "The Dunmow Group Community Stadium",
+  "city": "Chelmsford, England",
+  "date": "2027-01-30T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027013062",
+  "league": "ENLS",
+  "team": "Dagenham & Redbridge",
+  "opponent": "AFC Totton",
+  "arena": "Chigwell Construction Stadium",
+  "city": "Dagenham, England",
+  "date": "2027-01-30T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027013063",
+  "league": "ENLS",
+  "team": "Ebbsfleet United",
+  "opponent": "Dorking Wanderers",
+  "arena": "Stonebridge Road",
+  "city": "Gravesend, England",
+  "date": "2027-01-30T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027013064",
+  "league": "ENLS",
+  "team": "Farnham Town",
+  "opponent": "Maidstone United",
+  "arena": "The Memorial Ground",
+  "city": "Farnham, England",
+  "date": "2027-01-30T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027013065",
+  "league": "ENLS",
+  "team": "Folkestone",
+  "opponent": "Maidenhead United",
+  "arena": "",
+  "city": "",
+  "date": "2027-01-30T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027013066",
+  "league": "ENLS",
+  "team": "Hampton & Richmond Borough",
+  "opponent": "Chesham United",
+  "arena": "The Cleo Saul Beveree Stadium",
+  "city": "Hampton, England",
+  "date": "2027-01-30T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027013067",
+  "league": "ENLS",
+  "team": "Hemel Hempstead Town",
+  "opponent": "Truro City",
+  "arena": "Vauxhall Road",
+  "city": "Hemel Hempstead, England",
+  "date": "2027-01-30T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027013068",
+  "league": "ENLS",
+  "team": "Horsham",
+  "opponent": "Dover Athletic",
+  "arena": "The Fusion Aviation Community Stadium",
+  "city": "Horsham, England",
+  "date": "2027-01-30T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027013069",
+  "league": "ENLS",
+  "team": "Salisbury",
+  "opponent": "Farnborough",
+  "arena": "The Raymond McEnhill Stadium",
+  "city": "Salisbury, England",
+  "date": "2027-01-30T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027013070",
+  "league": "ENLS",
+  "team": "Slough Town",
+  "opponent": "Billericay Town",
+  "arena": "Arbour Park",
+  "city": "Slough, England",
+  "date": "2027-01-30T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027013071",
+  "league": "ENLS",
+  "team": "Torquay United",
+  "opponent": "Braintree Town",
+  "arena": "Plainmoor",
+  "city": "Torquay, England",
+  "date": "2027-01-30T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027013072",
+  "league": "ENLS",
+  "team": "Weston-super-Mare",
+  "opponent": "Tonbridge Angels",
+  "arena": "The Optima Stadium",
+  "city": "Weston-super-Mare, England",
+  "date": "2027-01-30T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027020201",
+  "league": "ENLS",
+  "team": "Dover Athletic",
+  "opponent": "Hemel Hempstead Town",
+  "arena": "Crabble",
+  "city": "Dover, England",
+  "date": "2027-02-02T19:45:00Z"
+},
+
+{
+  "id": "ENLS_2027020202",
+  "league": "ENLS",
+  "team": "Ebbsfleet United",
+  "opponent": "Tonbridge Angels",
+  "arena": "Stonebridge Road",
+  "city": "Gravesend, England",
+  "date": "2027-02-02T19:45:00Z"
+},
+
+{
+  "id": "ENLS_2027020203",
+  "league": "ENLS",
+  "team": "Salisbury",
+  "opponent": "Dorking Wanderers",
+  "arena": "The Raymond McEnhill Stadium",
+  "city": "Salisbury, England",
+  "date": "2027-02-02T19:45:00Z"
+},
+
+{
+  "id": "ENLS_2027020204",
+  "league": "ENLS",
+  "team": "Truro City",
+  "opponent": "Maidstone United",
+  "arena": "Truro City Stadium",
+  "city": "Truro, England",
+  "date": "2027-02-02T19:45:00Z"
+},
+
+{
+  "id": "ENLS_2027020605",
+  "league": "ENLS",
+  "team": "AFC Totton",
+  "opponent": "Horsham",
+  "arena": "Testwood Stadium",
+  "city": "Southampton, England",
+  "date": "2027-02-06T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027020606",
+  "league": "ENLS",
+  "team": "Billericay Town",
+  "opponent": "Dagenham & Redbridge",
+  "arena": "New Lodge",
+  "city": "Billericy, England",
+  "date": "2027-02-06T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027020607",
+  "league": "ENLS",
+  "team": "Braintree Town",
+  "opponent": "Weston-super-Mare",
+  "arena": "Cressing Road",
+  "city": "Braintree, England",
+  "date": "2027-02-06T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027020608",
+  "league": "ENLS",
+  "team": "Chesham United",
+  "opponent": "Ebbsfleet United",
+  "arena": "The Meadow",
+  "city": "Chesham, England",
+  "date": "2027-02-06T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027020609",
+  "league": "ENLS",
+  "team": "Dorking Wanderers",
+  "opponent": "Salisbury",
+  "arena": "Meadowbank Stadium",
+  "city": "Dorking, England",
+  "date": "2027-02-06T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027020610",
+  "league": "ENLS",
+  "team": "Dover Athletic",
+  "opponent": "Torquay United",
+  "arena": "Crabble",
+  "city": "Dover, England",
+  "date": "2027-02-06T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027020611",
+  "league": "ENLS",
+  "team": "Farnborough",
+  "opponent": "Chelmsford City",
+  "arena": "Saunders Transport Community Stadium",
+  "city": "Farnborough, England",
+  "date": "2027-02-06T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027020612",
+  "league": "ENLS",
+  "team": "Maidenhead United",
+  "opponent": "Hampton & Richmond Borough",
+  "arena": "York Road",
+  "city": "Maidenhead, England",
+  "date": "2027-02-06T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027020613",
+  "league": "ENLS",
+  "team": "Maidstone United",
+  "opponent": "Hemel Hempstead Town",
+  "arena": "Gallagher Stadium",
+  "city": "Maidstone, England",
+  "date": "2027-02-06T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027020614",
+  "league": "ENLS",
+  "team": "Tonbridge Angels",
+  "opponent": "Farnham Town",
+  "arena": "Longmead Stadium",
+  "city": "Tonbridge, England",
+  "date": "2027-02-06T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027020615",
+  "league": "ENLS",
+  "team": "Truro City",
+  "opponent": "Folkestone",
+  "arena": "Truro City Stadium",
+  "city": "Truro, England",
+  "date": "2027-02-06T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027020616",
+  "league": "ENLS",
+  "team": "Walton & Hersham",
+  "opponent": "Slough Town",
+  "arena": "Elmbridge Xcel Sports Hub",
+  "city": "Walton-on-Thames, England",
+  "date": "2027-02-06T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027020917",
+  "league": "ENLS",
+  "team": "Torquay United",
+  "opponent": "Billericay Town",
+  "arena": "Plainmoor",
+  "city": "Torquay, England",
+  "date": "2027-02-09T19:45:00Z"
+},
+
+{
+  "id": "ENLS_2027021318",
+  "league": "ENLS",
+  "team": "Chelmsford City",
+  "opponent": "AFC Totton",
+  "arena": "The Dunmow Group Community Stadium",
+  "city": "Chelmsford, England",
+  "date": "2027-02-13T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027021319",
+  "league": "ENLS",
+  "team": "Dagenham & Redbridge",
+  "opponent": "Maidenhead United",
+  "arena": "Chigwell Construction Stadium",
+  "city": "Dagenham, England",
+  "date": "2027-02-13T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027021320",
+  "league": "ENLS",
+  "team": "Ebbsfleet United",
+  "opponent": "Truro City",
+  "arena": "Stonebridge Road",
+  "city": "Gravesend, England",
+  "date": "2027-02-13T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027021321",
+  "league": "ENLS",
+  "team": "Farnham Town",
+  "opponent": "Dover Athletic",
+  "arena": "The Memorial Ground",
+  "city": "Farnham, England",
+  "date": "2027-02-13T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027021322",
+  "league": "ENLS",
+  "team": "Folkestone",
+  "opponent": "Chesham United",
+  "arena": "",
+  "city": "",
+  "date": "2027-02-13T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027021323",
+  "league": "ENLS",
+  "team": "Hampton & Richmond Borough",
+  "opponent": "Braintree Town",
+  "arena": "The Cleo Saul Beveree Stadium",
+  "city": "Hampton, England",
+  "date": "2027-02-13T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027021324",
+  "league": "ENLS",
+  "team": "Hemel Hempstead Town",
+  "opponent": "Billericay Town",
+  "arena": "Vauxhall Road",
+  "city": "Hemel Hempstead, England",
+  "date": "2027-02-13T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027021325",
+  "league": "ENLS",
+  "team": "Horsham",
+  "opponent": "Farnborough",
+  "arena": "The Fusion Aviation Community Stadium",
+  "city": "Horsham, England",
+  "date": "2027-02-13T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027021326",
+  "league": "ENLS",
+  "team": "Salisbury",
+  "opponent": "Tonbridge Angels",
+  "arena": "The Raymond McEnhill Stadium",
+  "city": "Salisbury, England",
+  "date": "2027-02-13T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027021327",
+  "league": "ENLS",
+  "team": "Slough Town",
+  "opponent": "Maidstone United",
+  "arena": "Arbour Park",
+  "city": "Slough, England",
+  "date": "2027-02-13T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027021328",
+  "league": "ENLS",
+  "team": "Torquay United",
+  "opponent": "Walton & Hersham",
+  "arena": "Plainmoor",
+  "city": "Torquay, England",
+  "date": "2027-02-13T15:00:00Z"
+},
+
+{
+  "id": "ENLS_2027021329",
+  "league": "ENLS",
+  "team": "Weston-super-Mare",
+  "opponent": "Dorking Wanderers",
+  "arena": "The Optima Stadium",
+  "city": "Weston-super-Mare, England",
+  "date": "2027-02-13T15:00:00Z"
+}
 ]
