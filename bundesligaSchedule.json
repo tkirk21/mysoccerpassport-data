@@ -805,5 +805,1352 @@
   "arena": "Ursapharm-Arena",
   "city": "Spiesen-Elversberg, Germany",
   "date": "2027-01-30T20:00Z"
+},
+  {
+  "id": "BL_2027020501",
+  "league": "BL",
+  "team": "Werder Bremen",
+  "opponent": "1. FC Köln",
+  "arena": "Weserstadion",
+  "city": "Bremen, Germany",
+  "date": "2027-02-05T19:30Z"
+},
+
+{
+  "id": "BL_2027020602",
+  "league": "BL",
+  "team": "Bayer Leverkusen",
+  "opponent": "FC Augsburg",
+  "arena": "BayArena",
+  "city": "Leverkusen, Germany",
+  "date": "2027-02-06T14:30Z"
+},
+
+{
+  "id": "BL_2027020603",
+  "league": "BL",
+  "team": "Borussia Mönchengladbach",
+  "opponent": "Freiburg",
+  "arena": "Borussia Park",
+  "city": "Mönchengladbach, Germany",
+  "date": "2027-02-06T14:30Z"
+},
+
+{
+  "id": "BL_2027020604",
+  "league": "BL",
+  "team": "Eintracht Frankfurt",
+  "opponent": "Mainz 05",
+  "arena": "Deutsche Bank Park",
+  "city": "Frankfurt am Main, Germany",
+  "date": "2027-02-06T14:30Z"
+},
+
+{
+  "id": "BL_2027020605",
+  "league": "BL",
+  "team": "Schalke 04",
+  "opponent": "Union Berlin",
+  "arena": "Veltins Arena",
+  "city": "Gelsenkirchen, Germany",
+  "date": "2027-02-06T14:30Z"
+},
+
+{
+  "id": "BL_2027020606",
+  "league": "BL",
+  "team": "VfB Stuttgart",
+  "opponent": "TSG Hoffenheim",
+  "arena": "MHPArena",
+  "city": "Stuttgart, Germany",
+  "date": "2027-02-06T14:30Z"
+},
+
+{
+  "id": "BL_2027020607",
+  "league": "BL",
+  "team": "Hamburger SV",
+  "opponent": "RB Leipzig",
+  "arena": "Volksparkstadion",
+  "city": "Altona, Germany",
+  "date": "2027-02-06T17:30Z"
+},
+
+{
+  "id": "BL_2027020708",
+  "league": "BL",
+  "team": "Bayern Munich",
+  "opponent": "SV Elversberg",
+  "arena": "Allianz Arena",
+  "city": "Munich, Germany",
+  "date": "2027-02-07T14:30Z"
+},
+
+{
+  "id": "BL_2027020709",
+  "league": "BL",
+  "team": "SC Paderborn 07",
+  "opponent": "Borussia Dortmund",
+  "arena": "Home Deluxe Arena",
+  "city": "Paderborn, Germany",
+  "date": "2027-02-07T16:30Z"
+},
+
+{
+  "id": "BL_2027021210",
+  "league": "BL",
+  "team": "SV Elversberg",
+  "opponent": "Schalke 04",
+  "arena": "Ursapharm-Arena",
+  "city": "Spiesen-Elversberg, Germany",
+  "date": "2027-02-12T19:30Z"
+},
+
+{
+  "id": "BL_2027021311",
+  "league": "BL",
+  "team": "Union Berlin",
+  "opponent": "Bayern Munich",
+  "arena": "Stadion An der Alten Försterei",
+  "city": "Berlin, Germany",
+  "date": "2027-02-13T14:30Z"
+},
+
+{
+  "id": "BL_2027021312",
+  "league": "BL",
+  "team": "Borussia Dortmund",
+  "opponent": "VfB Stuttgart",
+  "arena": "Signal Iduna Park",
+  "city": "Dortmund, Germany",
+  "date": "2027-02-13T14:30Z"
+},
+
+{
+  "id": "BL_2027021313",
+  "league": "BL",
+  "team": "Mainz 05",
+  "opponent": "Borussia Mönchengladbach",
+  "arena": "MEWA Arena",
+  "city": "Mainz, Germany",
+  "date": "2027-02-13T14:30Z"
+},
+
+{
+  "id": "BL_2027021314",
+  "league": "BL",
+  "team": "RB Leipzig",
+  "opponent": "Bayer Leverkusen",
+  "arena": "Red Bull Arena",
+  "city": "Leipzig, Germany",
+  "date": "2027-02-13T14:30Z"
+},
+
+{
+  "id": "BL_2027021315",
+  "league": "BL",
+  "team": "TSG Hoffenheim",
+  "opponent": "SC Paderborn 07",
+  "arena": "SNP Arena",
+  "city": "Sinsheim, Germany",
+  "date": "2027-02-13T14:30Z"
+},
+
+{
+  "id": "BL_2027021316",
+  "league": "BL",
+  "team": "1. FC Köln",
+  "opponent": "Hamburger SV",
+  "arena": "RheinEnergieStadion",
+  "city": "Cologne, Germany",
+  "date": "2027-02-13T17:30Z"
+},
+
+{
+  "id": "BL_2027021417",
+  "league": "BL",
+  "team": "FC Augsburg",
+  "opponent": "Werder Bremen",
+  "arena": "WWK Arena",
+  "city": "Augsburg, Germany",
+  "date": "2027-02-14T14:30Z"
+},
+
+{
+  "id": "BL_2027021418",
+  "league": "BL",
+  "team": "Freiburg",
+  "opponent": "Eintracht Frankfurt",
+  "arena": "Europa-Park Stadion",
+  "city": "Freiburg im Breisgau, Germany",
+  "date": "2027-02-14T16:30Z"
+},
+
+{
+  "id": "BL_2027021919",
+  "league": "BL",
+  "team": "Schalke 04",
+  "opponent": "Freiburg",
+  "arena": "Veltins Arena",
+  "city": "Gelsenkirchen, Germany",
+  "date": "2027-02-19T19:30Z"
+},
+
+{
+  "id": "BL_2027022020",
+  "league": "BL",
+  "team": "Bayern Munich",
+  "opponent": "FC Augsburg",
+  "arena": "Allianz Arena",
+  "city": "Munich, Germany",
+  "date": "2027-02-20T14:30Z"
+},
+
+{
+  "id": "BL_2027022021",
+  "league": "BL",
+  "team": "SV Elversberg",
+  "opponent": "Union Berlin",
+  "arena": "Ursapharm-Arena",
+  "city": "Spiesen-Elversberg, Germany",
+  "date": "2027-02-20T14:30Z"
+},
+
+{
+  "id": "BL_2027022022",
+  "league": "BL",
+  "team": "VfB Stuttgart",
+  "opponent": "SC Paderborn 07",
+  "arena": "MHPArena",
+  "city": "Stuttgart, Germany",
+  "date": "2027-02-20T14:30Z"
+},
+
+{
+  "id": "BL_2027022023",
+  "league": "BL",
+  "team": "Werder Bremen",
+  "opponent": "Borussia Dortmund",
+  "arena": "Weserstadion",
+  "city": "Bremen, Germany",
+  "date": "2027-02-20T14:30Z"
+},
+
+{
+  "id": "BL_2027022024",
+  "league": "BL",
+  "team": "Eintracht Frankfurt",
+  "opponent": "RB Leipzig",
+  "arena": "Deutsche Bank Park",
+  "city": "Frankfurt am Main, Germany",
+  "date": "2027-02-20T17:30Z"
+},
+
+{
+  "id": "BL_2027022125",
+  "league": "BL",
+  "team": "Borussia Mönchengladbach",
+  "opponent": "1. FC Köln",
+  "arena": "Borussia Park",
+  "city": "Mönchengladbach, Germany",
+  "date": "2027-02-21T14:30Z"
+},
+
+{
+  "id": "BL_2027022126",
+  "league": "BL",
+  "team": "Hamburger SV",
+  "opponent": "TSG Hoffenheim",
+  "arena": "Volksparkstadion",
+  "city": "Altona, Germany",
+  "date": "2027-02-21T16:30Z"
+},
+
+{
+  "id": "BL_2027022127",
+  "league": "BL",
+  "team": "Bayer Leverkusen",
+  "opponent": "Mainz 05",
+  "arena": "BayArena",
+  "city": "Leverkusen, Germany",
+  "date": "2027-02-21T18:30Z"
+},
+
+{
+  "id": "BL_2027022728",
+  "league": "BL",
+  "team": "Borussia Dortmund",
+  "opponent": "Union Berlin",
+  "arena": "Signal Iduna Park",
+  "city": "Dortmund, Germany",
+  "date": "2027-02-27T20:00Z"
+},
+
+{
+  "id": "BL_2027022729",
+  "league": "BL",
+  "team": "FC Augsburg",
+  "opponent": "SV Elversberg",
+  "arena": "WWK Arena",
+  "city": "Augsburg, Germany",
+  "date": "2027-02-27T20:00Z"
+},
+
+{
+  "id": "BL_2027022730",
+  "league": "BL",
+  "team": "1. FC Köln",
+  "opponent": "Eintracht Frankfurt",
+  "arena": "RheinEnergieStadion",
+  "city": "Cologne, Germany",
+  "date": "2027-02-27T20:00Z"
+},
+
+{
+  "id": "BL_2027022731",
+  "league": "BL",
+  "team": "Mainz 05",
+  "opponent": "Schalke 04",
+  "arena": "MEWA Arena",
+  "city": "Mainz, Germany",
+  "date": "2027-02-27T20:00Z"
+},
+
+{
+  "id": "BL_2027022732",
+  "league": "BL",
+  "team": "RB Leipzig",
+  "opponent": "Bayern Munich",
+  "arena": "Red Bull Arena",
+  "city": "Leipzig, Germany",
+  "date": "2027-02-27T20:00Z"
+},
+
+{
+  "id": "BL_2027022733",
+  "league": "BL",
+  "team": "Freiburg",
+  "opponent": "Bayer Leverkusen",
+  "arena": "Europa-Park Stadion",
+  "city": "Freiburg im Breisgau, Germany",
+  "date": "2027-02-27T20:00Z"
+},
+
+{
+  "id": "BL_2027022734",
+  "league": "BL",
+  "team": "SC Paderborn 07",
+  "opponent": "Werder Bremen",
+  "arena": "Home Deluxe Arena",
+  "city": "Paderborn, Germany",
+  "date": "2027-02-27T20:00Z"
+},
+
+{
+  "id": "BL_2027022735",
+  "league": "BL",
+  "team": "TSG Hoffenheim",
+  "opponent": "Borussia Mönchengladbach",
+  "arena": "SNP Arena",
+  "city": "Sinsheim, Germany",
+  "date": "2027-02-27T20:00Z"
+},
+
+{
+  "id": "BL_2027022736",
+  "league": "BL",
+  "team": "VfB Stuttgart",
+  "opponent": "Hamburger SV",
+  "arena": "MHPArena",
+  "city": "Stuttgart, Germany",
+  "date": "2027-02-27T20:00Z"
+},
+
+{
+  "id": "BL_2027030301",
+  "league": "BL",
+  "team": "Union Berlin",
+  "opponent": "FC Augsburg",
+  "arena": "Stadion An der Alten Försterei",
+  "city": "Berlin, Germany",
+  "date": "2027-03-03T20:00Z"
+},
+
+{
+  "id": "BL_2027030302",
+  "league": "BL",
+  "team": "Bayer Leverkusen",
+  "opponent": "TSG Hoffenheim",
+  "arena": "BayArena",
+  "city": "Leverkusen, Germany",
+  "date": "2027-03-03T20:00Z"
+},
+
+{
+  "id": "BL_2027030303",
+  "league": "BL",
+  "team": "Bayern Munich",
+  "opponent": "Freiburg",
+  "arena": "Allianz Arena",
+  "city": "Munich, Germany",
+  "date": "2027-03-03T20:00Z"
+},
+
+{
+  "id": "BL_2027030304",
+  "league": "BL",
+  "team": "Borussia Mönchengladbach",
+  "opponent": "VfB Stuttgart",
+  "arena": "Borussia Park",
+  "city": "Mönchengladbach, Germany",
+  "date": "2027-03-03T20:00Z"
+},
+
+{
+  "id": "BL_2027030305",
+  "league": "BL",
+  "team": "Eintracht Frankfurt",
+  "opponent": "Borussia Dortmund",
+  "arena": "Deutsche Bank Park",
+  "city": "Frankfurt am Main, Germany",
+  "date": "2027-03-03T20:00Z"
+},
+
+{
+  "id": "BL_2027030306",
+  "league": "BL",
+  "team": "Hamburger SV",
+  "opponent": "SC Paderborn 07",
+  "arena": "Volksparkstadion",
+  "city": "Altona, Germany",
+  "date": "2027-03-03T20:00Z"
+},
+
+{
+  "id": "BL_2027030307",
+  "league": "BL",
+  "team": "Schalke 04",
+  "opponent": "1. FC Köln",
+  "arena": "Veltins Arena",
+  "city": "Gelsenkirchen, Germany",
+  "date": "2027-03-03T20:00Z"
+},
+
+{
+  "id": "BL_2027030308",
+  "league": "BL",
+  "team": "SV Elversberg",
+  "opponent": "RB Leipzig",
+  "arena": "Ursapharm-Arena",
+  "city": "Spiesen-Elversberg, Germany",
+  "date": "2027-03-03T20:00Z"
+},
+
+{
+  "id": "BL_2027030309",
+  "league": "BL",
+  "team": "Werder Bremen",
+  "opponent": "Mainz 05",
+  "arena": "Weserstadion",
+  "city": "Bremen, Germany",
+  "date": "2027-03-03T20:00Z"
+},
+
+{
+  "id": "BL_2027030610",
+  "league": "BL",
+  "team": "Borussia Dortmund",
+  "opponent": "Bayern Munich",
+  "arena": "Signal Iduna Park",
+  "city": "Dortmund, Germany",
+  "date": "2027-03-06T20:00Z"
+},
+
+{
+  "id": "BL_2027030611",
+  "league": "BL",
+  "team": "1. FC Köln",
+  "opponent": "Union Berlin",
+  "arena": "RheinEnergieStadion",
+  "city": "Cologne, Germany",
+  "date": "2027-03-06T20:00Z"
+},
+
+{
+  "id": "BL_2027030612",
+  "league": "BL",
+  "team": "Hamburger SV",
+  "opponent": "Eintracht Frankfurt",
+  "arena": "Volksparkstadion",
+  "city": "Altona, Germany",
+  "date": "2027-03-06T20:00Z"
+},
+
+{
+  "id": "BL_2027030613",
+  "league": "BL",
+  "team": "Mainz 05",
+  "opponent": "SV Elversberg",
+  "arena": "MEWA Arena",
+  "city": "Mainz, Germany",
+  "date": "2027-03-06T20:00Z"
+},
+
+{
+  "id": "BL_2027030614",
+  "league": "BL",
+  "team": "RB Leipzig",
+  "opponent": "Schalke 04",
+  "arena": "Red Bull Arena",
+  "city": "Leipzig, Germany",
+  "date": "2027-03-06T20:00Z"
+},
+
+{
+  "id": "BL_2027030615",
+  "league": "BL",
+  "team": "Freiburg",
+  "opponent": "FC Augsburg",
+  "arena": "Europa-Park Stadion",
+  "city": "Freiburg im Breisgau, Germany",
+  "date": "2027-03-06T20:00Z"
+},
+
+{
+  "id": "BL_2027030616",
+  "league": "BL",
+  "team": "SC Paderborn 07",
+  "opponent": "Borussia Mönchengladbach",
+  "arena": "Home Deluxe Arena",
+  "city": "Paderborn, Germany",
+  "date": "2027-03-06T20:00Z"
+},
+
+{
+  "id": "BL_2027030617",
+  "league": "BL",
+  "team": "TSG Hoffenheim",
+  "opponent": "Werder Bremen",
+  "arena": "SNP Arena",
+  "city": "Sinsheim, Germany",
+  "date": "2027-03-06T20:00Z"
+},
+
+{
+  "id": "BL_2027030618",
+  "league": "BL",
+  "team": "VfB Stuttgart",
+  "opponent": "Bayer Leverkusen",
+  "arena": "MHPArena",
+  "city": "Stuttgart, Germany",
+  "date": "2027-03-06T20:00Z"
+},
+
+{
+  "id": "BL_2027031319",
+  "league": "BL",
+  "team": "Union Berlin",
+  "opponent": "Freiburg",
+  "arena": "Stadion An der Alten Försterei",
+  "city": "Berlin, Germany",
+  "date": "2027-03-13T20:00Z"
+},
+
+{
+  "id": "BL_2027031320",
+  "league": "BL",
+  "team": "Bayer Leverkusen",
+  "opponent": "1. FC Köln",
+  "arena": "BayArena",
+  "city": "Leverkusen, Germany",
+  "date": "2027-03-13T20:00Z"
+},
+
+{
+  "id": "BL_2027031321",
+  "league": "BL",
+  "team": "Bayern Munich",
+  "opponent": "Mainz 05",
+  "arena": "Allianz Arena",
+  "city": "Munich, Germany",
+  "date": "2027-03-13T20:00Z"
+},
+
+{
+  "id": "BL_2027031322",
+  "league": "BL",
+  "team": "Borussia Mönchengladbach",
+  "opponent": "Hamburger SV",
+  "arena": "Borussia Park",
+  "city": "Mönchengladbach, Germany",
+  "date": "2027-03-13T20:00Z"
+},
+
+{
+  "id": "BL_2027031323",
+  "league": "BL",
+  "team": "Eintracht Frankfurt",
+  "opponent": "SC Paderborn 07",
+  "arena": "Deutsche Bank Park",
+  "city": "Frankfurt am Main, Germany",
+  "date": "2027-03-13T20:00Z"
+},
+
+{
+  "id": "BL_2027031324",
+  "league": "BL",
+  "team": "FC Augsburg",
+  "opponent": "RB Leipzig",
+  "arena": "WWK Arena",
+  "city": "Augsburg, Germany",
+  "date": "2027-03-13T20:00Z"
+},
+
+{
+  "id": "BL_2027031325",
+  "league": "BL",
+  "team": "Schalke 04",
+  "opponent": "TSG Hoffenheim",
+  "arena": "Veltins Arena",
+  "city": "Gelsenkirchen, Germany",
+  "date": "2027-03-13T20:00Z"
+},
+
+{
+  "id": "BL_2027031326",
+  "league": "BL",
+  "team": "SV Elversberg",
+  "opponent": "Borussia Dortmund",
+  "arena": "Ursapharm-Arena",
+  "city": "Spiesen-Elversberg, Germany",
+  "date": "2027-03-13T20:00Z"
+},
+
+{
+  "id": "BL_2027031327",
+  "league": "BL",
+  "team": "Werder Bremen",
+  "opponent": "VfB Stuttgart",
+  "arena": "Weserstadion",
+  "city": "Bremen, Germany",
+  "date": "2027-03-13T20:00Z"
+},
+
+{
+  "id": "BL_2027032028",
+  "league": "BL",
+  "team": "Borussia Dortmund",
+  "opponent": "Borussia Mönchengladbach",
+  "arena": "Signal Iduna Park",
+  "city": "Dortmund, Germany",
+  "date": "2027-03-20T18:00Z"
+},
+
+{
+  "id": "BL_2027032029",
+  "league": "BL",
+  "team": "1. FC Köln",
+  "opponent": "Bayern Munich",
+  "arena": "RheinEnergieStadion",
+  "city": "Cologne, Germany",
+  "date": "2027-03-20T18:00Z"
+},
+
+{
+  "id": "BL_2027032030",
+  "league": "BL",
+  "team": "Hamburger SV",
+  "opponent": "Werder Bremen",
+  "arena": "Volksparkstadion",
+  "city": "Altona, Germany",
+  "date": "2027-03-20T18:00Z"
+},
+
+{
+  "id": "BL_2027032031",
+  "league": "BL",
+  "team": "Mainz 05",
+  "opponent": "FC Augsburg",
+  "arena": "MEWA Arena",
+  "city": "Mainz, Germany",
+  "date": "2027-03-20T18:00Z"
+},
+
+{
+  "id": "BL_2027032032",
+  "league": "BL",
+  "team": "RB Leipzig",
+  "opponent": "Union Berlin",
+  "arena": "Red Bull Arena",
+  "city": "Leipzig, Germany",
+  "date": "2027-03-20T18:00Z"
+},
+
+{
+  "id": "BL_2027032033",
+  "league": "BL",
+  "team": "Freiburg",
+  "opponent": "SV Elversberg",
+  "arena": "Europa-Park Stadion",
+  "city": "Freiburg im Breisgau, Germany",
+  "date": "2027-03-20T18:00Z"
+},
+
+{
+  "id": "BL_2027032034",
+  "league": "BL",
+  "team": "SC Paderborn 07",
+  "opponent": "Bayer Leverkusen",
+  "arena": "Home Deluxe Arena",
+  "city": "Paderborn, Germany",
+  "date": "2027-03-20T18:00Z"
+},
+
+{
+  "id": "BL_2027032035",
+  "league": "BL",
+  "team": "TSG Hoffenheim",
+  "opponent": "Eintracht Frankfurt",
+  "arena": "SNP Arena",
+  "city": "Sinsheim, Germany",
+  "date": "2027-03-20T18:00Z"
+},
+
+{
+  "id": "BL_2027032036",
+  "league": "BL",
+  "team": "VfB Stuttgart",
+  "opponent": "Schalke 04",
+  "arena": "MHPArena",
+  "city": "Stuttgart, Germany",
+  "date": "2027-03-20T18:00Z"
+},
+  {
+  "id": "BL_2027040301",
+  "league": "BL",
+  "team": "Union Berlin",
+  "opponent": "Mainz 05",
+  "arena": "Stadion An der Alten Försterei",
+  "city": "Berlin, Germany",
+  "date": "2027-04-03T18:00Z"
+},
+
+{
+  "id": "BL_2027040302",
+  "league": "BL",
+  "team": "Bayer Leverkusen",
+  "opponent": "Borussia Dortmund",
+  "arena": "BayArena",
+  "city": "Leverkusen, Germany",
+  "date": "2027-04-03T18:00Z"
+},
+
+{
+  "id": "BL_2027040303",
+  "league": "BL",
+  "team": "Bayern Munich",
+  "opponent": "Hamburger SV",
+  "arena": "Allianz Arena",
+  "city": "Munich, Germany",
+  "date": "2027-04-03T18:00Z"
+},
+
+{
+  "id": "BL_2027040304",
+  "league": "BL",
+  "team": "Borussia Mönchengladbach",
+  "opponent": "Werder Bremen",
+  "arena": "Borussia Park",
+  "city": "Mönchengladbach, Germany",
+  "date": "2027-04-03T18:00Z"
+},
+
+{
+  "id": "BL_2027040305",
+  "league": "BL",
+  "team": "Eintracht Frankfurt",
+  "opponent": "VfB Stuttgart",
+  "arena": "Deutsche Bank Park",
+  "city": "Frankfurt am Main, Germany",
+  "date": "2027-04-03T18:00Z"
+},
+
+{
+  "id": "BL_2027040306",
+  "league": "BL",
+  "team": "FC Augsburg",
+  "opponent": "TSG Hoffenheim",
+  "arena": "WWK Arena",
+  "city": "Augsburg, Germany",
+  "date": "2027-04-03T18:00Z"
+},
+
+{
+  "id": "BL_2027040307",
+  "league": "BL",
+  "team": "RB Leipzig",
+  "opponent": "Freiburg",
+  "arena": "Red Bull Arena",
+  "city": "Leipzig, Germany",
+  "date": "2027-04-03T18:00Z"
+},
+
+{
+  "id": "BL_2027040308",
+  "league": "BL",
+  "team": "Schalke 04",
+  "opponent": "SC Paderborn 07",
+  "arena": "Veltins Arena",
+  "city": "Gelsenkirchen, Germany",
+  "date": "2027-04-03T18:00Z"
+},
+
+{
+  "id": "BL_2027040309",
+  "league": "BL",
+  "team": "SV Elversberg",
+  "opponent": "1. FC Köln",
+  "arena": "Ursapharm-Arena",
+  "city": "Spiesen-Elversberg, Germany",
+  "date": "2027-04-03T18:00Z"
+},
+
+{
+  "id": "BL_2027041010",
+  "league": "BL",
+  "team": "Borussia Dortmund",
+  "opponent": "Schalke 04",
+  "arena": "Signal Iduna Park",
+  "city": "Dortmund, Germany",
+  "date": "2027-04-10T18:00Z"
+},
+
+{
+  "id": "BL_2027041011",
+  "league": "BL",
+  "team": "Borussia Mönchengladbach",
+  "opponent": "Bayer Leverkusen",
+  "arena": "Borussia Park",
+  "city": "Mönchengladbach, Germany",
+  "date": "2027-04-10T18:00Z"
+},
+
+{
+  "id": "BL_2027041012",
+  "league": "BL",
+  "team": "1. FC Köln",
+  "opponent": "FC Augsburg",
+  "arena": "RheinEnergieStadion",
+  "city": "Cologne, Germany",
+  "date": "2027-04-10T18:00Z"
+},
+
+{
+  "id": "BL_2027041013",
+  "league": "BL",
+  "team": "Hamburger SV",
+  "opponent": "Union Berlin",
+  "arena": "Volksparkstadion",
+  "city": "Altona, Germany",
+  "date": "2027-04-10T18:00Z"
+},
+
+{
+  "id": "BL_2027041014",
+  "league": "BL",
+  "team": "Mainz 05",
+  "opponent": "RB Leipzig",
+  "arena": "MEWA Arena",
+  "city": "Mainz, Germany",
+  "date": "2027-04-10T18:00Z"
+},
+
+{
+  "id": "BL_2027041015",
+  "league": "BL",
+  "team": "SC Paderborn 07",
+  "opponent": "Bayern Munich",
+  "arena": "Home Deluxe Arena",
+  "city": "Paderborn, Germany",
+  "date": "2027-04-10T18:00Z"
+},
+
+{
+  "id": "BL_2027041016",
+  "league": "BL",
+  "team": "TSG Hoffenheim",
+  "opponent": "Freiburg",
+  "arena": "SNP Arena",
+  "city": "Sinsheim, Germany",
+  "date": "2027-04-10T18:00Z"
+},
+
+{
+  "id": "BL_2027041017",
+  "league": "BL",
+  "team": "VfB Stuttgart",
+  "opponent": "SV Elversberg",
+  "arena": "MHPArena",
+  "city": "Stuttgart, Germany",
+  "date": "2027-04-10T18:00Z"
+},
+
+{
+  "id": "BL_2027041018",
+  "league": "BL",
+  "team": "Werder Bremen",
+  "opponent": "Eintracht Frankfurt",
+  "arena": "Weserstadion",
+  "city": "Bremen, Germany",
+  "date": "2027-04-10T18:00Z"
+},
+
+{
+  "id": "BL_2027041719",
+  "league": "BL",
+  "team": "Union Berlin",
+  "opponent": "VfB Stuttgart",
+  "arena": "Stadion An der Alten Försterei",
+  "city": "Berlin, Germany",
+  "date": "2027-04-17T18:00Z"
+},
+
+{
+  "id": "BL_2027041720",
+  "league": "BL",
+  "team": "Bayer Leverkusen",
+  "opponent": "Werder Bremen",
+  "arena": "BayArena",
+  "city": "Leverkusen, Germany",
+  "date": "2027-04-17T18:00Z"
+},
+
+{
+  "id": "BL_2027041721",
+  "league": "BL",
+  "team": "Bayern Munich",
+  "opponent": "TSG Hoffenheim",
+  "arena": "Allianz Arena",
+  "city": "Munich, Germany",
+  "date": "2027-04-17T18:00Z"
+},
+
+{
+  "id": "BL_2027041722",
+  "league": "BL",
+  "team": "Eintracht Frankfurt",
+  "opponent": "Borussia Mönchengladbach",
+  "arena": "Deutsche Bank Park",
+  "city": "Frankfurt am Main, Germany",
+  "date": "2027-04-17T18:00Z"
+},
+
+{
+  "id": "BL_2027041723",
+  "league": "BL",
+  "team": "FC Augsburg",
+  "opponent": "Borussia Dortmund",
+  "arena": "WWK Arena",
+  "city": "Augsburg, Germany",
+  "date": "2027-04-17T18:00Z"
+},
+
+{
+  "id": "BL_2027041724",
+  "league": "BL",
+  "team": "RB Leipzig",
+  "opponent": "1. FC Köln",
+  "arena": "Red Bull Arena",
+  "city": "Leipzig, Germany",
+  "date": "2027-04-17T18:00Z"
+},
+
+{
+  "id": "BL_2027041725",
+  "league": "BL",
+  "team": "Freiburg",
+  "opponent": "Mainz 05",
+  "arena": "Europa-Park Stadion",
+  "city": "Freiburg im Breisgau, Germany",
+  "date": "2027-04-17T18:00Z"
+},
+
+{
+  "id": "BL_2027041726",
+  "league": "BL",
+  "team": "Schalke 04",
+  "opponent": "Hamburger SV",
+  "arena": "Veltins Arena",
+  "city": "Gelsenkirchen, Germany",
+  "date": "2027-04-17T18:00Z"
+},
+
+{
+  "id": "BL_2027041727",
+  "league": "BL",
+  "team": "SV Elversberg",
+  "opponent": "SC Paderborn 07",
+  "arena": "Ursapharm-Arena",
+  "city": "Spiesen-Elversberg, Germany",
+  "date": "2027-04-17T18:00Z"
+},
+
+{
+  "id": "BL_2027042428",
+  "league": "BL",
+  "team": "Borussia Dortmund",
+  "opponent": "RB Leipzig",
+  "arena": "Signal Iduna Park",
+  "city": "Dortmund, Germany",
+  "date": "2027-04-24T18:00Z"
+},
+
+{
+  "id": "BL_2027042429",
+  "league": "BL",
+  "team": "Borussia Mönchengladbach",
+  "opponent": "Schalke 04",
+  "arena": "Borussia Park",
+  "city": "Mönchengladbach, Germany",
+  "date": "2027-04-24T18:00Z"
+},
+
+{
+  "id": "BL_2027042430",
+  "league": "BL",
+  "team": "Eintracht Frankfurt",
+  "opponent": "Bayer Leverkusen",
+  "arena": "Deutsche Bank Park",
+  "city": "Frankfurt am Main, Germany",
+  "date": "2027-04-24T18:00Z"
+},
+
+{
+  "id": "BL_2027042431",
+  "league": "BL",
+  "team": "1. FC Köln",
+  "opponent": "Mainz 05",
+  "arena": "RheinEnergieStadion",
+  "city": "Cologne, Germany",
+  "date": "2027-04-24T18:00Z"
+},
+
+{
+  "id": "BL_2027042432",
+  "league": "BL",
+  "team": "Hamburger SV",
+  "opponent": "SV Elversberg",
+  "arena": "Volksparkstadion",
+  "city": "Altona, Germany",
+  "date": "2027-04-24T18:00Z"
+},
+
+{
+  "id": "BL_2027042433",
+  "league": "BL",
+  "team": "SC Paderborn 07",
+  "opponent": "FC Augsburg",
+  "arena": "Home Deluxe Arena",
+  "city": "Paderborn, Germany",
+  "date": "2027-04-24T18:00Z"
+},
+
+{
+  "id": "BL_2027042434",
+  "league": "BL",
+  "team": "TSG Hoffenheim",
+  "opponent": "Union Berlin",
+  "arena": "SNP Arena",
+  "city": "Sinsheim, Germany",
+  "date": "2027-04-24T18:00Z"
+},
+
+{
+  "id": "BL_2027042435",
+  "league": "BL",
+  "team": "VfB Stuttgart",
+  "opponent": "Freiburg",
+  "arena": "MHPArena",
+  "city": "Stuttgart, Germany",
+  "date": "2027-04-24T18:00Z"
+},
+
+{
+  "id": "BL_2027042436",
+  "league": "BL",
+  "team": "Werder Bremen",
+  "opponent": "Bayern Munich",
+  "arena": "Weserstadion",
+  "city": "Bremen, Germany",
+  "date": "2027-04-24T18:00Z"
+},
+  {
+  "id": "BL_2027050801",
+  "league": "BL",
+  "team": "Union Berlin",
+  "opponent": "Werder Bremen",
+  "arena": "Stadion An der Alten Försterei",
+  "city": "Berlin, Germany",
+  "date": "2027-05-08T18:00Z"
+},
+
+{
+  "id": "BL_2027050802",
+  "league": "BL",
+  "team": "Bayer Leverkusen",
+  "opponent": "Hamburger SV",
+  "arena": "BayArena",
+  "city": "Leverkusen, Germany",
+  "date": "2027-05-08T18:00Z"
+},
+
+{
+  "id": "BL_2027050803",
+  "league": "BL",
+  "team": "Bayern Munich",
+  "opponent": "Borussia Mönchengladbach",
+  "arena": "Allianz Arena",
+  "city": "Munich, Germany",
+  "date": "2027-05-08T18:00Z"
+},
+
+{
+  "id": "BL_2027050804",
+  "league": "BL",
+  "team": "FC Augsburg",
+  "opponent": "VfB Stuttgart",
+  "arena": "WWK Arena",
+  "city": "Augsburg, Germany",
+  "date": "2027-05-08T18:00Z"
+},
+
+{
+  "id": "BL_2027050805",
+  "league": "BL",
+  "team": "Mainz 05",
+  "opponent": "Borussia Dortmund",
+  "arena": "MEWA Arena",
+  "city": "Mainz, Germany",
+  "date": "2027-05-08T18:00Z"
+},
+
+{
+  "id": "BL_2027050806",
+  "league": "BL",
+  "team": "RB Leipzig",
+  "opponent": "SC Paderborn 07",
+  "arena": "Red Bull Arena",
+  "city": "Leipzig, Germany",
+  "date": "2027-05-08T18:00Z"
+},
+
+{
+  "id": "BL_2027050807",
+  "league": "BL",
+  "team": "Freiburg",
+  "opponent": "1. FC Köln",
+  "arena": "Europa-Park Stadion",
+  "city": "Freiburg im Breisgau, Germany",
+  "date": "2027-05-08T18:00Z"
+},
+
+{
+  "id": "BL_2027050808",
+  "league": "BL",
+  "team": "Schalke 04",
+  "opponent": "Eintracht Frankfurt",
+  "arena": "Veltins Arena",
+  "city": "Gelsenkirchen, Germany",
+  "date": "2027-05-08T18:00Z"
+},
+
+{
+  "id": "BL_2027050809",
+  "league": "BL",
+  "team": "SV Elversberg",
+  "opponent": "TSG Hoffenheim",
+  "arena": "Ursapharm-Arena",
+  "city": "Spiesen-Elversberg, Germany",
+  "date": "2027-05-08T18:00Z"
+},
+
+{
+  "id": "BL_2027051510",
+  "league": "BL",
+  "team": "Bayer Leverkusen",
+  "opponent": "Bayern Munich",
+  "arena": "BayArena",
+  "city": "Leverkusen, Germany",
+  "date": "2027-05-15T18:00Z"
+},
+
+{
+  "id": "BL_2027051511",
+  "league": "BL",
+  "team": "Borussia Dortmund",
+  "opponent": "1. FC Köln",
+  "arena": "Signal Iduna Park",
+  "city": "Dortmund, Germany",
+  "date": "2027-05-15T18:00Z"
+},
+
+{
+  "id": "BL_2027051512",
+  "league": "BL",
+  "team": "Borussia Mönchengladbach",
+  "opponent": "FC Augsburg",
+  "arena": "Borussia Park",
+  "city": "Mönchengladbach, Germany",
+  "date": "2027-05-15T18:00Z"
+},
+
+{
+  "id": "BL_2027051513",
+  "league": "BL",
+  "team": "Eintracht Frankfurt",
+  "opponent": "SV Elversberg",
+  "arena": "Deutsche Bank Park",
+  "city": "Frankfurt am Main, Germany",
+  "date": "2027-05-15T18:00Z"
+},
+
+{
+  "id": "BL_2027051514",
+  "league": "BL",
+  "team": "Hamburger SV",
+  "opponent": "Freiburg",
+  "arena": "Volksparkstadion",
+  "city": "Altona, Germany",
+  "date": "2027-05-15T18:00Z"
+},
+
+{
+  "id": "BL_2027051515",
+  "league": "BL",
+  "team": "SC Paderborn 07",
+  "opponent": "Union Berlin",
+  "arena": "Home Deluxe Arena",
+  "city": "Paderborn, Germany",
+  "date": "2027-05-15T18:00Z"
+},
+
+{
+  "id": "BL_2027051516",
+  "league": "BL",
+  "team": "TSG Hoffenheim",
+  "opponent": "Mainz 05",
+  "arena": "SNP Arena",
+  "city": "Sinsheim, Germany",
+  "date": "2027-05-15T18:00Z"
+},
+
+{
+  "id": "BL_2027051517",
+  "league": "BL",
+  "team": "VfB Stuttgart",
+  "opponent": "RB Leipzig",
+  "arena": "MHPArena",
+  "city": "Stuttgart, Germany",
+  "date": "2027-05-15T18:00Z"
+},
+
+{
+  "id": "BL_2027051518",
+  "league": "BL",
+  "team": "Werder Bremen",
+  "opponent": "Schalke 04",
+  "arena": "Weserstadion",
+  "city": "Bremen, Germany",
+  "date": "2027-05-15T18:00Z"
+},
+
+{
+  "id": "BL_2027052219",
+  "league": "BL",
+  "team": "Union Berlin",
+  "opponent": "Borussia Mönchengladbach",
+  "arena": "Stadion An der Alten Försterei",
+  "city": "Berlin, Germany",
+  "date": "2027-05-22T13:30Z"
+},
+
+{
+  "id": "BL_2027052220",
+  "league": "BL",
+  "team": "Bayern Munich",
+  "opponent": "Eintracht Frankfurt",
+  "arena": "Allianz Arena",
+  "city": "Munich, Germany",
+  "date": "2027-05-22T13:30Z"
+},
+
+{
+  "id": "BL_2027052221",
+  "league": "BL",
+  "team": "FC Augsburg",
+  "opponent": "Hamburger SV",
+  "arena": "WWK Arena",
+  "city": "Augsburg, Germany",
+  "date": "2027-05-22T13:30Z"
+},
+
+{
+  "id": "BL_2027052222",
+  "league": "BL",
+  "team": "1. FC Köln",
+  "opponent": "SC Paderborn 07",
+  "arena": "RheinEnergieStadion",
+  "city": "Cologne, Germany",
+  "date": "2027-05-22T13:30Z"
+},
+
+{
+  "id": "BL_2027052223",
+  "league": "BL",
+  "team": "Mainz 05",
+  "opponent": "VfB Stuttgart",
+  "arena": "MEWA Arena",
+  "city": "Mainz, Germany",
+  "date": "2027-05-22T13:30Z"
+},
+
+{
+  "id": "BL_2027052224",
+  "league": "BL",
+  "team": "RB Leipzig",
+  "opponent": "TSG Hoffenheim",
+  "arena": "Red Bull Arena",
+  "city": "Leipzig, Germany",
+  "date": "2027-05-22T13:30Z"
+},
+
+{
+  "id": "BL_2027052225",
+  "league": "BL",
+  "team": "Freiburg",
+  "opponent": "Borussia Dortmund",
+  "arena": "Europa-Park Stadion",
+  "city": "Freiburg im Breisgau, Germany",
+  "date": "2027-05-22T13:30Z"
+},
+
+{
+  "id": "BL_2027052226",
+  "league": "BL",
+  "team": "Schalke 04",
+  "opponent": "Bayer Leverkusen",
+  "arena": "Veltins Arena",
+  "city": "Gelsenkirchen, Germany",
+  "date": "2027-05-22T13:30Z"
+},
+
+{
+  "id": "BL_2027052227",
+  "league": "BL",
+  "team": "SV Elversberg",
+  "opponent": "Werder Bremen",
+  "arena": "Ursapharm-Arena",
+  "city": "Spiesen-Elversberg, Germany",
+  "date": "2027-05-22T13:30Z"
 }
 ]
