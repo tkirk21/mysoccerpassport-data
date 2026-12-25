@@ -1186,5 +1186,1514 @@
   "arena": "Etihad Stadium",
   "city": "Manchester, England",
   "date": "2027-01-31T16:30Z"
+},
+  {
+  "id": "epl_2027020101",
+  "league": "EPL",
+  "team": "Brentford",
+  "opponent": "Manchester United",
+  "arena": "Gtech Community Stadium",
+  "city": "Brentford, England",
+  "date": "2027-02-01T20:00Z"
+},
+
+{
+  "id": "epl_2027020502",
+  "league": "EPL",
+  "team": "Leeds United",
+  "opponent": "Bournemouth",
+  "arena": "Elland Road",
+  "city": "Leeds, England",
+  "date": "2027-02-05T20:00Z"
+},
+
+{
+  "id": "epl_2027020603",
+  "league": "EPL",
+  "team": "Ipswich Town",
+  "opponent": "Tottenham Hotspur",
+  "arena": "Portman Road",
+  "city": "Ipswich, England",
+  "date": "2027-02-06T12:30Z"
+},
+
+{
+  "id": "epl_2027020604",
+  "league": "EPL",
+  "team": "Brighton & Hove Albion",
+  "opponent": "Hull City",
+  "arena": "American Express Stadium",
+  "city": "Brighton, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "epl_2027020605",
+  "league": "EPL",
+  "team": "Crystal Palace",
+  "opponent": "Coventry City",
+  "arena": "Selhurst Park",
+  "city": "London, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "epl_2027020606",
+  "league": "EPL",
+  "team": "Nottingham Forest",
+  "opponent": "Brentford",
+  "arena": "City Ground",
+  "city": "Nottingham, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "epl_2027020607",
+  "league": "EPL",
+  "team": "Sunderland",
+  "opponent": "Aston Villa",
+  "arena": "Stadium of Light",
+  "city": "Sunderland, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "epl_2027020608",
+  "league": "EPL",
+  "team": "Manchester United",
+  "opponent": "Chelsea",
+  "arena": "Old Trafford",
+  "city": "Manchester, England",
+  "date": "2027-02-06T17:30Z"
+},
+
+{
+  "id": "epl_2027020709",
+  "league": "EPL",
+  "team": "Everton",
+  "opponent": "Newcastle United",
+  "arena": "Hill Dickinson Stadium",
+  "city": "Liverpool, England",
+  "date": "2027-02-07T14:00Z"
+},
+
+{
+  "id": "epl_2027020710",
+  "league": "EPL",
+  "team": "Fulham",
+  "opponent": "Manchester City",
+  "arena": "Craven Cottage",
+  "city": "London, England",
+  "date": "2027-02-07T14:00Z"
+},
+
+{
+  "id": "epl_2027020711",
+  "league": "EPL",
+  "team": "Arsenal",
+  "opponent": "Liverpool",
+  "arena": "Emirates Stadium",
+  "city": "London, England",
+  "date": "2027-02-07T16:30Z"
+},
+
+{
+  "id": "epl_2027020912",
+  "league": "EPL",
+  "team": "Aston Villa",
+  "opponent": "Bournemouth",
+  "arena": "Villa Park",
+  "city": "Birmingham, England",
+  "date": "2027-02-09T19:30Z"
+},
+
+{
+  "id": "epl_2027020913",
+  "league": "EPL",
+  "team": "Crystal Palace",
+  "opponent": "Brentford",
+  "arena": "Selhurst Park",
+  "city": "London, England",
+  "date": "2027-02-09T19:30Z"
+},
+
+{
+  "id": "epl_2027020914",
+  "league": "EPL",
+  "team": "Hull City",
+  "opponent": "Sunderland",
+  "arena": "MKM Stadium",
+  "city": "Hull, England",
+  "date": "2027-02-09T19:30Z"
+},
+
+{
+  "id": "epl_2027020915",
+  "league": "EPL",
+  "team": "Manchester United",
+  "opponent": "Brighton & Hove Albion",
+  "arena": "Old Trafford",
+  "city": "Manchester, England",
+  "date": "2027-02-09T20:15Z"
+},
+
+{
+  "id": "epl_2027021016",
+  "league": "EPL",
+  "team": "Coventry City",
+  "opponent": "Liverpool",
+  "arena": "Coventry Building Society Arena",
+  "city": "Coventry, England",
+  "date": "2027-02-10T19:30Z"
+},
+
+{
+  "id": "epl_2027021017",
+  "league": "EPL",
+  "team": "Everton",
+  "opponent": "Leeds United",
+  "arena": "Hill Dickinson Stadium",
+  "city": "Liverpool, England",
+  "date": "2027-02-10T19:30Z"
+},
+
+{
+  "id": "epl_2027021018",
+  "league": "EPL",
+  "team": "Fulham",
+  "opponent": "Nottingham Forest",
+  "arena": "Craven Cottage",
+  "city": "London, England",
+  "date": "2027-02-10T19:30Z"
+},
+
+{
+  "id": "epl_2027021019",
+  "league": "EPL",
+  "team": "Newcastle United",
+  "opponent": "Chelsea",
+  "arena": "St James' Park",
+  "city": "Newcastle, England",
+  "date": "2027-02-10T19:30Z"
+},
+
+{
+  "id": "epl_2027021020",
+  "league": "EPL",
+  "team": "Tottenham Hotspur",
+  "opponent": "Manchester City",
+  "arena": "Tottenham Hotspur Stadium",
+  "city": "London, England",
+  "date": "2027-02-10T20:15Z"
+},
+
+{
+  "id": "epl_2027021121",
+  "league": "EPL",
+  "team": "Ipswich Town",
+  "opponent": "Arsenal",
+  "arena": "Portman Road",
+  "city": "Ipswich, England",
+  "date": "2027-02-11T20:00Z"
+},
+
+{
+  "id": "epl_2027022022",
+  "league": "EPL",
+  "team": "Arsenal",
+  "opponent": "Fulham",
+  "arena": "Emirates Stadium",
+  "city": "London, England",
+  "date": "2027-02-20T12:30Z"
+},
+
+{
+  "id": "epl_2027022023",
+  "league": "EPL",
+  "team": "Bournemouth",
+  "opponent": "Crystal Palace",
+  "arena": "Vitality Stadium",
+  "city": "Bournemouth, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "epl_2027022024",
+  "league": "EPL",
+  "team": "Brentford",
+  "opponent": "Coventry City",
+  "arena": "Gtech Community Stadium",
+  "city": "Brentford, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "epl_2027022025",
+  "league": "EPL",
+  "team": "Chelsea",
+  "opponent": "Ipswich Town",
+  "arena": "Stamford Bridge",
+  "city": "London, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "epl_2027022026",
+  "league": "EPL",
+  "team": "Leeds United",
+  "opponent": "Aston Villa",
+  "arena": "Elland Road",
+  "city": "Leeds, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "epl_2027022027",
+  "league": "EPL",
+  "team": "Sunderland",
+  "opponent": "Everton",
+  "arena": "Stadium of Light",
+  "city": "Sunderland, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "epl_2027022028",
+  "league": "EPL",
+  "team": "Manchester City",
+  "opponent": "Newcastle United",
+  "arena": "Etihad Stadium",
+  "city": "Manchester, England",
+  "date": "2027-02-20T17:30Z"
+},
+
+{
+  "id": "epl_2027022129",
+  "league": "EPL",
+  "team": "Liverpool",
+  "opponent": "Hull City",
+  "arena": "Anfield",
+  "city": "Liverpool, England",
+  "date": "2027-02-21T14:00Z"
+},
+
+{
+  "id": "epl_2027022130",
+  "league": "EPL",
+  "team": "Nottingham Forest",
+  "opponent": "Manchester United",
+  "arena": "City Ground",
+  "city": "Nottingham, England",
+  "date": "2027-02-21T16:30Z"
+},
+
+{
+  "id": "epl_2027022231",
+  "league": "EPL",
+  "team": "Brighton & Hove Albion",
+  "opponent": "Tottenham Hotspur",
+  "arena": "American Express Stadium",
+  "city": "Brighton, England",
+  "date": "2027-02-22T20:00Z"
+},
+
+{
+  "id": "epl_2027022632",
+  "league": "EPL",
+  "team": "Fulham",
+  "opponent": "Leeds United",
+  "arena": "Craven Cottage",
+  "city": "London, England",
+  "date": "2027-02-26T20:00Z"
+},
+
+{
+  "id": "epl_2027022733",
+  "league": "EPL",
+  "team": "Hull City",
+  "opponent": "Manchester City",
+  "arena": "MKM Stadium",
+  "city": "Hull, England",
+  "date": "2027-02-27T12:30Z"
+},
+
+{
+  "id": "epl_2027022734",
+  "league": "EPL",
+  "team": "Coventry City",
+  "opponent": "Bournemouth",
+  "arena": "Coventry Building Society Arena",
+  "city": "Coventry, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "epl_2027022735",
+  "league": "EPL",
+  "team": "Crystal Palace",
+  "opponent": "Sunderland",
+  "arena": "Selhurst Park",
+  "city": "London, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "epl_2027022736",
+  "league": "EPL",
+  "team": "Everton",
+  "opponent": "Nottingham Forest",
+  "arena": "Hill Dickinson Stadium",
+  "city": "Liverpool, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "epl_2027022737",
+  "league": "EPL",
+  "team": "Ipswich Town",
+  "opponent": "Brighton & Hove Albion",
+  "arena": "Portman Road",
+  "city": "Ipswich, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "epl_2027022738",
+  "league": "EPL",
+  "team": "Newcastle United",
+  "opponent": "Brentford",
+  "arena": "St James' Park",
+  "city": "Newcastle, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "epl_2027022739",
+  "league": "EPL",
+  "team": "Tottenham Hotspur",
+  "opponent": "Liverpool",
+  "arena": "Tottenham Hotspur Stadium",
+  "city": "London, England",
+  "date": "2027-02-27T17:30Z"
+},
+
+{
+  "id": "epl_2027022840",
+  "league": "EPL",
+  "team": "Aston Villa",
+  "opponent": "Chelsea",
+  "arena": "Villa Park",
+  "city": "Birmingham, England",
+  "date": "2027-02-28T14:00Z"
+},
+
+{
+  "id": "epl_2027022841",
+  "league": "EPL",
+  "team": "Manchester United",
+  "opponent": "Arsenal",
+  "arena": "Old Trafford",
+  "city": "Manchester, England",
+  "date": "2027-02-28T16:30Z"
+},
+
+{
+  "id": "epl_2027030301",
+  "league": "EPL",
+  "team": "Bournemouth",
+  "opponent": "Tottenham Hotspur",
+  "arena": "Vitality Stadium",
+  "city": "Bournemouth, England",
+  "date": "2027-03-03T20:00Z"
+},
+
+{
+  "id": "epl_2027030302",
+  "league": "EPL",
+  "team": "Arsenal",
+  "opponent": "Crystal Palace",
+  "arena": "Emirates Stadium",
+  "city": "London, England",
+  "date": "2027-03-03T20:00Z"
+},
+
+{
+  "id": "epl_2027030303",
+  "league": "EPL",
+  "team": "Brentford",
+  "opponent": "Ipswich Town",
+  "arena": "Gtech Community Stadium",
+  "city": "Brentford, England",
+  "date": "2027-03-03T20:00Z"
+},
+
+{
+  "id": "epl_2027030304",
+  "league": "EPL",
+  "team": "Brighton & Hove Albion",
+  "opponent": "Fulham",
+  "arena": "American Express Stadium",
+  "city": "Brighton, England",
+  "date": "2027-03-03T20:00Z"
+},
+
+{
+  "id": "epl_2027030305",
+  "league": "EPL",
+  "team": "Chelsea",
+  "opponent": "Coventry City",
+  "arena": "Stamford Bridge",
+  "city": "London, England",
+  "date": "2027-03-03T20:00Z"
+},
+
+{
+  "id": "epl_2027030306",
+  "league": "EPL",
+  "team": "Leeds United",
+  "opponent": "Hull City",
+  "arena": "Elland Road",
+  "city": "Leeds, England",
+  "date": "2027-03-03T20:00Z"
+},
+
+{
+  "id": "epl_2027030307",
+  "league": "EPL",
+  "team": "Liverpool",
+  "opponent": "Aston Villa",
+  "arena": "Anfield",
+  "city": "Liverpool, England",
+  "date": "2027-03-03T20:00Z"
+},
+
+{
+  "id": "epl_2027030308",
+  "league": "EPL",
+  "team": "Manchester City",
+  "opponent": "Everton",
+  "arena": "Etihad Stadium",
+  "city": "Manchester, England",
+  "date": "2027-03-03T20:00Z"
+},
+
+{
+  "id": "epl_2027030309",
+  "league": "EPL",
+  "team": "Nottingham Forest",
+  "opponent": "Newcastle United",
+  "arena": "City Ground",
+  "city": "Nottingham, England",
+  "date": "2027-03-03T20:00Z"
+},
+
+{
+  "id": "epl_2027030310",
+  "league": "EPL",
+  "team": "Sunderland",
+  "opponent": "Manchester United",
+  "arena": "Stadium of Light",
+  "city": "Sunderland, England",
+  "date": "2027-03-03T20:00Z"
+},
+
+{
+  "id": "epl_2027031311",
+  "league": "EPL",
+  "team": "Bournemouth",
+  "opponent": "Newcastle United",
+  "arena": "Vitality Stadium",
+  "city": "Bournemouth, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "epl_2027031312",
+  "league": "EPL",
+  "team": "Aston Villa",
+  "opponent": "Hull City",
+  "arena": "Villa Park",
+  "city": "Birmingham, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "epl_2027031313",
+  "league": "EPL",
+  "team": "Chelsea",
+  "opponent": "Arsenal",
+  "arena": "Stamford Bridge",
+  "city": "London, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "epl_2027031314",
+  "league": "EPL",
+  "team": "Coventry City",
+  "opponent": "Manchester City",
+  "arena": "Coventry Building Society Arena",
+  "city": "Coventry, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "epl_2027031315",
+  "league": "EPL",
+  "team": "Crystal Palace",
+  "opponent": "Fulham",
+  "arena": "Selhurst Park",
+  "city": "London, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "epl_2027031316",
+  "league": "EPL",
+  "team": "Leeds United",
+  "opponent": "Brighton & Hove Albion",
+  "arena": "Elland Road",
+  "city": "Leeds, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "epl_2027031317",
+  "league": "EPL",
+  "team": "Liverpool",
+  "opponent": "Ipswich Town",
+  "arena": "Anfield",
+  "city": "Liverpool, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "epl_2027031318",
+  "league": "EPL",
+  "team": "Manchester United",
+  "opponent": "Everton",
+  "arena": "Old Trafford",
+  "city": "Manchester, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "epl_2027031319",
+  "league": "EPL",
+  "team": "Sunderland",
+  "opponent": "Brentford",
+  "arena": "Stadium of Light",
+  "city": "Sunderland, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "epl_2027031320",
+  "league": "EPL",
+  "team": "Tottenham Hotspur",
+  "opponent": "Nottingham Forest",
+  "arena": "Tottenham Hotspur Stadium",
+  "city": "London, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "epl_2027032021",
+  "league": "EPL",
+  "team": "Arsenal",
+  "opponent": "Sunderland",
+  "arena": "Emirates Stadium",
+  "city": "London, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "epl_2027032022",
+  "league": "EPL",
+  "team": "Brentford",
+  "opponent": "Bournemouth",
+  "arena": "Gtech Community Stadium",
+  "city": "Brentford, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "epl_2027032023",
+  "league": "EPL",
+  "team": "Brighton & Hove Albion",
+  "opponent": "Coventry City",
+  "arena": "American Express Stadium",
+  "city": "Brighton, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "epl_2027032024",
+  "league": "EPL",
+  "team": "Everton",
+  "opponent": "Tottenham Hotspur",
+  "arena": "Hill Dickinson Stadium",
+  "city": "Liverpool, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "epl_2027032025",
+  "league": "EPL",
+  "team": "Fulham",
+  "opponent": "Liverpool",
+  "arena": "Craven Cottage",
+  "city": "London, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "epl_2027032026",
+  "league": "EPL",
+  "team": "Hull City",
+  "opponent": "Chelsea",
+  "arena": "MKM Stadium",
+  "city": "Hull, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "epl_2027032027",
+  "league": "EPL",
+  "team": "Ipswich Town",
+  "opponent": "Crystal Palace",
+  "arena": "Portman Road",
+  "city": "Ipswich, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "epl_2027032028",
+  "league": "EPL",
+  "team": "Manchester City",
+  "opponent": "Manchester United",
+  "arena": "Etihad Stadium",
+  "city": "Manchester, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "epl_2027032029",
+  "league": "EPL",
+  "team": "Newcastle United",
+  "opponent": "Leeds United",
+  "arena": "St James' Park",
+  "city": "Newcastle, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "epl_2027032030",
+  "league": "EPL",
+  "team": "Nottingham Forest",
+  "opponent": "Aston Villa",
+  "arena": "City Ground",
+  "city": "Nottingham, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "epl_2027041001",
+  "league": "EPL",
+  "team": "Bournemouth",
+  "opponent": "Manchester City",
+  "arena": "Vitality Stadium",
+  "city": "Bournemouth, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "epl_2027041002",
+  "league": "EPL",
+  "team": "Aston Villa",
+  "opponent": "Brighton & Hove Albion",
+  "arena": "Villa Park",
+  "city": "Birmingham, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "epl_2027041003",
+  "league": "EPL",
+  "team": "Chelsea",
+  "opponent": "Fulham",
+  "arena": "Stamford Bridge",
+  "city": "London, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "epl_2027041004",
+  "league": "EPL",
+  "team": "Coventry City",
+  "opponent": "Arsenal",
+  "arena": "Coventry Building Society Arena",
+  "city": "Coventry, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "epl_2027041005",
+  "league": "EPL",
+  "team": "Crystal Palace",
+  "opponent": "Everton",
+  "arena": "Selhurst Park",
+  "city": "London, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "epl_2027041006",
+  "league": "EPL",
+  "team": "Leeds United",
+  "opponent": "Nottingham Forest",
+  "arena": "Elland Road",
+  "city": "Leeds, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "epl_2027041007",
+  "league": "EPL",
+  "team": "Liverpool",
+  "opponent": "Newcastle United",
+  "arena": "Anfield",
+  "city": "Liverpool, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "epl_2027041008",
+  "league": "EPL",
+  "team": "Manchester United",
+  "opponent": "Hull City",
+  "arena": "Old Trafford",
+  "city": "Manchester, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "epl_2027041009",
+  "league": "EPL",
+  "team": "Sunderland",
+  "opponent": "Ipswich Town",
+  "arena": "Stadium of Light",
+  "city": "Sunderland, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "epl_2027041010",
+  "league": "EPL",
+  "team": "Tottenham Hotspur",
+  "opponent": "Brentford",
+  "arena": "Tottenham Hotspur Stadium",
+  "city": "London, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "epl_2027041711",
+  "league": "EPL",
+  "team": "Arsenal",
+  "opponent": "Aston Villa",
+  "arena": "Emirates Stadium",
+  "city": "London, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "epl_2027041712",
+  "league": "EPL",
+  "team": "Brentford",
+  "opponent": "Leeds United",
+  "arena": "Gtech Community Stadium",
+  "city": "Brentford, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "epl_2027041713",
+  "league": "EPL",
+  "team": "Brighton & Hove Albion",
+  "opponent": "Chelsea",
+  "arena": "American Express Stadium",
+  "city": "Brighton, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "epl_2027041714",
+  "league": "EPL",
+  "team": "Everton",
+  "opponent": "Bournemouth",
+  "arena": "Hill Dickinson Stadium",
+  "city": "Liverpool, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "epl_2027041715",
+  "league": "EPL",
+  "team": "Fulham",
+  "opponent": "Sunderland",
+  "arena": "Craven Cottage",
+  "city": "London, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "epl_2027041716",
+  "league": "EPL",
+  "team": "Hull City",
+  "opponent": "Coventry City",
+  "arena": "MKM Stadium",
+  "city": "Hull, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "epl_2027041717",
+  "league": "EPL",
+  "team": "Ipswich Town",
+  "opponent": "Manchester United",
+  "arena": "Portman Road",
+  "city": "Ipswich, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "epl_2027041718",
+  "league": "EPL",
+  "team": "Manchester City",
+  "opponent": "Crystal Palace",
+  "arena": "Etihad Stadium",
+  "city": "Manchester, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "epl_2027041719",
+  "league": "EPL",
+  "team": "Newcastle United",
+  "opponent": "Tottenham Hotspur",
+  "arena": "St James' Park",
+  "city": "Newcastle, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "epl_2027041720",
+  "league": "EPL",
+  "team": "Nottingham Forest",
+  "opponent": "Liverpool",
+  "arena": "City Ground",
+  "city": "Nottingham, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "epl_2027042421",
+  "league": "EPL",
+  "team": "Bournemouth",
+  "opponent": "Arsenal",
+  "arena": "Vitality Stadium",
+  "city": "Bournemouth, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "epl_2027042422",
+  "league": "EPL",
+  "team": "Aston Villa",
+  "opponent": "Coventry City",
+  "arena": "Villa Park",
+  "city": "Birmingham, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "epl_2027042423",
+  "league": "EPL",
+  "team": "Brentford",
+  "opponent": "Fulham",
+  "arena": "Gtech Community Stadium",
+  "city": "Brentford, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "epl_2027042424",
+  "league": "EPL",
+  "team": "Chelsea",
+  "opponent": "Manchester City",
+  "arena": "Stamford Bridge",
+  "city": "London, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "epl_2027042425",
+  "league": "EPL",
+  "team": "Everton",
+  "opponent": "Brighton & Hove Albion",
+  "arena": "Hill Dickinson Stadium",
+  "city": "Liverpool, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "epl_2027042426",
+  "league": "EPL",
+  "team": "Leeds United",
+  "opponent": "Liverpool",
+  "arena": "Elland Road",
+  "city": "Leeds, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "epl_2027042427",
+  "league": "EPL",
+  "team": "Manchester United",
+  "opponent": "Crystal Palace",
+  "arena": "Old Trafford",
+  "city": "Manchester, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "epl_2027042428",
+  "league": "EPL",
+  "team": "Newcastle United",
+  "opponent": "Ipswich Town",
+  "arena": "St James' Park",
+  "city": "Newcastle, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "epl_2027042429",
+  "league": "EPL",
+  "team": "Nottingham Forest",
+  "opponent": "Sunderland",
+  "arena": "City Ground",
+  "city": "Nottingham, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "epl_2027042430",
+  "league": "EPL",
+  "team": "Tottenham Hotspur",
+  "opponent": "Hull City",
+  "arena": "Tottenham Hotspur Stadium",
+  "city": "London, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "epl_2027050101",
+  "league": "EPL",
+  "team": "Arsenal",
+  "opponent": "Tottenham Hotspur",
+  "arena": "Emirates Stadium",
+  "city": "London, England",
+  "date": "2027-05-01T14:00Z"
+},
+
+{
+  "id": "epl_2027050102",
+  "league": "EPL",
+  "team": "Brighton & Hove Albion",
+  "opponent": "Nottingham Forest",
+  "arena": "American Express Stadium",
+  "city": "Brighton, England",
+  "date": "2027-05-01T14:00Z"
+},
+
+{
+  "id": "epl_2027050103",
+  "league": "EPL",
+  "team": "Coventry City",
+  "opponent": "Manchester United",
+  "arena": "Coventry Building Society Arena",
+  "city": "Coventry, England",
+  "date": "2027-05-01T14:00Z"
+},
+
+{
+  "id": "epl_2027050104",
+  "league": "EPL",
+  "team": "Crystal Palace",
+  "opponent": "Aston Villa",
+  "arena": "Selhurst Park",
+  "city": "London, England",
+  "date": "2027-05-01T14:00Z"
+},
+
+{
+  "id": "epl_2027050105",
+  "league": "EPL",
+  "team": "Fulham",
+  "opponent": "Everton",
+  "arena": "Craven Cottage",
+  "city": "London, England",
+  "date": "2027-05-01T14:00Z"
+},
+
+{
+  "id": "epl_2027050106",
+  "league": "EPL",
+  "team": "Hull City",
+  "opponent": "Bournemouth",
+  "arena": "MKM Stadium",
+  "city": "Hull, England",
+  "date": "2027-05-01T14:00Z"
+},
+
+{
+  "id": "epl_2027050107",
+  "league": "EPL",
+  "team": "Ipswich Town",
+  "opponent": "Leeds United",
+  "arena": "Portman Road",
+  "city": "Ipswich, England",
+  "date": "2027-05-01T14:00Z"
+},
+
+{
+  "id": "epl_2027050108",
+  "league": "EPL",
+  "team": "Liverpool",
+  "opponent": "Chelsea",
+  "arena": "Anfield",
+  "city": "Liverpool, England",
+  "date": "2027-05-01T14:00Z"
+},
+
+{
+  "id": "epl_2027050109",
+  "league": "EPL",
+  "team": "Manchester City",
+  "opponent": "Brentford",
+  "arena": "Etihad Stadium",
+  "city": "Manchester, England",
+  "date": "2027-05-01T14:00Z"
+},
+
+{
+  "id": "epl_2027050110",
+  "league": "EPL",
+  "team": "Sunderland",
+  "opponent": "Newcastle United",
+  "arena": "Stadium of Light",
+  "city": "Sunderland, England",
+  "date": "2027-05-01T14:00Z"
+},
+
+{
+  "id": "epl_2027050811",
+  "league": "EPL",
+  "team": "Bournemouth",
+  "opponent": "Manchester United",
+  "arena": "Vitality Stadium",
+  "city": "Bournemouth, England",
+  "date": "2027-05-08T14:00Z"
+},
+
+{
+  "id": "epl_2027050812",
+  "league": "EPL",
+  "team": "Brentford",
+  "opponent": "Aston Villa",
+  "arena": "Gtech Community Stadium",
+  "city": "Brentford, England",
+  "date": "2027-05-08T14:00Z"
+},
+
+{
+  "id": "epl_2027050813",
+  "league": "EPL",
+  "team": "Brighton & Hove Albion",
+  "opponent": "Sunderland",
+  "arena": "American Express Stadium",
+  "city": "Brighton, England",
+  "date": "2027-05-08T14:00Z"
+},
+
+{
+  "id": "epl_2027050814",
+  "league": "EPL",
+  "team": "Everton",
+  "opponent": "Hull City",
+  "arena": "Hill Dickinson Stadium",
+  "city": "Liverpool, England",
+  "date": "2027-05-08T14:00Z"
+},
+
+{
+  "id": "epl_2027050815",
+  "league": "EPL",
+  "team": "Fulham",
+  "opponent": "Ipswich Town",
+  "arena": "Craven Cottage",
+  "city": "London, England",
+  "date": "2027-05-08T14:00Z"
+},
+
+{
+  "id": "epl_2027050816",
+  "league": "EPL",
+  "team": "Leeds United",
+  "opponent": "Arsenal",
+  "arena": "Elland Road",
+  "city": "Leeds, England",
+  "date": "2027-05-08T14:00Z"
+},
+
+{
+  "id": "epl_2027050817",
+  "league": "EPL",
+  "team": "Manchester City",
+  "opponent": "Liverpool",
+  "arena": "Etihad Stadium",
+  "city": "Manchester, England",
+  "date": "2027-05-08T14:00Z"
+},
+
+{
+  "id": "epl_2027050818",
+  "league": "EPL",
+  "team": "Newcastle United",
+  "opponent": "Coventry City",
+  "arena": "St James' Park",
+  "city": "Newcastle, England",
+  "date": "2027-05-08T14:00Z"
+},
+
+{
+  "id": "epl_2027050819",
+  "league": "EPL",
+  "team": "Nottingham Forest",
+  "opponent": "Crystal Palace",
+  "arena": "City Ground",
+  "city": "Nottingham, England",
+  "date": "2027-05-08T14:00Z"
+},
+
+{
+  "id": "epl_2027050820",
+  "league": "EPL",
+  "team": "Tottenham Hotspur",
+  "opponent": "Chelsea",
+  "arena": "Tottenham Hotspur Stadium",
+  "city": "London, England",
+  "date": "2027-05-08T14:00Z"
+},
+
+{
+  "id": "epl_2027051521",
+  "league": "EPL",
+  "team": "Arsenal",
+  "opponent": "Nottingham Forest",
+  "arena": "Emirates Stadium",
+  "city": "London, England",
+  "date": "2027-05-15T14:00Z"
+},
+
+{
+  "id": "epl_2027051522",
+  "league": "EPL",
+  "team": "Aston Villa",
+  "opponent": "Newcastle United",
+  "arena": "Villa Park",
+  "city": "Birmingham, England",
+  "date": "2027-05-15T14:00Z"
+},
+
+{
+  "id": "epl_2027051523",
+  "league": "EPL",
+  "team": "Chelsea",
+  "opponent": "Everton",
+  "arena": "Stamford Bridge",
+  "city": "London, England",
+  "date": "2027-05-15T14:00Z"
+},
+
+{
+  "id": "epl_2027051524",
+  "league": "EPL",
+  "team": "Coventry City",
+  "opponent": "Tottenham Hotspur",
+  "arena": "Coventry Building Society Arena",
+  "city": "Coventry, England",
+  "date": "2027-05-15T14:00Z"
+},
+
+{
+  "id": "epl_2027051525",
+  "league": "EPL",
+  "team": "Crystal Palace",
+  "opponent": "Brighton & Hove Albion",
+  "arena": "Selhurst Park",
+  "city": "London, England",
+  "date": "2027-05-15T14:00Z"
+},
+
+{
+  "id": "epl_2027051526",
+  "league": "EPL",
+  "team": "Hull City",
+  "opponent": "Fulham",
+  "arena": "MKM Stadium",
+  "city": "Hull, England",
+  "date": "2027-05-15T14:00Z"
+},
+
+{
+  "id": "epl_2027051527",
+  "league": "EPL",
+  "team": "Ipswich Town",
+  "opponent": "Manchester City",
+  "arena": "Portman Road",
+  "city": "Ipswich, England",
+  "date": "2027-05-15T14:00Z"
+},
+
+{
+  "id": "epl_2027051528",
+  "league": "EPL",
+  "team": "Liverpool",
+  "opponent": "Brentford",
+  "arena": "Anfield",
+  "city": "Liverpool, England",
+  "date": "2027-05-15T14:00Z"
+},
+
+{
+  "id": "epl_2027051529",
+  "league": "EPL",
+  "team": "Manchester United",
+  "opponent": "Leeds United",
+  "arena": "Old Trafford",
+  "city": "Manchester, England",
+  "date": "2027-05-15T14:00Z"
+},
+
+{
+  "id": "epl_2027051530",
+  "league": "EPL",
+  "team": "Sunderland",
+  "opponent": "Bournemouth",
+  "arena": "Stadium of Light",
+  "city": "Sunderland, England",
+  "date": "2027-05-15T14:00Z"
+},
+
+{
+  "id": "epl_2027052331",
+  "league": "EPL",
+  "team": "Bournemouth",
+  "opponent": "Chelsea",
+  "arena": "Vitality Stadium",
+  "city": "Bournemouth, England",
+  "date": "2027-05-23T14:00Z"
+},
+
+{
+  "id": "epl_2027052332",
+  "league": "EPL",
+  "team": "Brentford",
+  "opponent": "Hull City",
+  "arena": "Gtech Community Stadium",
+  "city": "Brentford, England",
+  "date": "2027-05-23T14:00Z"
+},
+
+{
+  "id": "epl_2027052333",
+  "league": "EPL",
+  "team": "Brighton & Hove Albion",
+  "opponent": "Liverpool",
+  "arena": "American Express Stadium",
+  "city": "Brighton, England",
+  "date": "2027-05-23T14:00Z"
+},
+
+{
+  "id": "epl_2027052334",
+  "league": "EPL",
+  "team": "Everton",
+  "opponent": "Arsenal",
+  "arena": "Hill Dickinson Stadium",
+  "city": "Liverpool, England",
+  "date": "2027-05-23T14:00Z"
+},
+
+{
+  "id": "epl_2027052335",
+  "league": "EPL",
+  "team": "Fulham",
+  "opponent": "Coventry City",
+  "arena": "Craven Cottage",
+  "city": "London, England",
+  "date": "2027-05-23T14:00Z"
+},
+
+{
+  "id": "epl_2027052336",
+  "league": "EPL",
+  "team": "Leeds United",
+  "opponent": "Sunderland",
+  "arena": "Elland Road",
+  "city": "Leeds, England",
+  "date": "2027-05-23T14:00Z"
+},
+
+{
+  "id": "epl_2027052337",
+  "league": "EPL",
+  "team": "Manchester City",
+  "opponent": "Aston Villa",
+  "arena": "Etihad Stadium",
+  "city": "Manchester, England",
+  "date": "2027-05-23T14:00Z"
+},
+
+{
+  "id": "epl_2027052338",
+  "league": "EPL",
+  "team": "Newcastle United",
+  "opponent": "Crystal Palace",
+  "arena": "St James' Park",
+  "city": "Newcastle, England",
+  "date": "2027-05-23T14:00Z"
+},
+
+{
+  "id": "epl_2027052339",
+  "league": "EPL",
+  "team": "Nottingham Forest",
+  "opponent": "Ipswich Town",
+  "arena": "City Ground",
+  "city": "Nottingham, England",
+  "date": "2027-05-23T14:00Z"
+},
+
+{
+  "id": "epl_2027052340",
+  "league": "EPL",
+  "team": "Tottenham Hotspur",
+  "opponent": "Manchester United",
+  "arena": "Tottenham Hotspur Stadium",
+  "city": "London, England",
+  "date": "2027-05-23T14:00Z"
+},
+
+{
+  "id": "epl_2027053041",
+  "league": "EPL",
+  "team": "Arsenal",
+  "opponent": "Brighton & Hove Albion",
+  "arena": "Emirates Stadium",
+  "city": "London, England",
+  "date": "2027-05-30T15:00Z"
+},
+
+{
+  "id": "epl_2027053042",
+  "league": "EPL",
+  "team": "Aston Villa",
+  "opponent": "Tottenham Hotspur",
+  "arena": "Villa Park",
+  "city": "Birmingham, England",
+  "date": "2027-05-30T15:00Z"
+},
+
+{
+  "id": "epl_2027053043",
+  "league": "EPL",
+  "team": "Chelsea",
+  "opponent": "Brentford",
+  "arena": "Stamford Bridge",
+  "city": "London, England",
+  "date": "2027-05-30T15:00Z"
+},
+
+{
+  "id": "epl_2027053044",
+  "league": "EPL",
+  "team": "Coventry City",
+  "opponent": "Nottingham Forest",
+  "arena": "Coventry Building Society Arena",
+  "city": "Coventry, England",
+  "date": "2027-05-30T15:00Z"
+},
+
+{
+  "id": "epl_2027053045",
+  "league": "EPL",
+  "team": "Crystal Palace",
+  "opponent": "Leeds United",
+  "arena": "Selhurst Park",
+  "city": "London, England",
+  "date": "2027-05-30T15:00Z"
+},
+
+{
+  "id": "epl_2027053046",
+  "league": "EPL",
+  "team": "Hull City",
+  "opponent": "Newcastle United",
+  "arena": "MKM Stadium",
+  "city": "Hull, England",
+  "date": "2027-05-30T15:00Z"
+},
+
+{
+  "id": "epl_2027053047",
+  "league": "EPL",
+  "team": "Ipswich Town",
+  "opponent": "Everton",
+  "arena": "Portman Road",
+  "city": "Ipswich, England",
+  "date": "2027-05-30T15:00Z"
+},
+
+{
+  "id": "epl_2027053048",
+  "league": "EPL",
+  "team": "Liverpool",
+  "opponent": "Bournemouth",
+  "arena": "Anfield",
+  "city": "Liverpool, England",
+  "date": "2027-05-30T15:00Z"
+},
+
+{
+  "id": "epl_2027053049",
+  "league": "EPL",
+  "team": "Manchester United",
+  "opponent": "Fulham",
+  "arena": "Old Trafford",
+  "city": "Manchester, England",
+  "date": "2027-05-30T15:00Z"
+},
+
+{
+  "id": "epl_2027053050",
+  "league": "EPL",
+  "team": "Sunderland",
+  "opponent": "Manchester City",
+  "arena": "Stadium of Light",
+  "city": "Sunderland, England",
+  "date": "2027-05-30T15:00Z"
 }
 ]
