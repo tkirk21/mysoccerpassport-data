@@ -1556,5 +1556,2044 @@
   "arena": "Carrow Road",
   "city": "Norwich, England",
   "date": "2027-01-31T12:00Z"
+},
+  {
+  "id": "EFLC_2027020501",
+  "league": "EFLC",
+  "team": "Bristol City",
+  "opponent": "Middlesbrough",
+  "arena": "Ashton Gate",
+  "city": "Bristol, England",
+  "date": "2027-02-05T20:00Z"
+},
+
+{
+  "id": "EFLC_2027020602",
+  "league": "EFLC",
+  "team": "Charlton Athletic",
+  "opponent": "Wolverhampton Wanderers",
+  "arena": "The Valley",
+  "city": "London, England",
+  "date": "2027-02-06T12:30Z"
+},
+
+{
+  "id": "EFLC_2027020603",
+  "league": "EFLC",
+  "team": "Watford",
+  "opponent": "Sheffield United",
+  "arena": "Vicarage Road Stadium",
+  "city": "Watford, England",
+  "date": "2027-02-06T12:30Z"
+},
+
+{
+  "id": "EFLC_2027020604",
+  "league": "EFLC",
+  "team": "Wrexham",
+  "opponent": "Lincoln City",
+  "arena": "Racecourse Ground",
+  "city": "Wrexham, Wales",
+  "date": "2027-02-06T12:30Z"
+},
+
+{
+  "id": "EFLC_2027020605",
+  "league": "EFLC",
+  "team": "Birmingham City",
+  "opponent": "Stoke City",
+  "arena": "St. Andrew's @ Knighthead Park",
+  "city": "Birmingham, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "EFLC_2027020606",
+  "league": "EFLC",
+  "team": "Cardiff City",
+  "opponent": "Norwich City",
+  "arena": "Cardiff City Stadium",
+  "city": "Cardiff, Wales",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "EFLC_2027020607",
+  "league": "EFLC",
+  "team": "Derby County",
+  "opponent": "Southampton",
+  "arena": "Pride Park Stadium",
+  "city": "derby, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "EFLC_2027020608",
+  "league": "EFLC",
+  "team": "Portsmouth",
+  "opponent": "Bolton Wanderers",
+  "arena": "Fratton Park",
+  "city": "Portsmouth, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "EFLC_2027020609",
+  "league": "EFLC",
+  "team": "Preston North End",
+  "opponent": "West Ham United",
+  "arena": "Deepdale",
+  "city": "Preston, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "EFLC_2027020610",
+  "league": "EFLC",
+  "team": "Queens Park Rangers",
+  "opponent": "Millwall",
+  "arena": "MATRADE Loftus Road Stadium",
+  "city": "London, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "EFLC_2027020611",
+  "league": "EFLC",
+  "team": "West Bromwich Albion",
+  "opponent": "Swansea City",
+  "arena": "The Hawthorns",
+  "city": "West Bromwich, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "EFLC_2027020712",
+  "league": "EFLC",
+  "team": "Blackburn Rovers",
+  "opponent": "Burnley",
+  "arena": "Ewood Park",
+  "city": "Blackburn, England",
+  "date": "2027-02-07T12:00Z"
+},
+
+{
+  "id": "EFLC_2027021213",
+  "league": "EFLC",
+  "team": "Birmingham City",
+  "opponent": "Derby County",
+  "arena": "St. Andrew's @ Knighthead Park",
+  "city": "Birmingham, England",
+  "date": "2027-02-12T20:00Z"
+},
+
+{
+  "id": "EFLC_2027021314",
+  "league": "EFLC",
+  "team": "Bristol City",
+  "opponent": "Southampton",
+  "arena": "Ashton Gate",
+  "city": "Bristol, England",
+  "date": "2027-02-13T12:30Z"
+},
+
+{
+  "id": "EFLC_2027021315",
+  "league": "EFLC",
+  "team": "Millwall",
+  "opponent": "Blackburn Rovers",
+  "arena": "The Den",
+  "city": "London, England",
+  "date": "2027-02-13T12:30Z"
+},
+
+{
+  "id": "EFLC_2027021316",
+  "league": "EFLC",
+  "team": "Portsmouth",
+  "opponent": "Charlton Athletic",
+  "arena": "Fratton Park",
+  "city": "Portsmouth, England",
+  "date": "2027-02-13T12:30Z"
+},
+
+{
+  "id": "EFLC_2027021317",
+  "league": "EFLC",
+  "team": "Burnley",
+  "opponent": "Swansea City",
+  "arena": "Turf Moor",
+  "city": "Burnley, England",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "EFLC_2027021318",
+  "league": "EFLC",
+  "team": "Norwich City",
+  "opponent": "Middlesbrough",
+  "arena": "Carrow Road",
+  "city": "Norwich, England",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "EFLC_2027021319",
+  "league": "EFLC",
+  "team": "Queens Park Rangers",
+  "opponent": "West Bromwich Albion",
+  "arena": "MATRADE Loftus Road Stadium",
+  "city": "London, England",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "EFLC_2027021320",
+  "league": "EFLC",
+  "team": "Stoke City",
+  "opponent": "Watford",
+  "arena": "bet365 Stadium",
+  "city": "Stoke-on-Trent, England",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "EFLC_2027021321",
+  "league": "EFLC",
+  "team": "Wolverhampton Wanderers",
+  "opponent": "Sheffield United",
+  "arena": "Molineux Stadium",
+  "city": "Wolverhampton, England",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "EFLC_2027021322",
+  "league": "EFLC",
+  "team": "Wrexham",
+  "opponent": "West Ham United",
+  "arena": "Racecourse Ground",
+  "city": "Wrexham, Wales",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "EFLC_2027021323",
+  "league": "EFLC",
+  "team": "Lincoln City",
+  "opponent": "Preston North End",
+  "arena": "ProAmpac Stadium",
+  "city": "Lincoln, England",
+  "date": "2027-02-13T17:30Z"
+},
+
+{
+  "id": "EFLC_2027021424",
+  "league": "EFLC",
+  "team": "Cardiff City",
+  "opponent": "Bolton Wanderers",
+  "arena": "Cardiff City Stadium",
+  "city": "Cardiff, Wales",
+  "date": "2027-02-14T12:00Z"
+},
+
+{
+  "id": "EFLC_2027021625",
+  "league": "EFLC",
+  "team": "Charlton Athletic",
+  "opponent": "Burnley",
+  "arena": "The Valley",
+  "city": "London, England",
+  "date": "2027-02-16T19:45Z"
+},
+
+{
+  "id": "EFLC_2027021626",
+  "league": "EFLC",
+  "team": "Derby County",
+  "opponent": "Queens Park Rangers",
+  "arena": "Pride Park Stadium",
+  "city": "derby, England",
+  "date": "2027-02-16T19:45Z"
+},
+
+{
+  "id": "EFLC_2027021627",
+  "league": "EFLC",
+  "team": "Middlesbrough",
+  "opponent": "Stoke City",
+  "arena": "Riverside Stadium",
+  "city": "Middlesbrough, England",
+  "date": "2027-02-16T19:45Z"
+},
+
+{
+  "id": "EFLC_2027021628",
+  "league": "EFLC",
+  "team": "Preston North End",
+  "opponent": "Birmingham City",
+  "arena": "Deepdale",
+  "city": "Preston, England",
+  "date": "2027-02-16T19:45Z"
+},
+
+{
+  "id": "EFLC_2027021629",
+  "league": "EFLC",
+  "team": "Sheffield United",
+  "opponent": "Portsmouth",
+  "arena": "Bramall Lane",
+  "city": "Sheffield, England",
+  "date": "2027-02-16T19:45Z"
+},
+
+{
+  "id": "EFLC_2027021630",
+  "league": "EFLC",
+  "team": "West Bromwich Albion",
+  "opponent": "Wrexham",
+  "arena": "The Hawthorns",
+  "city": "West Bromwich, England",
+  "date": "2027-02-16T19:45Z"
+},
+
+{
+  "id": "EFLC_2027021631",
+  "league": "EFLC",
+  "team": "West Ham United",
+  "opponent": "Lincoln City",
+  "arena": "London Stadium",
+  "city": "London, England",
+  "date": "2027-02-16T19:45Z"
+},
+
+{
+  "id": "EFLC_2027021632",
+  "league": "EFLC",
+  "team": "Blackburn Rovers",
+  "opponent": "Bristol City",
+  "arena": "Ewood Park",
+  "city": "Blackburn, England",
+  "date": "2027-02-16T20:00Z"
+},
+
+{
+  "id": "EFLC_2027021733",
+  "league": "EFLC",
+  "team": "Bolton Wanderers",
+  "opponent": "Wolverhampton Wanderers",
+  "arena": "Toughsheet Community Stadium",
+  "city": "Bolton, England",
+  "date": "2027-02-17T19:45Z"
+},
+
+{
+  "id": "EFLC_2027021734",
+  "league": "EFLC",
+  "team": "Southampton",
+  "opponent": "Norwich City",
+  "arena": "St Mary's Stadium",
+  "city": "Southampton, England",
+  "date": "2027-02-17T19:45Z"
+},
+
+{
+  "id": "EFLC_2027021735",
+  "league": "EFLC",
+  "team": "Swansea City",
+  "opponent": "Millwall",
+  "arena": "Swansea.com Stadium",
+  "city": "Swansea, Wales",
+  "date": "2027-02-17T19:45Z"
+},
+
+{
+  "id": "EFLC_2027021736",
+  "league": "EFLC",
+  "team": "Watford",
+  "opponent": "Cardiff City",
+  "arena": "Vicarage Road Stadium",
+  "city": "Watford, England",
+  "date": "2027-02-17T20:00Z"
+},
+
+{
+  "id": "EFLC_2027021937",
+  "league": "EFLC",
+  "team": "Middlesbrough",
+  "opponent": "Birmingham City",
+  "arena": "Riverside Stadium",
+  "city": "Middlesbrough, England",
+  "date": "2027-02-19T20:00Z"
+},
+
+{
+  "id": "EFLC_2027022038",
+  "league": "EFLC",
+  "team": "Sheffield United",
+  "opponent": "Stoke City",
+  "arena": "Bramall Lane",
+  "city": "Sheffield, England",
+  "date": "2027-02-20T12:30Z"
+},
+
+{
+  "id": "EFLC_2027022039",
+  "league": "EFLC",
+  "team": "Watford",
+  "opponent": "Bristol City",
+  "arena": "Vicarage Road Stadium",
+  "city": "Watford, England",
+  "date": "2027-02-20T12:30Z"
+},
+
+{
+  "id": "EFLC_2027022040",
+  "league": "EFLC",
+  "team": "West Bromwich Albion",
+  "opponent": "Wolverhampton Wanderers",
+  "arena": "The Hawthorns",
+  "city": "West Bromwich, England",
+  "date": "2027-02-20T12:30Z"
+},
+
+{
+  "id": "EFLC_2027022041",
+  "league": "EFLC",
+  "team": "Blackburn Rovers",
+  "opponent": "Portsmouth",
+  "arena": "Ewood Park",
+  "city": "Blackburn, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "EFLC_2027022042",
+  "league": "EFLC",
+  "team": "Bolton Wanderers",
+  "opponent": "Norwich City",
+  "arena": "Toughsheet Community Stadium",
+  "city": "Bolton, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "EFLC_2027022043",
+  "league": "EFLC",
+  "team": "Charlton Athletic",
+  "opponent": "Cardiff City",
+  "arena": "The Valley",
+  "city": "London, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "EFLC_2027022044",
+  "league": "EFLC",
+  "team": "Derby County",
+  "opponent": "Burnley",
+  "arena": "Pride Park Stadium",
+  "city": "derby, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "EFLC_2027022045",
+  "league": "EFLC",
+  "team": "Preston North End",
+  "opponent": "Queens Park Rangers",
+  "arena": "Deepdale",
+  "city": "Preston, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "EFLC_2027022046",
+  "league": "EFLC",
+  "team": "Southampton",
+  "opponent": "Wrexham",
+  "arena": "St Mary's Stadium",
+  "city": "Southampton, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "EFLC_2027022047",
+  "league": "EFLC",
+  "team": "Swansea City",
+  "opponent": "Lincoln City",
+  "arena": "Swansea.com Stadium",
+  "city": "Swansea, Wales",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "EFLC_2027022148",
+  "league": "EFLC",
+  "team": "West Ham United",
+  "opponent": "Millwall",
+  "arena": "London Stadium",
+  "city": "London, England",
+  "date": "2027-02-21T12:00Z"
+},
+
+{
+  "id": "EFLC_2027022649",
+  "league": "EFLC",
+  "team": "Birmingham City",
+  "opponent": "West Bromwich Albion",
+  "arena": "St. Andrew's @ Knighthead Park",
+  "city": "Birmingham, England",
+  "date": "2027-02-26T20:00Z"
+},
+
+{
+  "id": "EFLC_2027022750",
+  "league": "EFLC",
+  "team": "Bristol City",
+  "opponent": "Charlton Athletic",
+  "arena": "Ashton Gate",
+  "city": "Bristol, England",
+  "date": "2027-02-27T12:30Z"
+},
+
+{
+  "id": "EFLC_2027022751",
+  "league": "EFLC",
+  "team": "Norwich City",
+  "opponent": "Swansea City",
+  "arena": "Carrow Road",
+  "city": "Norwich, England",
+  "date": "2027-02-27T12:30Z"
+},
+
+{
+  "id": "EFLC_2027022752",
+  "league": "EFLC",
+  "team": "Queens Park Rangers",
+  "opponent": "West Ham United",
+  "arena": "MATRADE Loftus Road Stadium",
+  "city": "London, England",
+  "date": "2027-02-27T12:30Z"
+},
+
+{
+  "id": "EFLC_2027022753",
+  "league": "EFLC",
+  "team": "Burnley",
+  "opponent": "Watford",
+  "arena": "Turf Moor",
+  "city": "Burnley, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "EFLC_2027022754",
+  "league": "EFLC",
+  "team": "Cardiff City",
+  "opponent": "Blackburn Rovers",
+  "arena": "Cardiff City Stadium",
+  "city": "Cardiff, Wales",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "EFLC_2027022755",
+  "league": "EFLC",
+  "team": "Lincoln City",
+  "opponent": "Sheffield United",
+  "arena": "ProAmpac Stadium",
+  "city": "Lincoln, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "EFLC_2027022756",
+  "league": "EFLC",
+  "team": "Millwall",
+  "opponent": "Preston North End",
+  "arena": "The Den",
+  "city": "London, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "EFLC_2027022757",
+  "league": "EFLC",
+  "team": "Stoke City",
+  "opponent": "Bolton Wanderers",
+  "arena": "bet365 Stadium",
+  "city": "Stoke-on-Trent, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "EFLC_2027022758",
+  "league": "EFLC",
+  "team": "Wolverhampton Wanderers",
+  "opponent": "Middlesbrough",
+  "arena": "Molineux Stadium",
+  "city": "Wolverhampton, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "EFLC_2027022759",
+  "league": "EFLC",
+  "team": "Wrexham",
+  "opponent": "Derby County",
+  "arena": "Racecourse Ground",
+  "city": "Wrexham, Wales",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "EFLC_2027022860",
+  "league": "EFLC",
+  "team": "Portsmouth",
+  "opponent": "Southampton",
+  "arena": "Fratton Park",
+  "city": "Portsmouth, England",
+  "date": "2027-02-28T12:00Z"
+},
+
+{
+  "id": "EFLC_2027030201",
+  "league": "EFLC",
+  "team": "Bolton Wanderers",
+  "opponent": "Queens Park Rangers",
+  "arena": "Toughsheet Community Stadium",
+  "city": "Bolton, England",
+  "date": "2027-03-02T19:45Z"
+},
+
+{
+  "id": "EFLC_2027030202",
+  "league": "EFLC",
+  "team": "Burnley",
+  "opponent": "West Bromwich Albion",
+  "arena": "Turf Moor",
+  "city": "Burnley, England",
+  "date": "2027-03-02T19:45Z"
+},
+
+{
+  "id": "EFLC_2027030203",
+  "league": "EFLC",
+  "team": "Cardiff City",
+  "opponent": "Derby County",
+  "arena": "Cardiff City Stadium",
+  "city": "Cardiff, Wales",
+  "date": "2027-03-02T19:45Z"
+},
+
+{
+  "id": "EFLC_2027030204",
+  "league": "EFLC",
+  "team": "Charlton Athletic",
+  "opponent": "West Ham United",
+  "arena": "The Valley",
+  "city": "London, England",
+  "date": "2027-03-02T19:45Z"
+},
+
+{
+  "id": "EFLC_2027030205",
+  "league": "EFLC",
+  "team": "Middlesbrough",
+  "opponent": "Blackburn Rovers",
+  "arena": "Riverside Stadium",
+  "city": "Middlesbrough, England",
+  "date": "2027-03-02T19:45Z"
+},
+
+{
+  "id": "EFLC_2027030206",
+  "league": "EFLC",
+  "team": "Norwich City",
+  "opponent": "Millwall",
+  "arena": "Carrow Road",
+  "city": "Norwich, England",
+  "date": "2027-03-02T19:45Z"
+},
+
+{
+  "id": "EFLC_2027030207",
+  "league": "EFLC",
+  "team": "Watford",
+  "opponent": "Wrexham",
+  "arena": "Vicarage Road Stadium",
+  "city": "Watford, England",
+  "date": "2027-03-02T19:45Z"
+},
+
+{
+  "id": "EFLC_2027030208",
+  "league": "EFLC",
+  "team": "Bristol City",
+  "opponent": "Birmingham City",
+  "arena": "Ashton Gate",
+  "city": "Bristol, England",
+  "date": "2027-03-02T20:00Z"
+},
+
+{
+  "id": "EFLC_2027030309",
+  "league": "EFLC",
+  "team": "Sheffield United",
+  "opponent": "Swansea City",
+  "arena": "Bramall Lane",
+  "city": "Sheffield, England",
+  "date": "2027-03-03T19:45Z"
+},
+
+{
+  "id": "EFLC_2027030310",
+  "league": "EFLC",
+  "team": "Stoke City",
+  "opponent": "Southampton",
+  "arena": "bet365 Stadium",
+  "city": "Stoke-on-Trent, England",
+  "date": "2027-03-03T19:45Z"
+},
+
+{
+  "id": "EFLC_2027030311",
+  "league": "EFLC",
+  "team": "Wolverhampton Wanderers",
+  "opponent": "Preston North End",
+  "arena": "Molineux Stadium",
+  "city": "Wolverhampton, England",
+  "date": "2027-03-03T19:45Z"
+},
+
+{
+  "id": "EFLC_2027030312",
+  "league": "EFLC",
+  "team": "Portsmouth",
+  "opponent": "Lincoln City",
+  "arena": "Fratton Park",
+  "city": "Portsmouth, England",
+  "date": "2027-03-03T20:00Z"
+},
+
+{
+  "id": "EFLC_2027030613",
+  "league": "EFLC",
+  "team": "Birmingham City",
+  "opponent": "Sheffield United",
+  "arena": "St. Andrew's @ Knighthead Park",
+  "city": "Birmingham, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFLC_2027030614",
+  "league": "EFLC",
+  "team": "Blackburn Rovers",
+  "opponent": "Wolverhampton Wanderers",
+  "arena": "Ewood Park",
+  "city": "Blackburn, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFLC_2027030615",
+  "league": "EFLC",
+  "team": "Derby County",
+  "opponent": "Charlton Athletic",
+  "arena": "Pride Park Stadium",
+  "city": "derby, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFLC_2027030616",
+  "league": "EFLC",
+  "team": "Lincoln City",
+  "opponent": "Middlesbrough",
+  "arena": "ProAmpac Stadium",
+  "city": "Lincoln, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFLC_2027030617",
+  "league": "EFLC",
+  "team": "Millwall",
+  "opponent": "Bristol City",
+  "arena": "The Den",
+  "city": "London, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFLC_2027030618",
+  "league": "EFLC",
+  "team": "Preston North End",
+  "opponent": "Bolton Wanderers",
+  "arena": "Deepdale",
+  "city": "Preston, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFLC_2027030619",
+  "league": "EFLC",
+  "team": "Queens Park Rangers",
+  "opponent": "Portsmouth",
+  "arena": "MATRADE Loftus Road Stadium",
+  "city": "London, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFLC_2027030620",
+  "league": "EFLC",
+  "team": "Southampton",
+  "opponent": "Watford",
+  "arena": "St Mary's Stadium",
+  "city": "Southampton, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFLC_2027030621",
+  "league": "EFLC",
+  "team": "Swansea City",
+  "opponent": "Stoke City",
+  "arena": "Swansea.com Stadium",
+  "city": "Swansea, Wales",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFLC_2027030622",
+  "league": "EFLC",
+  "team": "West Bromwich Albion",
+  "opponent": "Norwich City",
+  "arena": "The Hawthorns",
+  "city": "West Bromwich, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFLC_2027030623",
+  "league": "EFLC",
+  "team": "West Ham United",
+  "opponent": "Burnley",
+  "arena": "London Stadium",
+  "city": "London, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFLC_2027030624",
+  "league": "EFLC",
+  "team": "Wrexham",
+  "opponent": "Cardiff City",
+  "arena": "Racecourse Ground",
+  "city": "Wrexham, Wales",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "EFLC_2027031325",
+  "league": "EFLC",
+  "team": "Bolton Wanderers",
+  "opponent": "Birmingham City",
+  "arena": "Toughsheet Community Stadium",
+  "city": "Bolton, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFLC_2027031326",
+  "league": "EFLC",
+  "team": "Bristol City",
+  "opponent": "West Bromwich Albion",
+  "arena": "Ashton Gate",
+  "city": "Bristol, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFLC_2027031327",
+  "league": "EFLC",
+  "team": "Burnley",
+  "opponent": "Millwall",
+  "arena": "Turf Moor",
+  "city": "Burnley, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFLC_2027031328",
+  "league": "EFLC",
+  "team": "Cardiff City",
+  "opponent": "Swansea City",
+  "arena": "Cardiff City Stadium",
+  "city": "Cardiff, Wales",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFLC_2027031329",
+  "league": "EFLC",
+  "team": "Charlton Athletic",
+  "opponent": "Blackburn Rovers",
+  "arena": "The Valley",
+  "city": "London, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFLC_2027031330",
+  "league": "EFLC",
+  "team": "Middlesbrough",
+  "opponent": "Southampton",
+  "arena": "Riverside Stadium",
+  "city": "Middlesbrough, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFLC_2027031331",
+  "league": "EFLC",
+  "team": "Norwich City",
+  "opponent": "Preston North End",
+  "arena": "Carrow Road",
+  "city": "Norwich, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFLC_2027031332",
+  "league": "EFLC",
+  "team": "Portsmouth",
+  "opponent": "Wrexham",
+  "arena": "Fratton Park",
+  "city": "Portsmouth, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFLC_2027031333",
+  "league": "EFLC",
+  "team": "Sheffield United",
+  "opponent": "Queens Park Rangers",
+  "arena": "Bramall Lane",
+  "city": "Sheffield, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFLC_2027031334",
+  "league": "EFLC",
+  "team": "Stoke City",
+  "opponent": "West Ham United",
+  "arena": "bet365 Stadium",
+  "city": "Stoke-on-Trent, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFLC_2027031335",
+  "league": "EFLC",
+  "team": "Watford",
+  "opponent": "Derby County",
+  "arena": "Vicarage Road Stadium",
+  "city": "Watford, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFLC_2027031336",
+  "league": "EFLC",
+  "team": "Wolverhampton Wanderers",
+  "opponent": "Lincoln City",
+  "arena": "Molineux Stadium",
+  "city": "Wolverhampton, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "EFLC_2027031637",
+  "league": "EFLC",
+  "team": "Derby County",
+  "opponent": "Middlesbrough",
+  "arena": "Pride Park Stadium",
+  "city": "derby, England",
+  "date": "2027-03-16T19:45Z"
+},
+
+{
+  "id": "EFLC_2027031638",
+  "league": "EFLC",
+  "team": "Lincoln City",
+  "opponent": "Cardiff City",
+  "arena": "ProAmpac Stadium",
+  "city": "Lincoln, England",
+  "date": "2027-03-16T19:45Z"
+},
+
+{
+  "id": "EFLC_2027031639",
+  "league": "EFLC",
+  "team": "Preston North End",
+  "opponent": "Burnley",
+  "arena": "Deepdale",
+  "city": "Preston, England",
+  "date": "2027-03-16T19:45Z"
+},
+
+{
+  "id": "EFLC_2027031640",
+  "league": "EFLC",
+  "team": "Queens Park Rangers",
+  "opponent": "Stoke City",
+  "arena": "MATRADE Loftus Road Stadium",
+  "city": "London, England",
+  "date": "2027-03-16T19:45Z"
+},
+
+{
+  "id": "EFLC_2027031641",
+  "league": "EFLC",
+  "team": "Southampton",
+  "opponent": "Wolverhampton Wanderers",
+  "arena": "St Mary's Stadium",
+  "city": "Southampton, England",
+  "date": "2027-03-16T19:45Z"
+},
+
+{
+  "id": "EFLC_2027031642",
+  "league": "EFLC",
+  "team": "Swansea City",
+  "opponent": "Bristol City",
+  "arena": "Swansea.com Stadium",
+  "city": "Swansea, Wales",
+  "date": "2027-03-16T19:45Z"
+},
+
+{
+  "id": "EFLC_2027031643",
+  "league": "EFLC",
+  "team": "West Bromwich Albion",
+  "opponent": "Portsmouth",
+  "arena": "The Hawthorns",
+  "city": "West Bromwich, England",
+  "date": "2027-03-16T19:45Z"
+},
+
+{
+  "id": "EFLC_2027031644",
+  "league": "EFLC",
+  "team": "Wrexham",
+  "opponent": "Norwich City",
+  "arena": "Racecourse Ground",
+  "city": "Wrexham, Wales",
+  "date": "2027-03-16T19:45Z"
+},
+
+{
+  "id": "EFLC_2027031745",
+  "league": "EFLC",
+  "team": "Blackburn Rovers",
+  "opponent": "Bolton Wanderers",
+  "arena": "Ewood Park",
+  "city": "Blackburn, England",
+  "date": "2027-03-17T19:45Z"
+},
+
+{
+  "id": "EFLC_2027031746",
+  "league": "EFLC",
+  "team": "Millwall",
+  "opponent": "Watford",
+  "arena": "The Den",
+  "city": "London, England",
+  "date": "2027-03-17T19:45Z"
+},
+
+{
+  "id": "EFLC_2027031747",
+  "league": "EFLC",
+  "team": "West Ham United",
+  "opponent": "Sheffield United",
+  "arena": "London Stadium",
+  "city": "London, England",
+  "date": "2027-03-17T19:45Z"
+},
+
+{
+  "id": "EFLC_2027031748",
+  "league": "EFLC",
+  "team": "Birmingham City",
+  "opponent": "Charlton Athletic",
+  "arena": "St. Andrew's @ Knighthead Park",
+  "city": "Birmingham, England",
+  "date": "2027-03-17T20:00Z"
+},
+
+{
+  "id": "EFLC_2027032049",
+  "league": "EFLC",
+  "team": "Birmingham City",
+  "opponent": "Blackburn Rovers",
+  "arena": "St. Andrew's @ Knighthead Park",
+  "city": "Birmingham, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFLC_2027032050",
+  "league": "EFLC",
+  "team": "Bristol City",
+  "opponent": "Queens Park Rangers",
+  "arena": "Ashton Gate",
+  "city": "Bristol, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFLC_2027032051",
+  "league": "EFLC",
+  "team": "Burnley",
+  "opponent": "Bolton Wanderers",
+  "arena": "Turf Moor",
+  "city": "Burnley, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFLC_2027032052",
+  "league": "EFLC",
+  "team": "Derby County",
+  "opponent": "Preston North End",
+  "arena": "Pride Park Stadium",
+  "city": "derby, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFLC_2027032053",
+  "league": "EFLC",
+  "team": "Middlesbrough",
+  "opponent": "Sheffield United",
+  "arena": "Riverside Stadium",
+  "city": "Middlesbrough, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFLC_2027032054",
+  "league": "EFLC",
+  "team": "Millwall",
+  "opponent": "Cardiff City",
+  "arena": "The Den",
+  "city": "London, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFLC_2027032055",
+  "league": "EFLC",
+  "team": "Norwich City",
+  "opponent": "West Ham United",
+  "arena": "Carrow Road",
+  "city": "Norwich, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFLC_2027032056",
+  "league": "EFLC",
+  "team": "Southampton",
+  "opponent": "Charlton Athletic",
+  "arena": "St Mary's Stadium",
+  "city": "Southampton, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFLC_2027032057",
+  "league": "EFLC",
+  "team": "Swansea City",
+  "opponent": "Wolverhampton Wanderers",
+  "arena": "Swansea.com Stadium",
+  "city": "Swansea, Wales",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFLC_2027032058",
+  "league": "EFLC",
+  "team": "Watford",
+  "opponent": "Portsmouth",
+  "arena": "Vicarage Road Stadium",
+  "city": "Watford, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFLC_2027032059",
+  "league": "EFLC",
+  "team": "West Bromwich Albion",
+  "opponent": "Lincoln City",
+  "arena": "The Hawthorns",
+  "city": "West Bromwich, England",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFLC_2027032060",
+  "league": "EFLC",
+  "team": "Wrexham",
+  "opponent": "Stoke City",
+  "arena": "Racecourse Ground",
+  "city": "Wrexham, Wales",
+  "date": "2027-03-20T15:00Z"
+},
+
+{
+  "id": "EFLC_2027040301",
+  "league": "EFLC",
+  "team": "Charlton Athletic",
+  "opponent": "Millwall",
+  "arena": "The Valley",
+  "city": "London, England",
+  "date": "2027-04-03T11:30Z"
+},
+
+{
+  "id": "EFLC_2027040302",
+  "league": "EFLC",
+  "team": "Blackburn Rovers",
+  "opponent": "Southampton",
+  "arena": "Ewood Park",
+  "city": "Blackburn, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "EFLC_2027040303",
+  "league": "EFLC",
+  "team": "Bolton Wanderers",
+  "opponent": "Watford",
+  "arena": "Toughsheet Community Stadium",
+  "city": "Bolton, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "EFLC_2027040304",
+  "league": "EFLC",
+  "team": "Cardiff City",
+  "opponent": "Bristol City",
+  "arena": "Cardiff City Stadium",
+  "city": "Cardiff, Wales",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "EFLC_2027040305",
+  "league": "EFLC",
+  "team": "Lincoln City",
+  "opponent": "Derby County",
+  "arena": "ProAmpac Stadium",
+  "city": "Lincoln, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "EFLC_2027040306",
+  "league": "EFLC",
+  "team": "Portsmouth",
+  "opponent": "Middlesbrough",
+  "arena": "Fratton Park",
+  "city": "Portsmouth, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "EFLC_2027040307",
+  "league": "EFLC",
+  "team": "Preston North End",
+  "opponent": "Swansea City",
+  "arena": "Deepdale",
+  "city": "Preston, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "EFLC_2027040308",
+  "league": "EFLC",
+  "team": "Queens Park Rangers",
+  "opponent": "Wrexham",
+  "arena": "MATRADE Loftus Road Stadium",
+  "city": "London, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "EFLC_2027040309",
+  "league": "EFLC",
+  "team": "Sheffield United",
+  "opponent": "West Bromwich Albion",
+  "arena": "Bramall Lane",
+  "city": "Sheffield, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "EFLC_2027040310",
+  "league": "EFLC",
+  "team": "Stoke City",
+  "opponent": "Burnley",
+  "arena": "bet365 Stadium",
+  "city": "Stoke-on-Trent, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "EFLC_2027040311",
+  "league": "EFLC",
+  "team": "West Ham United",
+  "opponent": "Birmingham City",
+  "arena": "London Stadium",
+  "city": "London, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "EFLC_2027040312",
+  "league": "EFLC",
+  "team": "Wolverhampton Wanderers",
+  "opponent": "Norwich City",
+  "arena": "Molineux Stadium",
+  "city": "Wolverhampton, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "EFLC_2027040613",
+  "league": "EFLC",
+  "team": "Burnley",
+  "opponent": "Wrexham",
+  "arena": "Turf Moor",
+  "city": "Burnley, England",
+  "date": "2027-04-06T18:45Z"
+},
+
+{
+  "id": "EFLC_2027040614",
+  "league": "EFLC",
+  "team": "Lincoln City",
+  "opponent": "Bristol City",
+  "arena": "ProAmpac Stadium",
+  "city": "Lincoln, England",
+  "date": "2027-04-06T18:45Z"
+},
+
+{
+  "id": "EFLC_2027040615",
+  "league": "EFLC",
+  "team": "Millwall",
+  "opponent": "Middlesbrough",
+  "arena": "The Den",
+  "city": "London, England",
+  "date": "2027-04-06T18:45Z"
+},
+
+{
+  "id": "EFLC_2027040616",
+  "league": "EFLC",
+  "team": "Portsmouth",
+  "opponent": "Wolverhampton Wanderers",
+  "arena": "Fratton Park",
+  "city": "Portsmouth, England",
+  "date": "2027-04-06T18:45Z"
+},
+
+{
+  "id": "EFLC_2027040617",
+  "league": "EFLC",
+  "team": "Queens Park Rangers",
+  "opponent": "Charlton Athletic",
+  "arena": "MATRADE Loftus Road Stadium",
+  "city": "London, England",
+  "date": "2027-04-06T18:45Z"
+},
+
+{
+  "id": "EFLC_2027040618",
+  "league": "EFLC",
+  "team": "Stoke City",
+  "opponent": "Cardiff City",
+  "arena": "bet365 Stadium",
+  "city": "Stoke-on-Trent, England",
+  "date": "2027-04-06T18:45Z"
+},
+
+{
+  "id": "EFLC_2027040619",
+  "league": "EFLC",
+  "team": "Swansea City",
+  "opponent": "Southampton",
+  "arena": "Swansea.com Stadium",
+  "city": "Swansea, Wales",
+  "date": "2027-04-06T18:45Z"
+},
+
+{
+  "id": "EFLC_2027040620",
+  "league": "EFLC",
+  "team": "West Ham United",
+  "opponent": "Bolton Wanderers",
+  "arena": "London Stadium",
+  "city": "London, England",
+  "date": "2027-04-06T18:45Z"
+},
+
+{
+  "id": "EFLC_2027040721",
+  "league": "EFLC",
+  "team": "Preston North End",
+  "opponent": "Watford",
+  "arena": "Deepdale",
+  "city": "Preston, England",
+  "date": "2027-04-07T18:45Z"
+},
+
+{
+  "id": "EFLC_2027040722",
+  "league": "EFLC",
+  "team": "Sheffield United",
+  "opponent": "Blackburn Rovers",
+  "arena": "Bramall Lane",
+  "city": "Sheffield, England",
+  "date": "2027-04-07T18:45Z"
+},
+
+{
+  "id": "EFLC_2027040723",
+  "league": "EFLC",
+  "team": "West Bromwich Albion",
+  "opponent": "Derby County",
+  "arena": "The Hawthorns",
+  "city": "West Bromwich, England",
+  "date": "2027-04-07T18:45Z"
+},
+
+{
+  "id": "EFLC_2027040724",
+  "league": "EFLC",
+  "team": "Birmingham City",
+  "opponent": "Norwich City",
+  "arena": "St. Andrew's @ Knighthead Park",
+  "city": "Birmingham, England",
+  "date": "2027-04-07T19:00Z"
+},
+
+{
+  "id": "EFLC_2027041025",
+  "league": "EFLC",
+  "team": "Blackburn Rovers",
+  "opponent": "Preston North End",
+  "arena": "Ewood Park",
+  "city": "Blackburn, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFLC_2027041026",
+  "league": "EFLC",
+  "team": "Bolton Wanderers",
+  "opponent": "Millwall",
+  "arena": "Toughsheet Community Stadium",
+  "city": "Bolton, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFLC_2027041027",
+  "league": "EFLC",
+  "team": "Bristol City",
+  "opponent": "Burnley",
+  "arena": "Ashton Gate",
+  "city": "Bristol, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFLC_2027041028",
+  "league": "EFLC",
+  "team": "Cardiff City",
+  "opponent": "Portsmouth",
+  "arena": "Cardiff City Stadium",
+  "city": "Cardiff, Wales",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFLC_2027041029",
+  "league": "EFLC",
+  "team": "Charlton Athletic",
+  "opponent": "Stoke City",
+  "arena": "The Valley",
+  "city": "London, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFLC_2027041030",
+  "league": "EFLC",
+  "team": "Derby County",
+  "opponent": "West Ham United",
+  "arena": "Pride Park Stadium",
+  "city": "derby, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFLC_2027041031",
+  "league": "EFLC",
+  "team": "Middlesbrough",
+  "opponent": "Queens Park Rangers",
+  "arena": "Riverside Stadium",
+  "city": "Middlesbrough, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFLC_2027041032",
+  "league": "EFLC",
+  "team": "Norwich City",
+  "opponent": "Sheffield United",
+  "arena": "Carrow Road",
+  "city": "Norwich, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFLC_2027041033",
+  "league": "EFLC",
+  "team": "Southampton",
+  "opponent": "Lincoln City",
+  "arena": "St Mary's Stadium",
+  "city": "Southampton, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFLC_2027041034",
+  "league": "EFLC",
+  "team": "Watford",
+  "opponent": "West Bromwich Albion",
+  "arena": "Vicarage Road Stadium",
+  "city": "Watford, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFLC_2027041035",
+  "league": "EFLC",
+  "team": "Wolverhampton Wanderers",
+  "opponent": "Birmingham City",
+  "arena": "Molineux Stadium",
+  "city": "Wolverhampton, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFLC_2027041036",
+  "league": "EFLC",
+  "team": "Wrexham",
+  "opponent": "Swansea City",
+  "arena": "Racecourse Ground",
+  "city": "Wrexham, Wales",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "EFLC_2027041737",
+  "league": "EFLC",
+  "team": "Birmingham City",
+  "opponent": "Wrexham",
+  "arena": "St. Andrew's @ Knighthead Park",
+  "city": "Birmingham, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "EFLC_2027041738",
+  "league": "EFLC",
+  "team": "Burnley",
+  "opponent": "Norwich City",
+  "arena": "Turf Moor",
+  "city": "Burnley, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "EFLC_2027041739",
+  "league": "EFLC",
+  "team": "Lincoln City",
+  "opponent": "Bolton Wanderers",
+  "arena": "ProAmpac Stadium",
+  "city": "Lincoln, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "EFLC_2027041740",
+  "league": "EFLC",
+  "team": "Millwall",
+  "opponent": "Southampton",
+  "arena": "The Den",
+  "city": "London, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "EFLC_2027041741",
+  "league": "EFLC",
+  "team": "Portsmouth",
+  "opponent": "Bristol City",
+  "arena": "Fratton Park",
+  "city": "Portsmouth, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "EFLC_2027041742",
+  "league": "EFLC",
+  "team": "Preston North End",
+  "opponent": "Charlton Athletic",
+  "arena": "Deepdale",
+  "city": "Preston, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "EFLC_2027041743",
+  "league": "EFLC",
+  "team": "Queens Park Rangers",
+  "opponent": "Blackburn Rovers",
+  "arena": "MATRADE Loftus Road Stadium",
+  "city": "London, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "EFLC_2027041744",
+  "league": "EFLC",
+  "team": "Sheffield United",
+  "opponent": "Cardiff City",
+  "arena": "Bramall Lane",
+  "city": "Sheffield, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "EFLC_2027041745",
+  "league": "EFLC",
+  "team": "Stoke City",
+  "opponent": "Wolverhampton Wanderers",
+  "arena": "bet365 Stadium",
+  "city": "Stoke-on-Trent, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "EFLC_2027041746",
+  "league": "EFLC",
+  "team": "Swansea City",
+  "opponent": "Derby County",
+  "arena": "Swansea.com Stadium",
+  "city": "Swansea, Wales",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "EFLC_2027041747",
+  "league": "EFLC",
+  "team": "West Bromwich Albion",
+  "opponent": "Middlesbrough",
+  "arena": "The Hawthorns",
+  "city": "West Bromwich, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "EFLC_2027041748",
+  "league": "EFLC",
+  "team": "West Ham United",
+  "opponent": "Watford",
+  "arena": "London Stadium",
+  "city": "London, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "EFLC_2027042049",
+  "league": "EFLC",
+  "team": "Bolton Wanderers",
+  "opponent": "Sheffield United",
+  "arena": "Toughsheet Community Stadium",
+  "city": "Bolton, England",
+  "date": "2027-04-20T18:45Z"
+},
+
+{
+  "id": "EFLC_2027042050",
+  "league": "EFLC",
+  "team": "Charlton Athletic",
+  "opponent": "West Bromwich Albion",
+  "arena": "The Valley",
+  "city": "London, England",
+  "date": "2027-04-20T18:45Z"
+},
+
+{
+  "id": "EFLC_2027042051",
+  "league": "EFLC",
+  "team": "Derby County",
+  "opponent": "Portsmouth",
+  "arena": "Pride Park Stadium",
+  "city": "derby, England",
+  "date": "2027-04-20T18:45Z"
+},
+
+{
+  "id": "EFLC_2027042052",
+  "league": "EFLC",
+  "team": "Middlesbrough",
+  "opponent": "Burnley",
+  "arena": "Riverside Stadium",
+  "city": "Middlesbrough, England",
+  "date": "2027-04-20T18:45Z"
+},
+
+{
+  "id": "EFLC_2027042053",
+  "league": "EFLC",
+  "team": "Norwich City",
+  "opponent": "Stoke City",
+  "arena": "Carrow Road",
+  "city": "Norwich, England",
+  "date": "2027-04-20T18:45Z"
+},
+
+{
+  "id": "EFLC_2027042054",
+  "league": "EFLC",
+  "team": "Southampton",
+  "opponent": "Birmingham City",
+  "arena": "St Mary's Stadium",
+  "city": "Southampton, England",
+  "date": "2027-04-20T18:45Z"
+},
+
+{
+  "id": "EFLC_2027042055",
+  "league": "EFLC",
+  "team": "Wolverhampton Wanderers",
+  "opponent": "West Ham United",
+  "arena": "Molineux Stadium",
+  "city": "Wolverhampton, England",
+  "date": "2027-04-20T18:45Z"
+},
+
+{
+  "id": "EFLC_2027042056",
+  "league": "EFLC",
+  "team": "Wrexham",
+  "opponent": "Millwall",
+  "arena": "Racecourse Ground",
+  "city": "Wrexham, Wales",
+  "date": "2027-04-20T18:45Z"
+},
+
+{
+  "id": "EFLC_2027042157",
+  "league": "EFLC",
+  "team": "Blackburn Rovers",
+  "opponent": "Lincoln City",
+  "arena": "Ewood Park",
+  "city": "Blackburn, England",
+  "date": "2027-04-21T18:45Z"
+},
+
+{
+  "id": "EFLC_2027042158",
+  "league": "EFLC",
+  "team": "Bristol City",
+  "opponent": "Preston North End",
+  "arena": "Ashton Gate",
+  "city": "Bristol, England",
+  "date": "2027-04-21T18:45Z"
+},
+
+{
+  "id": "EFLC_2027042159",
+  "league": "EFLC",
+  "team": "Cardiff City",
+  "opponent": "Queens Park Rangers",
+  "arena": "Cardiff City Stadium",
+  "city": "Cardiff, Wales",
+  "date": "2027-04-21T18:45Z"
+},
+
+{
+  "id": "EFLC_2027042160",
+  "league": "EFLC",
+  "team": "Watford",
+  "opponent": "Swansea City",
+  "arena": "Vicarage Road Stadium",
+  "city": "Watford, England",
+  "date": "2027-04-21T18:45Z"
+},
+
+{
+  "id": "EFLC_2027042461",
+  "league": "EFLC",
+  "team": "Bolton Wanderers",
+  "opponent": "Swansea City",
+  "arena": "Toughsheet Community Stadium",
+  "city": "Bolton, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFLC_2027042462",
+  "league": "EFLC",
+  "team": "Bristol City",
+  "opponent": "Derby County",
+  "arena": "Ashton Gate",
+  "city": "Bristol, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFLC_2027042463",
+  "league": "EFLC",
+  "team": "Burnley",
+  "opponent": "Southampton",
+  "arena": "Turf Moor",
+  "city": "Burnley, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFLC_2027042464",
+  "league": "EFLC",
+  "team": "Cardiff City",
+  "opponent": "West Bromwich Albion",
+  "arena": "Cardiff City Stadium",
+  "city": "Cardiff, Wales",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFLC_2027042465",
+  "league": "EFLC",
+  "team": "Charlton Athletic",
+  "opponent": "Wrexham",
+  "arena": "The Valley",
+  "city": "London, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFLC_2027042466",
+  "league": "EFLC",
+  "team": "Middlesbrough",
+  "opponent": "West Ham United",
+  "arena": "Riverside Stadium",
+  "city": "Middlesbrough, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFLC_2027042467",
+  "league": "EFLC",
+  "team": "Norwich City",
+  "opponent": "Blackburn Rovers",
+  "arena": "Carrow Road",
+  "city": "Norwich, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFLC_2027042468",
+  "league": "EFLC",
+  "team": "Portsmouth",
+  "opponent": "Preston North End",
+  "arena": "Fratton Park",
+  "city": "Portsmouth, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFLC_2027042469",
+  "league": "EFLC",
+  "team": "Sheffield United",
+  "opponent": "Millwall",
+  "arena": "Bramall Lane",
+  "city": "Sheffield, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFLC_2027042470",
+  "league": "EFLC",
+  "team": "Stoke City",
+  "opponent": "Lincoln City",
+  "arena": "bet365 Stadium",
+  "city": "Stoke-on-Trent, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFLC_2027042471",
+  "league": "EFLC",
+  "team": "Watford",
+  "opponent": "Birmingham City",
+  "arena": "Vicarage Road Stadium",
+  "city": "Watford, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFLC_2027042472",
+  "league": "EFLC",
+  "team": "Wolverhampton Wanderers",
+  "opponent": "Queens Park Rangers",
+  "arena": "Molineux Stadium",
+  "city": "Wolverhampton, England",
+  "date": "2027-04-24T14:00Z"
+},
+
+{
+  "id": "EFLC_2027050101",
+  "league": "EFLC",
+  "team": "Birmingham City",
+  "opponent": "Burnley",
+  "arena": "St. Andrew's @ Knighthead Park",
+  "city": "Birmingham, England",
+  "date": "2027-05-01T11:30Z"
+},
+
+{
+  "id": "EFLC_2027050102",
+  "league": "EFLC",
+  "team": "Blackburn Rovers",
+  "opponent": "Watford",
+  "arena": "Ewood Park",
+  "city": "Blackburn, England",
+  "date": "2027-05-01T11:30Z"
+},
+
+{
+  "id": "EFLC_2027050103",
+  "league": "EFLC",
+  "team": "Derby County",
+  "opponent": "Wolverhampton Wanderers",
+  "arena": "Pride Park Stadium",
+  "city": "derby, England",
+  "date": "2027-05-01T11:30Z"
+},
+
+{
+  "id": "EFLC_2027050104",
+  "league": "EFLC",
+  "team": "Lincoln City",
+  "opponent": "Charlton Athletic",
+  "arena": "ProAmpac Stadium",
+  "city": "Lincoln, England",
+  "date": "2027-05-01T11:30Z"
+},
+
+{
+  "id": "EFLC_2027050105",
+  "league": "EFLC",
+  "team": "Millwall",
+  "opponent": "Stoke City",
+  "arena": "The Den",
+  "city": "London, England",
+  "date": "2027-05-01T11:30Z"
+},
+
+{
+  "id": "EFLC_2027050106",
+  "league": "EFLC",
+  "team": "Preston North End",
+  "opponent": "Cardiff City",
+  "arena": "Deepdale",
+  "city": "Preston, England",
+  "date": "2027-05-01T11:30Z"
+},
+
+{
+  "id": "EFLC_2027050107",
+  "league": "EFLC",
+  "team": "Queens Park Rangers",
+  "opponent": "Norwich City",
+  "arena": "MATRADE Loftus Road Stadium",
+  "city": "London, England",
+  "date": "2027-05-01T11:30Z"
+},
+
+{
+  "id": "EFLC_2027050108",
+  "league": "EFLC",
+  "team": "Southampton",
+  "opponent": "Sheffield United",
+  "arena": "St Mary's Stadium",
+  "city": "Southampton, England",
+  "date": "2027-05-01T11:30Z"
+},
+
+{
+  "id": "EFLC_2027050109",
+  "league": "EFLC",
+  "team": "Swansea City",
+  "opponent": "Middlesbrough",
+  "arena": "Swansea.com Stadium",
+  "city": "Swansea, Wales",
+  "date": "2027-05-01T11:30Z"
+},
+
+{
+  "id": "EFLC_2027050110",
+  "league": "EFLC",
+  "team": "West Bromwich Albion",
+  "opponent": "Bolton Wanderers",
+  "arena": "The Hawthorns",
+  "city": "West Bromwich, England",
+  "date": "2027-05-01T11:30Z"
+},
+
+{
+  "id": "EFLC_2027050111",
+  "league": "EFLC",
+  "team": "West Ham United",
+  "opponent": "Portsmouth",
+  "arena": "London Stadium",
+  "city": "London, England",
+  "date": "2027-05-01T11:30Z"
+},
+
+{
+  "id": "EFLC_2027050112",
+  "league": "EFLC",
+  "team": "Wrexham",
+  "opponent": "Bristol City",
+  "arena": "Racecourse Ground",
+  "city": "Wrexham, Wales",
+  "date": "2027-05-01T11:30Z"
 }
 ]
