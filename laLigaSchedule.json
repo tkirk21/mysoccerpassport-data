@@ -925,6 +925,1585 @@
   "arena": "Estadio de la Cerámica",
   "city": "Castelló, Spain",
   "date": "2027-01-31T20:00Z"
-} 
+},
+  {
+  "id": "LL_2027020701",
+  "league": "LL",
+  "team": "Alavés",
+  "opponent": "Celta Vigo",
+  "arena": "Mendizorroza",
+  "city": "Vitoria-Gasteiz, Spain",
+  "date": "2027-02-07T20:00Z"
+},
+
+{
+  "id": "LL_2027020702",
+  "league": "LL",
+  "team": "Athletic Bilbao",
+  "opponent": "Osasuna",
+  "arena": "Estadio San Mamés",
+  "city": "Bilbao, Spain",
+  "date": "2027-02-07T20:00Z"
+},
+
+{
+  "id": "LL_2027020703",
+  "league": "LL",
+  "team": "Deportivo La Coruña",
+  "opponent": "Málaga",
+  "arena": "Abanca-Riazor",
+  "city": "A Coruña, Spain",
+  "date": "2027-02-07T20:00Z"
+},
+
+{
+  "id": "LL_2027020704",
+  "league": "LL",
+  "team": "Elche",
+  "opponent": "Levante",
+  "arena": "Estadio Martínez Valero",
+  "city": "Alicante, Spain",
+  "date": "2027-02-07T20:00Z"
+},
+
+{
+  "id": "LL_2027020705",
+  "league": "LL",
+  "team": "Espanyol",
+  "opponent": "Rayo Vallecano",
+  "arena": "RCDE Stadium",
+  "city": "Cornellà de Llobregat, Spain",
+  "date": "2027-02-07T20:00Z"
+},
+
+{
+  "id": "LL_2027020706",
+  "league": "LL",
+  "team": "Getafe",
+  "opponent": "Villarreal",
+  "arena": "Estadio Coliseum",
+  "city": "Cornellà de Llobregat, Spain",
+  "date": "2027-02-07T20:00Z"
+},
+
+{
+  "id": "LL_2027020707",
+  "league": "LL",
+  "team": "Real Betis",
+  "opponent": "Sevilla",
+  "arena": "Estadio de La Cartuja",
+  "city": "Sevilla, Spain",
+  "date": "2027-02-07T20:00Z"
+},
+
+{
+  "id": "LL_2027020708",
+  "league": "LL",
+  "team": "Valencia",
+  "opponent": "Racing Santander",
+  "arena": "Mestalla",
+  "city": "Valencia, Spain",
+  "date": "2027-02-07T20:00Z"
+},
+
+{
+  "id": "LL_2027021409",
+  "league": "LL",
+  "team": "Celta Vigo",
+  "opponent": "Rayo Vallecano",
+  "arena": "Balaídos",
+  "city": "Vigo, Spain",
+  "date": "2027-02-14T20:00Z"
+},
+
+{
+  "id": "LL_2027021410",
+  "league": "LL",
+  "team": "Elche",
+  "opponent": "Deportivo La Coruña",
+  "arena": "Estadio Martínez Valero",
+  "city": "Alicante, Spain",
+  "date": "2027-02-14T20:00Z"
+},
+
+{
+  "id": "LL_2027021411",
+  "league": "LL",
+  "team": "Levante",
+  "opponent": "Málaga",
+  "arena": "Estadi Ciutat de València",
+  "city": "València, Spain",
+  "date": "2027-02-14T20:00Z"
+},
+
+{
+  "id": "LL_2027021412",
+  "league": "LL",
+  "team": "Osasuna",
+  "opponent": "Atlético Madrid",
+  "arena": "Estadio El Sadar",
+  "city": "Pamplona, Spain",
+  "date": "2027-02-14T20:00Z"
+},
+
+{
+  "id": "LL_2027021413",
+  "league": "LL",
+  "team": "Racing Santander",
+  "opponent": "Getafe",
+  "arena": "El Sardinero",
+  "city": "Santander, Spain",
+  "date": "2027-02-14T20:00Z"
+},
+
+{
+  "id": "LL_2027021414",
+  "league": "LL",
+  "team": "Real Madrid",
+  "opponent": "Athletic Bilbao",
+  "arena": "Bernabéu",
+  "city": "Madrid, Spain",
+  "date": "2027-02-14T20:00Z"
+},
+
+{
+  "id": "LL_2027021415",
+  "league": "LL",
+  "team": "Real Sociedad",
+  "opponent": "Real Betis",
+  "arena": "Anoeta Stadium",
+  "city": "Donostia / San Sebastián, Spain",
+  "date": "2027-02-14T20:00Z"
+},
+
+{
+  "id": "LL_2027021416",
+  "league": "LL",
+  "team": "Sevilla",
+  "opponent": "Espanyol",
+  "arena": "Estadio Ramón Sánchez-Pizjuán",
+  "city": "Sevilla, Spain",
+  "date": "2027-02-14T20:00Z"
+},
+
+{
+  "id": "LL_2027021417",
+  "league": "LL",
+  "team": "Valencia",
+  "opponent": "Alavés",
+  "arena": "Mestalla",
+  "city": "Valencia, Spain",
+  "date": "2027-02-14T20:00Z"
+},
+
+{
+  "id": "LL_2027021418",
+  "league": "LL",
+  "team": "Villarreal",
+  "opponent": "Barcelona",
+  "arena": "Estadio de la Cerámica",
+  "city": "Castelló, Spain",
+  "date": "2027-02-14T20:00Z"
+},
+
+{
+  "id": "LL_2027022119",
+  "league": "LL",
+  "team": "Alavés",
+  "opponent": "Racing Santander",
+  "arena": "Mendizorroza",
+  "city": "Vitoria-Gasteiz, Spain",
+  "date": "2027-02-21T20:00Z"
+},
+
+{
+  "id": "LL_2027022120",
+  "league": "LL",
+  "team": "Athletic Bilbao",
+  "opponent": "Celta Vigo",
+  "arena": "Estadio San Mamés",
+  "city": "Bilbao, Spain",
+  "date": "2027-02-21T20:00Z"
+},
+
+{
+  "id": "LL_2027022121",
+  "league": "LL",
+  "team": "Atlético Madrid",
+  "opponent": "Elche",
+  "arena": "Riyadh Air Metropolitano",
+  "city": "Madrid, Spain",
+  "date": "2027-02-21T20:00Z"
+},
+
+{
+  "id": "LL_2027022122",
+  "league": "LL",
+  "team": "Barcelona",
+  "opponent": "Levante",
+  "arena": "Spotify Camp Nou",
+  "city": "Barcelona, Spain",
+  "date": "2027-02-21T20:00Z"
+},
+
+{
+  "id": "LL_2027022123",
+  "league": "LL",
+  "team": "Deportivo La Coruña",
+  "opponent": "Real Sociedad",
+  "arena": "Abanca-Riazor",
+  "city": "A Coruña, Spain",
+  "date": "2027-02-21T20:00Z"
+},
+
+{
+  "id": "LL_2027022124",
+  "league": "LL",
+  "team": "Espanyol",
+  "opponent": "Osasuna",
+  "arena": "RCDE Stadium",
+  "city": "Cornellà de Llobregat, Spain",
+  "date": "2027-02-21T20:00Z"
+},
+
+{
+  "id": "LL_2027022125",
+  "league": "LL",
+  "team": "Málaga",
+  "opponent": "Real Betis",
+  "arena": "La Rosaleda",
+  "city": "Málaga, Spain",
+  "date": "2027-02-21T20:00Z"
+},
+
+{
+  "id": "LL_2027022126",
+  "league": "LL",
+  "team": "Rayo Vallecano",
+  "opponent": "Getafe",
+  "arena": "Ontime Butarque",
+  "city": "Madrid, Spain",
+  "date": "2027-02-21T20:00Z"
+},
+
+{
+  "id": "LL_2027022127",
+  "league": "LL",
+  "team": "Sevilla",
+  "opponent": "Real Madrid",
+  "arena": "Estadio Ramón Sánchez-Pizjuán",
+  "city": "Sevilla, Spain",
+  "date": "2027-02-21T20:00Z"
+},
+
+{
+  "id": "LL_2027022128",
+  "league": "LL",
+  "team": "Villarreal",
+  "opponent": "Valencia",
+  "arena": "Estadio de la Cerámica",
+  "city": "Castelló, Spain",
+  "date": "2027-02-21T20:00Z"
+},
+
+{
+  "id": "LL_2027022829",
+  "league": "LL",
+  "team": "Athletic Bilbao",
+  "opponent": "Barcelona",
+  "arena": "Estadio San Mamés",
+  "city": "Bilbao, Spain",
+  "date": "2027-02-28T20:00Z"
+},
+
+{
+  "id": "LL_2027022830",
+  "league": "LL",
+  "team": "Celta Vigo",
+  "opponent": "Espanyol",
+  "arena": "Balaídos",
+  "city": "Vigo, Spain",
+  "date": "2027-02-28T20:00Z"
+},
+
+{
+  "id": "LL_2027022831",
+  "league": "LL",
+  "team": "Getafe",
+  "opponent": "Alavés",
+  "arena": "Estadio Coliseum",
+  "city": "Cornellà de Llobregat, Spain",
+  "date": "2027-02-28T20:00Z"
+},
+
+{
+  "id": "LL_2027022832",
+  "league": "LL",
+  "team": "Levante",
+  "opponent": "Deportivo La Coruña",
+  "arena": "Estadi Ciutat de València",
+  "city": "València, Spain",
+  "date": "2027-02-28T20:00Z"
+},
+
+{
+  "id": "LL_2027022833",
+  "league": "LL",
+  "team": "Málaga",
+  "opponent": "Atlético Madrid",
+  "arena": "La Rosaleda",
+  "city": "Málaga, Spain",
+  "date": "2027-02-28T20:00Z"
+},
+
+{
+  "id": "LL_2027022834",
+  "league": "LL",
+  "team": "Osasuna",
+  "opponent": "Sevilla",
+  "arena": "Estadio El Sadar",
+  "city": "Pamplona, Spain",
+  "date": "2027-02-28T20:00Z"
+},
+
+{
+  "id": "LL_2027022835",
+  "league": "LL",
+  "team": "Racing Santander",
+  "opponent": "Rayo Vallecano",
+  "arena": "El Sardinero",
+  "city": "Santander, Spain",
+  "date": "2027-02-28T20:00Z"
+},
+
+{
+  "id": "LL_2027022836",
+  "league": "LL",
+  "team": "Real Betis",
+  "opponent": "Villarreal",
+  "arena": "Estadio de La Cartuja",
+  "city": "Sevilla, Spain",
+  "date": "2027-02-28T20:00Z"
+},
+
+{
+  "id": "LL_2027022837",
+  "league": "LL",
+  "team": "Real Madrid",
+  "opponent": "Valencia",
+  "arena": "Bernabéu",
+  "city": "Madrid, Spain",
+  "date": "2027-02-28T20:00Z"
+},
+
+{
+  "id": "LL_2027022838",
+  "league": "LL",
+  "team": "Real Sociedad",
+  "opponent": "Elche",
+  "arena": "Anoeta Stadium",
+  "city": "Donostia / San Sebastián, Spain",
+  "date": "2027-02-28T20:00Z"
+},
+
+{
+  "id": "LL_2027030701",
+  "league": "LL",
+  "team": "Alavés",
+  "opponent": "Athletic Bilbao",
+  "arena": "Mendizorroza",
+  "city": "Vitoria-Gasteiz, Spain",
+  "date": "2027-03-07T20:00Z"
+},
+
+{
+  "id": "LL_2027030702",
+  "league": "LL",
+  "team": "Atlético Madrid",
+  "opponent": "Celta Vigo",
+  "arena": "Riyadh Air Metropolitano",
+  "city": "Madrid, Spain",
+  "date": "2027-03-07T20:00Z"
+},
+
+{
+  "id": "LL_2027030703",
+  "league": "LL",
+  "team": "Barcelona",
+  "opponent": "Real Betis",
+  "arena": "Spotify Camp Nou",
+  "city": "Barcelona, Spain",
+  "date": "2027-03-07T20:00Z"
+},
+
+{
+  "id": "LL_2027030704",
+  "league": "LL",
+  "team": "Deportivo La Coruña",
+  "opponent": "Getafe",
+  "arena": "Abanca-Riazor",
+  "city": "A Coruña, Spain",
+  "date": "2027-03-07T20:00Z"
+},
+
+{
+  "id": "LL_2027030705",
+  "league": "LL",
+  "team": "Elche",
+  "opponent": "Málaga",
+  "arena": "Estadio Martínez Valero",
+  "city": "Alicante, Spain",
+  "date": "2027-03-07T20:00Z"
+},
+
+{
+  "id": "LL_2027030706",
+  "league": "LL",
+  "team": "Espanyol",
+  "opponent": "Racing Santander",
+  "arena": "RCDE Stadium",
+  "city": "Cornellà de Llobregat, Spain",
+  "date": "2027-03-07T20:00Z"
+},
+
+{
+  "id": "LL_2027030707",
+  "league": "LL",
+  "team": "Rayo Vallecano",
+  "opponent": "Osasuna",
+  "arena": "Ontime Butarque",
+  "city": "Madrid, Spain",
+  "date": "2027-03-07T20:00Z"
+},
+
+{
+  "id": "LL_2027030708",
+  "league": "LL",
+  "team": "Sevilla",
+  "opponent": "Real Sociedad",
+  "arena": "Estadio Ramón Sánchez-Pizjuán",
+  "city": "Sevilla, Spain",
+  "date": "2027-03-07T20:00Z"
+},
+
+{
+  "id": "LL_2027030709",
+  "league": "LL",
+  "team": "Valencia",
+  "opponent": "Levante",
+  "arena": "Mestalla",
+  "city": "Valencia, Spain",
+  "date": "2027-03-07T20:00Z"
+},
+
+{
+  "id": "LL_2027030710",
+  "league": "LL",
+  "team": "Villarreal",
+  "opponent": "Real Madrid",
+  "arena": "Estadio de la Cerámica",
+  "city": "Castelló, Spain",
+  "date": "2027-03-07T20:00Z"
+},
+
+{
+  "id": "LL_2027031411",
+  "league": "LL",
+  "team": "Alavés",
+  "opponent": "Sevilla",
+  "arena": "Mendizorroza",
+  "city": "Vitoria-Gasteiz, Spain",
+  "date": "2027-03-14T18:00Z"
+},
+
+{
+  "id": "LL_2027031412",
+  "league": "LL",
+  "team": "Athletic Bilbao",
+  "opponent": "Valencia",
+  "arena": "Estadio San Mamés",
+  "city": "Bilbao, Spain",
+  "date": "2027-03-14T18:00Z"
+},
+
+{
+  "id": "LL_2027031413",
+  "league": "LL",
+  "team": "Barcelona",
+  "opponent": "Deportivo La Coruña",
+  "arena": "Spotify Camp Nou",
+  "city": "Barcelona, Spain",
+  "date": "2027-03-14T18:00Z"
+},
+
+{
+  "id": "LL_2027031414",
+  "league": "LL",
+  "team": "Elche",
+  "opponent": "Villarreal",
+  "arena": "Estadio Martínez Valero",
+  "city": "Alicante, Spain",
+  "date": "2027-03-14T18:00Z"
+},
+
+{
+  "id": "LL_2027031415",
+  "league": "LL",
+  "team": "Getafe",
+  "opponent": "Real Sociedad",
+  "arena": "Estadio Coliseum",
+  "city": "Cornellà de Llobregat, Spain",
+  "date": "2027-03-14T18:00Z"
+},
+
+{
+  "id": "LL_2027031416",
+  "league": "LL",
+  "team": "Málaga",
+  "opponent": "Rayo Vallecano",
+  "arena": "La Rosaleda",
+  "city": "Málaga, Spain",
+  "date": "2027-03-14T18:00Z"
+},
+
+{
+  "id": "LL_2027031417",
+  "league": "LL",
+  "team": "Osasuna",
+  "opponent": "Celta Vigo",
+  "arena": "Estadio El Sadar",
+  "city": "Pamplona, Spain",
+  "date": "2027-03-14T18:00Z"
+},
+
+{
+  "id": "LL_2027031418",
+  "league": "LL",
+  "team": "Racing Santander",
+  "opponent": "Atlético Madrid",
+  "arena": "El Sardinero",
+  "city": "Santander, Spain",
+  "date": "2027-03-14T18:00Z"
+},
+
+{
+  "id": "LL_2027031419",
+  "league": "LL",
+  "team": "Real Betis",
+  "opponent": "Levante",
+  "arena": "Estadio de La Cartuja",
+  "city": "Sevilla, Spain",
+  "date": "2027-03-14T18:00Z"
+},
+
+{
+  "id": "LL_2027031420",
+  "league": "LL",
+  "team": "Real Madrid",
+  "opponent": "Espanyol",
+  "arena": "Bernabéu",
+  "city": "Madrid, Spain",
+  "date": "2027-03-14T18:00Z"
+},
+
+{
+  "id": "LL_2027032121",
+  "league": "LL",
+  "team": "Atlético Madrid",
+  "opponent": "Getafe",
+  "arena": "Riyadh Air Metropolitano",
+  "city": "Madrid, Spain",
+  "date": "2027-03-21T18:00Z"
+},
+
+{
+  "id": "LL_2027032122",
+  "league": "LL",
+  "team": "Celta Vigo",
+  "opponent": "Real Madrid",
+  "arena": "Balaídos",
+  "city": "Vigo, Spain",
+  "date": "2027-03-21T18:00Z"
+},
+
+{
+  "id": "LL_2027032123",
+  "league": "LL",
+  "team": "Espanyol",
+  "opponent": "Athletic Bilbao",
+  "arena": "RCDE Stadium",
+  "city": "Cornellà de Llobregat, Spain",
+  "date": "2027-03-21T18:00Z"
+},
+
+{
+  "id": "LL_2027032124",
+  "league": "LL",
+  "team": "Levante",
+  "opponent": "Osasuna",
+  "arena": "Estadi Ciutat de València",
+  "city": "València, Spain",
+  "date": "2027-03-21T18:00Z"
+},
+
+{
+  "id": "LL_2027032125",
+  "league": "LL",
+  "team": "Racing Santander",
+  "opponent": "Real Betis",
+  "arena": "El Sardinero",
+  "city": "Santander, Spain",
+  "date": "2027-03-21T18:00Z"
+},
+
+{
+  "id": "LL_2027032126",
+  "league": "LL",
+  "team": "Rayo Vallecano",
+  "opponent": "Barcelona",
+  "arena": "Ontime Butarque",
+  "city": "Madrid, Spain",
+  "date": "2027-03-21T18:00Z"
+},
+
+{
+  "id": "LL_2027032127",
+  "league": "LL",
+  "team": "Real Sociedad",
+  "opponent": "Alavés",
+  "arena": "Anoeta Stadium",
+  "city": "Donostia / San Sebastián, Spain",
+  "date": "2027-03-21T18:00Z"
+},
+
+{
+  "id": "LL_2027032128",
+  "league": "LL",
+  "team": "Sevilla",
+  "opponent": "Elche",
+  "arena": "Estadio Ramón Sánchez-Pizjuán",
+  "city": "Sevilla, Spain",
+  "date": "2027-03-21T18:00Z"
+},
+
+{
+  "id": "LL_2027032129",
+  "league": "LL",
+  "team": "Valencia",
+  "opponent": "Deportivo La Coruña",
+  "arena": "Mestalla",
+  "city": "Valencia, Spain",
+  "date": "2027-03-21T18:00Z"
+},
+
+{
+  "id": "LL_2027032130",
+  "league": "LL",
+  "team": "Villarreal",
+  "opponent": "Málaga",
+  "arena": "Estadio de la Cerámica",
+  "city": "Castelló, Spain",
+  "date": "2027-03-21T18:00Z"
+},
+
+{
+  "id": "LL_2027040401",
+  "league": "LL",
+  "team": "Athletic Bilbao",
+  "opponent": "Racing Santander",
+  "arena": "Estadio San Mamés",
+  "city": "Bilbao, Spain",
+  "date": "2027-04-04T18:00Z"
+},
+
+{
+  "id": "LL_2027040402",
+  "league": "LL",
+  "team": "Barcelona",
+  "opponent": "Sevilla",
+  "arena": "Spotify Camp Nou",
+  "city": "Barcelona, Spain",
+  "date": "2027-04-04T18:00Z"
+},
+
+{
+  "id": "LL_2027040403",
+  "league": "LL",
+  "team": "Deportivo La Coruña",
+  "opponent": "Villarreal",
+  "arena": "Abanca-Riazor",
+  "city": "A Coruña, Spain",
+  "date": "2027-04-04T18:00Z"
+},
+
+{
+  "id": "LL_2027040404",
+  "league": "LL",
+  "team": "Elche",
+  "opponent": "Alavés",
+  "arena": "Estadio Martínez Valero",
+  "city": "Alicante, Spain",
+  "date": "2027-04-04T18:00Z"
+},
+
+{
+  "id": "LL_2027040405",
+  "league": "LL",
+  "team": "Getafe",
+  "opponent": "Espanyol",
+  "arena": "Estadio Coliseum",
+  "city": "Cornellà de Llobregat, Spain",
+  "date": "2027-04-04T18:00Z"
+},
+
+{
+  "id": "LL_2027040406",
+  "league": "LL",
+  "team": "Levante",
+  "opponent": "Rayo Vallecano",
+  "arena": "Estadi Ciutat de València",
+  "city": "València, Spain",
+  "date": "2027-04-04T18:00Z"
+},
+
+{
+  "id": "LL_2027040407",
+  "league": "LL",
+  "team": "Málaga",
+  "opponent": "Osasuna",
+  "arena": "La Rosaleda",
+  "city": "Málaga, Spain",
+  "date": "2027-04-04T18:00Z"
+},
+
+{
+  "id": "LL_2027040408",
+  "league": "LL",
+  "team": "Real Betis",
+  "opponent": "Celta Vigo",
+  "arena": "Estadio de La Cartuja",
+  "city": "Sevilla, Spain",
+  "date": "2027-04-04T18:00Z"
+},
+
+{
+  "id": "LL_2027040409",
+  "league": "LL",
+  "team": "Real Madrid",
+  "opponent": "Atlético Madrid",
+  "arena": "Bernabéu",
+  "city": "Madrid, Spain",
+  "date": "2027-04-04T18:00Z"
+},
+
+{
+  "id": "LL_2027040410",
+  "league": "LL",
+  "team": "Real Sociedad",
+  "opponent": "Valencia",
+  "arena": "Anoeta Stadium",
+  "city": "Donostia / San Sebastián, Spain",
+  "date": "2027-04-04T18:00Z"
+},
+
+{
+  "id": "LL_2027041111",
+  "league": "LL",
+  "team": "Alavés",
+  "opponent": "Real Betis",
+  "arena": "Mendizorroza",
+  "city": "Vitoria-Gasteiz, Spain",
+  "date": "2027-04-11T18:00Z"
+},
+
+{
+  "id": "LL_2027041112",
+  "league": "LL",
+  "team": "Atlético Madrid",
+  "opponent": "Levante",
+  "arena": "Riyadh Air Metropolitano",
+  "city": "Madrid, Spain",
+  "date": "2027-04-11T18:00Z"
+},
+
+{
+  "id": "LL_2027041113",
+  "league": "LL",
+  "team": "Celta Vigo",
+  "opponent": "Elche",
+  "arena": "Balaídos",
+  "city": "Vigo, Spain",
+  "date": "2027-04-11T18:00Z"
+},
+
+{
+  "id": "LL_2027041114",
+  "league": "LL",
+  "team": "Espanyol",
+  "opponent": "Málaga",
+  "arena": "RCDE Stadium",
+  "city": "Cornellà de Llobregat, Spain",
+  "date": "2027-04-11T18:00Z"
+},
+
+{
+  "id": "LL_2027041115",
+  "league": "LL",
+  "team": "Osasuna",
+  "opponent": "Real Madrid",
+  "arena": "Estadio El Sadar",
+  "city": "Pamplona, Spain",
+  "date": "2027-04-11T18:00Z"
+},
+
+{
+  "id": "LL_2027041116",
+  "league": "LL",
+  "team": "Racing Santander",
+  "opponent": "Barcelona",
+  "arena": "El Sardinero",
+  "city": "Santander, Spain",
+  "date": "2027-04-11T18:00Z"
+},
+
+{
+  "id": "LL_2027041117",
+  "league": "LL",
+  "team": "Rayo Vallecano",
+  "opponent": "Real Sociedad",
+  "arena": "Ontime Butarque",
+  "city": "Madrid, Spain",
+  "date": "2027-04-11T18:00Z"
+},
+
+{
+  "id": "LL_2027041118",
+  "league": "LL",
+  "team": "Sevilla",
+  "opponent": "Deportivo La Coruña",
+  "arena": "Estadio Ramón Sánchez-Pizjuán",
+  "city": "Sevilla, Spain",
+  "date": "2027-04-11T18:00Z"
+},
+
+{
+  "id": "LL_2027041119",
+  "league": "LL",
+  "team": "Valencia",
+  "opponent": "Getafe",
+  "arena": "Mestalla",
+  "city": "Valencia, Spain",
+  "date": "2027-04-11T18:00Z"
+},
+
+{
+  "id": "LL_2027041120",
+  "league": "LL",
+  "team": "Villarreal",
+  "opponent": "Athletic Bilbao",
+  "arena": "Estadio de la Cerámica",
+  "city": "Castelló, Spain",
+  "date": "2027-04-11T18:00Z"
+},
+
+{
+  "id": "LL_2027041821",
+  "league": "LL",
+  "team": "Alavés",
+  "opponent": "Rayo Vallecano",
+  "arena": "Mendizorroza",
+  "city": "Vitoria-Gasteiz, Spain",
+  "date": "2027-04-18T18:00Z"
+},
+
+{
+  "id": "LL_2027041822",
+  "league": "LL",
+  "team": "Atlético Madrid",
+  "opponent": "Sevilla",
+  "arena": "Riyadh Air Metropolitano",
+  "city": "Madrid, Spain",
+  "date": "2027-04-18T18:00Z"
+},
+
+{
+  "id": "LL_2027041823",
+  "league": "LL",
+  "team": "Barcelona",
+  "opponent": "Espanyol",
+  "arena": "Spotify Camp Nou",
+  "city": "Barcelona, Spain",
+  "date": "2027-04-18T18:00Z"
+},
+
+{
+  "id": "LL_2027041824",
+  "league": "LL",
+  "team": "Deportivo La Coruña",
+  "opponent": "Celta Vigo",
+  "arena": "Abanca-Riazor",
+  "city": "A Coruña, Spain",
+  "date": "2027-04-18T18:00Z"
+},
+
+{
+  "id": "LL_2027041825",
+  "league": "LL",
+  "team": "Elche",
+  "opponent": "Osasuna",
+  "arena": "Estadio Martínez Valero",
+  "city": "Alicante, Spain",
+  "date": "2027-04-18T18:00Z"
+},
+
+{
+  "id": "LL_2027041826",
+  "league": "LL",
+  "team": "Getafe",
+  "opponent": "Real Madrid",
+  "arena": "Estadio Coliseum",
+  "city": "Cornellà de Llobregat, Spain",
+  "date": "2027-04-18T18:00Z"
+},
+
+{
+  "id": "LL_2027041827",
+  "league": "LL",
+  "team": "Levante",
+  "opponent": "Villarreal",
+  "arena": "Estadi Ciutat de València",
+  "city": "València, Spain",
+  "date": "2027-04-18T18:00Z"
+},
+
+{
+  "id": "LL_2027041828",
+  "league": "LL",
+  "team": "Málaga",
+  "opponent": "Valencia",
+  "arena": "La Rosaleda",
+  "city": "Málaga, Spain",
+  "date": "2027-04-18T18:00Z"
+},
+
+{
+  "id": "LL_2027041829",
+  "league": "LL",
+  "team": "Real Betis",
+  "opponent": "Athletic Bilbao",
+  "arena": "Estadio de La Cartuja",
+  "city": "Sevilla, Spain",
+  "date": "2027-04-18T18:00Z"
+},
+
+{
+  "id": "LL_2027041830",
+  "league": "LL",
+  "team": "Real Sociedad",
+  "opponent": "Racing Santander",
+  "arena": "Anoeta Stadium",
+  "city": "Donostia / San Sebastián, Spain",
+  "date": "2027-04-18T18:00Z"
+},
+
+{
+  "id": "LL_2027042131",
+  "league": "LL",
+  "team": "Athletic Bilbao",
+  "opponent": "Deportivo La Coruña",
+  "arena": "Estadio San Mamés",
+  "city": "Bilbao, Spain",
+  "date": "2027-04-21T18:00Z"
+},
+
+{
+  "id": "LL_2027042132",
+  "league": "LL",
+  "team": "Celta Vigo",
+  "opponent": "Barcelona",
+  "arena": "Balaídos",
+  "city": "Vigo, Spain",
+  "date": "2027-04-21T18:00Z"
+},
+
+{
+  "id": "LL_2027042133",
+  "league": "LL",
+  "team": "Espanyol",
+  "opponent": "Real Sociedad",
+  "arena": "RCDE Stadium",
+  "city": "Cornellà de Llobregat, Spain",
+  "date": "2027-04-21T18:00Z"
+},
+
+{
+  "id": "LL_2027042134",
+  "league": "LL",
+  "team": "Getafe",
+  "opponent": "Real Betis",
+  "arena": "Estadio Coliseum",
+  "city": "Cornellà de Llobregat, Spain",
+  "date": "2027-04-21T18:00Z"
+},
+
+{
+  "id": "LL_2027042135",
+  "league": "LL",
+  "team": "Osasuna",
+  "opponent": "Alavés",
+  "arena": "Estadio El Sadar",
+  "city": "Pamplona, Spain",
+  "date": "2027-04-21T18:00Z"
+},
+
+{
+  "id": "LL_2027042136",
+  "league": "LL",
+  "team": "Racing Santander",
+  "opponent": "Málaga",
+  "arena": "El Sardinero",
+  "city": "Santander, Spain",
+  "date": "2027-04-21T18:00Z"
+},
+
+{
+  "id": "LL_2027042137",
+  "league": "LL",
+  "team": "Real Madrid",
+  "opponent": "Elche",
+  "arena": "Bernabéu",
+  "city": "Madrid, Spain",
+  "date": "2027-04-21T18:00Z"
+},
+
+{
+  "id": "LL_2027042138",
+  "league": "LL",
+  "team": "Sevilla",
+  "opponent": "Levante",
+  "arena": "Estadio Ramón Sánchez-Pizjuán",
+  "city": "Sevilla, Spain",
+  "date": "2027-04-21T18:00Z"
+},
+
+{
+  "id": "LL_2027042139",
+  "league": "LL",
+  "team": "Valencia",
+  "opponent": "Rayo Vallecano",
+  "arena": "Mestalla",
+  "city": "Valencia, Spain",
+  "date": "2027-04-21T18:00Z"
+},
+
+{
+  "id": "LL_2027042140",
+  "league": "LL",
+  "team": "Villarreal",
+  "opponent": "Atlético Madrid",
+  "arena": "Estadio de la Cerámica",
+  "city": "Castelló, Spain",
+  "date": "2027-04-21T18:00Z"
+},
+
+{
+  "id": "LL_2027050201",
+  "league": "LL",
+  "team": "Atlético Madrid",
+  "opponent": "Alavés",
+  "arena": "Riyadh Air Metropolitano",
+  "city": "Madrid, Spain",
+  "date": "2027-05-02T18:00Z"
+},
+
+{
+  "id": "LL_2027050202",
+  "league": "LL",
+  "team": "Barcelona",
+  "opponent": "Osasuna",
+  "arena": "Spotify Camp Nou",
+  "city": "Barcelona, Spain",
+  "date": "2027-05-02T18:00Z"
+},
+
+{
+  "id": "LL_2027050203",
+  "league": "LL",
+  "team": "Celta Vigo",
+  "opponent": "Sevilla",
+  "arena": "Balaídos",
+  "city": "Vigo, Spain",
+  "date": "2027-05-02T18:00Z"
+},
+
+{
+  "id": "LL_2027050204",
+  "league": "LL",
+  "team": "Deportivo La Coruña",
+  "opponent": "Racing Santander",
+  "arena": "Abanca-Riazor",
+  "city": "A Coruña, Spain",
+  "date": "2027-05-02T18:00Z"
+},
+
+{
+  "id": "LL_2027050205",
+  "league": "LL",
+  "team": "Elche",
+  "opponent": "Espanyol",
+  "arena": "Estadio Martínez Valero",
+  "city": "Alicante, Spain",
+  "date": "2027-05-02T18:00Z"
+},
+
+{
+  "id": "LL_2027050206",
+  "league": "LL",
+  "team": "Levante",
+  "opponent": "Real Madrid",
+  "arena": "Estadi Ciutat de València",
+  "city": "València, Spain",
+  "date": "2027-05-02T18:00Z"
+},
+
+{
+  "id": "LL_2027050207",
+  "league": "LL",
+  "team": "Málaga",
+  "opponent": "Getafe",
+  "arena": "La Rosaleda",
+  "city": "Málaga, Spain",
+  "date": "2027-05-02T18:00Z"
+},
+
+{
+  "id": "LL_2027050208",
+  "league": "LL",
+  "team": "Rayo Vallecano",
+  "opponent": "Villarreal",
+  "arena": "Ontime Butarque",
+  "city": "Madrid, Spain",
+  "date": "2027-05-02T18:00Z"
+},
+
+{
+  "id": "LL_2027050209",
+  "league": "LL",
+  "team": "Real Betis",
+  "opponent": "Valencia",
+  "arena": "Estadio de La Cartuja",
+  "city": "Sevilla, Spain",
+  "date": "2027-05-02T18:00Z"
+},
+
+{
+  "id": "LL_2027050210",
+  "league": "LL",
+  "team": "Real Sociedad",
+  "opponent": "Athletic Bilbao",
+  "arena": "Anoeta Stadium",
+  "city": "Donostia / San Sebastián, Spain",
+  "date": "2027-05-02T18:00Z"
+},
+
+{
+  "id": "LL_2027050911",
+  "league": "LL",
+  "team": "Alavés",
+  "opponent": "Levante",
+  "arena": "Mendizorroza",
+  "city": "Vitoria-Gasteiz, Spain",
+  "date": "2027-05-09T18:00Z"
+},
+
+{
+  "id": "LL_2027050912",
+  "league": "LL",
+  "team": "Athletic Bilbao",
+  "opponent": "Málaga",
+  "arena": "Estadio San Mamés",
+  "city": "Bilbao, Spain",
+  "date": "2027-05-09T18:00Z"
+},
+
+{
+  "id": "LL_2027050913",
+  "league": "LL",
+  "team": "Getafe",
+  "opponent": "Elche",
+  "arena": "Estadio Coliseum",
+  "city": "Cornellà de Llobregat, Spain",
+  "date": "2027-05-09T18:00Z"
+},
+
+{
+  "id": "LL_2027050914",
+  "league": "LL",
+  "team": "Osasuna",
+  "opponent": "Real Sociedad",
+  "arena": "Estadio El Sadar",
+  "city": "Pamplona, Spain",
+  "date": "2027-05-09T18:00Z"
+},
+
+{
+  "id": "LL_2027050915",
+  "league": "LL",
+  "team": "Racing Santander",
+  "opponent": "Sevilla",
+  "arena": "El Sardinero",
+  "city": "Santander, Spain",
+  "date": "2027-05-09T18:00Z"
+},
+
+{
+  "id": "LL_2027050916",
+  "league": "LL",
+  "team": "Rayo Vallecano",
+  "opponent": "Deportivo La Coruña",
+  "arena": "Ontime Butarque",
+  "city": "Madrid, Spain",
+  "date": "2027-05-09T18:00Z"
+},
+
+{
+  "id": "LL_2027050917",
+  "league": "LL",
+  "team": "Real Betis",
+  "opponent": "Espanyol",
+  "arena": "Estadio de La Cartuja",
+  "city": "Sevilla, Spain",
+  "date": "2027-05-09T18:00Z"
+},
+
+{
+  "id": "LL_2027050918",
+  "league": "LL",
+  "team": "Real Madrid",
+  "opponent": "Barcelona",
+  "arena": "Bernabéu",
+  "city": "Madrid, Spain",
+  "date": "2027-05-09T18:00Z"
+},
+
+{
+  "id": "LL_2027050919",
+  "league": "LL",
+  "team": "Valencia",
+  "opponent": "Atlético Madrid",
+  "arena": "Mestalla",
+  "city": "Valencia, Spain",
+  "date": "2027-05-09T18:00Z"
+},
+
+{
+  "id": "LL_2027050920",
+  "league": "LL",
+  "team": "Villarreal",
+  "opponent": "Celta Vigo",
+  "arena": "Estadio de la Cerámica",
+  "city": "Castelló, Spain",
+  "date": "2027-05-09T18:00Z"
+},
+
+{
+  "id": "LL_2027051621",
+  "league": "LL",
+  "team": "Atlético Madrid",
+  "opponent": "Rayo Vallecano",
+  "arena": "Riyadh Air Metropolitano",
+  "city": "Madrid, Spain",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "LL_2027051622",
+  "league": "LL",
+  "team": "Deportivo La Coruña",
+  "opponent": "Alavés",
+  "arena": "Abanca-Riazor",
+  "city": "A Coruña, Spain",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "LL_2027051623",
+  "league": "LL",
+  "team": "Elche",
+  "opponent": "Athletic Bilbao",
+  "arena": "Estadio Martínez Valero",
+  "city": "Alicante, Spain",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "LL_2027051624",
+  "league": "LL",
+  "team": "Espanyol",
+  "opponent": "Valencia",
+  "arena": "RCDE Stadium",
+  "city": "Cornellà de Llobregat, Spain",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "LL_2027051625",
+  "league": "LL",
+  "team": "Levante",
+  "opponent": "Getafe",
+  "arena": "Estadi Ciutat de València",
+  "city": "València, Spain",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "LL_2027051626",
+  "league": "LL",
+  "team": "Málaga",
+  "opponent": "Celta Vigo",
+  "arena": "La Rosaleda",
+  "city": "Málaga, Spain",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "LL_2027051627",
+  "league": "LL",
+  "team": "Osasuna",
+  "opponent": "Real Betis",
+  "arena": "Estadio El Sadar",
+  "city": "Pamplona, Spain",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "LL_2027051628",
+  "league": "LL",
+  "team": "Real Madrid",
+  "opponent": "Racing Santander",
+  "arena": "Bernabéu",
+  "city": "Madrid, Spain",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "LL_2027051629",
+  "league": "LL",
+  "team": "Real Sociedad",
+  "opponent": "Barcelona",
+  "arena": "Anoeta Stadium",
+  "city": "Donostia / San Sebastián, Spain",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "LL_2027051630",
+  "league": "LL",
+  "team": "Sevilla",
+  "opponent": "Villarreal",
+  "arena": "Estadio Ramón Sánchez-Pizjuán",
+  "city": "Sevilla, Spain",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "LL_2027052331",
+  "league": "LL",
+  "team": "Alavés",
+  "opponent": "Real Madrid",
+  "arena": "Mendizorroza",
+  "city": "Vitoria-Gasteiz, Spain",
+  "date": "2027-05-23T18:00Z"
+},
+
+{
+  "id": "LL_2027052332",
+  "league": "LL",
+  "team": "Atlético Madrid",
+  "opponent": "Athletic Bilbao",
+  "arena": "Riyadh Air Metropolitano",
+  "city": "Madrid, Spain",
+  "date": "2027-05-23T18:00Z"
+},
+
+{
+  "id": "LL_2027052333",
+  "league": "LL",
+  "team": "Barcelona",
+  "opponent": "Málaga",
+  "arena": "Spotify Camp Nou",
+  "city": "Barcelona, Spain",
+  "date": "2027-05-23T18:00Z"
+},
+
+{
+  "id": "LL_2027052334",
+  "league": "LL",
+  "team": "Celta Vigo",
+  "opponent": "Real Sociedad",
+  "arena": "Balaídos",
+  "city": "Vigo, Spain",
+  "date": "2027-05-23T18:00Z"
+},
+
+{
+  "id": "LL_2027052335",
+  "league": "LL",
+  "team": "Deportivo La Coruña",
+  "opponent": "Espanyol",
+  "arena": "Abanca-Riazor",
+  "city": "A Coruña, Spain",
+  "date": "2027-05-23T18:00Z"
+},
+
+{
+  "id": "LL_2027052336",
+  "league": "LL",
+  "team": "Racing Santander",
+  "opponent": "Levante",
+  "arena": "El Sardinero",
+  "city": "Santander, Spain",
+  "date": "2027-05-23T18:00Z"
+},
+
+{
+  "id": "LL_2027052337",
+  "league": "LL",
+  "team": "Rayo Vallecano",
+  "opponent": "Real Betis",
+  "arena": "Ontime Butarque",
+  "city": "Madrid, Spain",
+  "date": "2027-05-23T18:00Z"
+},
+
+{
+  "id": "LL_2027052338",
+  "league": "LL",
+  "team": "Sevilla",
+  "opponent": "Getafe",
+  "arena": "Estadio Ramón Sánchez-Pizjuán",
+  "city": "Sevilla, Spain",
+  "date": "2027-05-23T18:00Z"
+},
+
+{
+  "id": "LL_2027052339",
+  "league": "LL",
+  "team": "Valencia",
+  "opponent": "Elche",
+  "arena": "Mestalla",
+  "city": "Valencia, Spain",
+  "date": "2027-05-23T18:00Z"
+},
+
+{
+  "id": "LL_2027052340",
+  "league": "LL",
+  "team": "Villarreal",
+  "opponent": "Osasuna",
+  "arena": "Estadio de la Cerámica",
+  "city": "Castelló, Spain",
+  "date": "2027-05-23T18:00Z"
+},
+
+{
+  "id": "LL_2027053041",
+  "league": "LL",
+  "team": "Athletic Bilbao",
+  "opponent": "Rayo Vallecano",
+  "arena": "Estadio San Mamés",
+  "city": "Bilbao, Spain",
+  "date": "2027-05-30T18:00Z"
+},
+
+{
+  "id": "LL_2027053042",
+  "league": "LL",
+  "team": "Elche",
+  "opponent": "Racing Santander",
+  "arena": "Estadio Martínez Valero",
+  "city": "Alicante, Spain",
+  "date": "2027-05-30T18:00Z"
+},
+
+{
+  "id": "LL_2027053043",
+  "league": "LL",
+  "team": "Espanyol",
+  "opponent": "Alavés",
+  "arena": "RCDE Stadium",
+  "city": "Cornellà de Llobregat, Spain",
+  "date": "2027-05-30T18:00Z"
+},
+
+{
+  "id": "LL_2027053044",
+  "league": "LL",
+  "team": "Getafe",
+  "opponent": "Barcelona",
+  "arena": "Estadio Coliseum",
+  "city": "Cornellà de Llobregat, Spain",
+  "date": "2027-05-30T18:00Z"
+},
+
+{
+  "id": "LL_2027053045",
+  "league": "LL",
+  "team": "Levante",
+  "opponent": "Celta Vigo",
+  "arena": "Estadi Ciutat de València",
+  "city": "València, Spain",
+  "date": "2027-05-30T18:00Z"
+},
+
+{
+  "id": "LL_2027053046",
+  "league": "LL",
+  "team": "Málaga",
+  "opponent": "Sevilla",
+  "arena": "La Rosaleda",
+  "city": "Málaga, Spain",
+  "date": "2027-05-30T18:00Z"
+},
+
+{
+  "id": "LL_2027053047",
+  "league": "LL",
+  "team": "Osasuna",
+  "opponent": "Valencia",
+  "arena": "Estadio El Sadar",
+  "city": "Pamplona, Spain",
+  "date": "2027-05-30T18:00Z"
+},
+
+{
+  "id": "LL_2027053048",
+  "league": "LL",
+  "team": "Real Betis",
+  "opponent": "Atlético Madrid",
+  "arena": "Estadio de La Cartuja",
+  "city": "Sevilla, Spain",
+  "date": "2027-05-30T18:00Z"
+},
+
+{
+  "id": "LL_2027053049",
+  "league": "LL",
+  "team": "Real Madrid",
+  "opponent": "Deportivo La Coruña",
+  "arena": "Bernabéu",
+  "city": "Madrid, Spain",
+  "date": "2027-05-30T18:00Z"
+},
+
+{
+  "id": "LL_2027053050",
+  "league": "LL",
+  "team": "Real Sociedad",
+  "opponent": "Villarreal",
+  "arena": "Anoeta Stadium",
+  "city": "Donostia / San Sebastián, Spain",
+  "date": "2027-05-30T18:00Z"
+}
   
 ]
