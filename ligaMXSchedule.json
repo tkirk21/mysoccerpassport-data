@@ -1,22 +1,1271 @@
 [
   {
-    "id": "lmx_2026121105",
-    "league": "LMX",
-    "team": "Cruz Azul",
-    "opponent": "Chivas de Guadalajara",
-    "arena": "Estadio Banorte",
-    "city": "Mexico City, Mexico",
-    "date": "2026-12-11T02:00Z"
-  },
-  
-  {
-    "id": "lmx_2026121406",
-    "league": "LMX",
-    "team": "Chivas de Guadalajara",
-    "opponent": "Cruz Azul",
-    "arena": "Estadio Akron",
-    "city": "Jalisco, Mexico",
-    "date": "2026-12-14T02:07Z"
-  }
-  
+  "id": "lmx_2027012527",
+  "league": "LMX",
+  "team": "Querétaro",
+  "opponent": "Pumas UNAM",
+  "arena": "Estadio Corregidora",
+  "city": "Querétaro, Mexico",
+  "date": "2027-01-25T01:00Z"
+},
+
+{
+  "id": "lmx_2027013028",
+  "league": "LMX",
+  "team": "León",
+  "opponent": "Tigres UANL",
+  "arena": "Estadio León",
+  "city": "Guanajuato, Mexico",
+  "date": "2027-01-30T01:00Z"
+},
+
+{
+  "id": "lmx_2027013029",
+  "league": "LMX",
+  "team": "Pumas UNAM",
+  "opponent": "Atlas",
+  "arena": "Estadio Olímpico Universitario",
+  "city": "Mexico City, Mexico",
+  "date": "2027-01-30T03:00Z"
+},
+
+{
+  "id": "lmx_2027013030",
+  "league": "LMX",
+  "team": "Tijuana",
+  "opponent": "Pachuca",
+  "arena": "Estadio Caliente",
+  "city": "Tijuana, Mexico",
+  "date": "2027-01-30T03:00Z"
+},
+
+{
+  "id": "lmx_2027013031",
+  "league": "LMX",
+  "team": "Chivas de Guadalajara",
+  "opponent": "Puebla",
+  "arena": "Estadio Akron",
+  "city": "Jalisco, Mexico",
+  "date": "2027-01-30T23:00Z"
+},
+
+{
+  "id": "lmx_2027013032",
+  "league": "LMX",
+  "team": "Santos Laguna",
+  "opponent": "Atlético San Luis",
+  "arena": "Estadio Corona",
+  "city": "Coahuila, Mexico",
+  "date": "2027-01-30T23:00Z"
+},
+
+{
+  "id": "lmx_2027013133",
+  "league": "LMX",
+  "team": "Club América",
+  "opponent": "Juárez",
+  "arena": "Estadio Banorte",
+  "city": "Mexico City, Mexico",
+  "date": "2027-01-31T01:00Z"
+},
+
+{
+  "id": "lmx_2027013134",
+  "league": "LMX",
+  "team": "Toluca",
+  "opponent": "Querétaro",
+  "arena": "Estadio Nemesio Diez",
+  "city": "Toluca, Mexico",
+  "date": "2027-01-31T01:00Z"
+},
+
+{
+  "id": "lmx_2027013135",
+  "league": "LMX",
+  "team": "Monterrey",
+  "opponent": "Atlante",
+  "arena": "Estadio BBVA",
+  "city": "Nuevo Leon, Mexico",
+  "date": "2027-01-31T03:00Z"
+},
+
+{
+  "id": "lmx_2027013136",
+  "league": "LMX",
+  "team": "Cruz Azul",
+  "opponent": "Necaxa",
+  "arena": "Estadio Banorte",
+  "city": "Mexico City, Mexico",
+  "date": "2027-01-31T23:00Z"
+},
+
+{
+  "id": "lmx_2027020601",
+  "league": "LMX",
+  "team": "Atlante",
+  "opponent": "Tijuana",
+  "arena": "Estadio Banorte",
+  "city": "Mexico City, Mexico",
+  "date": "2027-02-06T01:00Z"
+},
+
+{
+  "id": "lmx_2027020602",
+  "league": "LMX",
+  "team": "Puebla",
+  "opponent": "Club América",
+  "arena": "Estadio Cuauhtémoc",
+  "city": "Puebla, Mexico",
+  "date": "2027-02-06T03:00Z"
+},
+
+{
+  "id": "lmx_2027020603",
+  "league": "LMX",
+  "team": "Chivas de Guadalajara",
+  "opponent": "Pachuca",
+  "arena": "Estadio Akron",
+  "city": "Jalisco, Mexico",
+  "date": "2027-02-06T23:00Z"
+},
+
+{
+  "id": "lmx_2027020604",
+  "league": "LMX",
+  "team": "Necaxa",
+  "opponent": "Santos Laguna",
+  "arena": "Estadio Victoria",
+  "city": "Aguascalientes, Mexico",
+  "date": "2027-02-06T23:00Z"
+},
+
+{
+  "id": "lmx_2027020705",
+  "league": "LMX",
+  "team": "Tigres UANL",
+  "opponent": "Atlas",
+  "arena": "Estadio Universitario",
+  "city": "Nuevo Leon, Mexico",
+  "date": "2027-02-07T01:00Z"
+},
+
+{
+  "id": "lmx_2027020706",
+  "league": "LMX",
+  "team": "Cruz Azul",
+  "opponent": "Monterrey",
+  "arena": "Estadio Banorte",
+  "city": "Mexico City, Mexico",
+  "date": "2027-02-07T03:00Z"
+},
+
+{
+  "id": "lmx_2027020707",
+  "league": "LMX",
+  "team": "Atlético San Luis",
+  "opponent": "Toluca",
+  "arena": "Estadio Libertad Financiera",
+  "city": "San Luis Potosi, Mexico",
+  "date": "2027-02-07T23:00Z"
+},
+
+{
+  "id": "lmx_2027020808",
+  "league": "LMX",
+  "team": "Querétaro",
+  "opponent": "Juárez",
+  "arena": "Estadio Corregidora",
+  "city": "Querétaro, Mexico",
+  "date": "2027-02-08T01:00Z"
+},
+
+{
+  "id": "lmx_2027020809",
+  "league": "LMX",
+  "team": "León",
+  "opponent": "Pumas UNAM",
+  "arena": "Estadio León",
+  "city": "Guanajuato, Mexico",
+  "date": "2027-02-08T03:00Z"
+},
+
+{
+  "id": "lmx_2027021210",
+  "league": "LMX",
+  "team": "Tijuana",
+  "opponent": "Necaxa",
+  "arena": "Estadio Caliente",
+  "city": "Tijuana, Mexico",
+  "date": "2027-02-12T03:00Z"
+},
+
+{
+  "id": "lmx_2027021311",
+  "league": "LMX",
+  "team": "Atlante",
+  "opponent": "Tigres UANL",
+  "arena": "Estadio Banorte",
+  "city": "Mexico City, Mexico",
+  "date": "2027-02-13T01:00Z"
+},
+
+{
+  "id": "lmx_2027021312",
+  "league": "LMX",
+  "team": "Atlas",
+  "opponent": "Atlético San Luis",
+  "arena": "Estadio Jalisco",
+  "city": "Jalisco, Mexico",
+  "date": "2027-02-13T03:00Z"
+},
+
+{
+  "id": "lmx_2027021313",
+  "league": "LMX",
+  "team": "Juárez",
+  "opponent": "Chivas de Guadalajara",
+  "arena": "Estadio Olímpico Benito Juárez",
+  "city": "Chihuahua, Mexico",
+  "date": "2027-02-13T03:00Z"
+},
+
+{
+  "id": "lmx_2027021314",
+  "league": "LMX",
+  "team": "Monterrey",
+  "opponent": "Puebla",
+  "arena": "Estadio BBVA",
+  "city": "Nuevo Leon, Mexico",
+  "date": "2027-02-13T23:00Z"
+},
+
+{
+  "id": "lmx_2027021315",
+  "league": "LMX",
+  "team": "Pachuca",
+  "opponent": "Pumas UNAM",
+  "arena": "Estadio Hidalgo",
+  "city": "Hidalgo, Mexico",
+  "date": "2027-02-13T23:00Z"
+},
+
+{
+  "id": "lmx_2027021416",
+  "league": "LMX",
+  "team": "Santos Laguna",
+  "opponent": "Cruz Azul",
+  "arena": "Estadio Corona",
+  "city": "Coahuila, Mexico",
+  "date": "2027-02-14T01:00Z"
+},
+
+{
+  "id": "lmx_2027021417",
+  "league": "LMX",
+  "team": "Toluca",
+  "opponent": "León",
+  "arena": "Estadio Nemesio Diez",
+  "city": "Toluca, Mexico",
+  "date": "2027-02-14T01:00Z"
+},
+
+{
+  "id": "lmx_2027021418",
+  "league": "LMX",
+  "team": "Club América",
+  "opponent": "Querétaro",
+  "arena": "Estadio Banorte",
+  "city": "Mexico City, Mexico",
+  "date": "2027-02-14T03:00Z"
+},
+
+{
+  "id": "lmx_2027022019",
+  "league": "LMX",
+  "team": "Necaxa",
+  "opponent": "Toluca",
+  "arena": "Estadio Victoria",
+  "city": "Aguascalientes, Mexico",
+  "date": "2027-02-20T01:00Z"
+},
+
+{
+  "id": "lmx_2027022020",
+  "league": "LMX",
+  "team": "Puebla",
+  "opponent": "Atlas",
+  "arena": "Estadio Cuauhtémoc",
+  "city": "Puebla, Mexico",
+  "date": "2027-02-20T03:00Z"
+},
+
+{
+  "id": "lmx_2027022021",
+  "league": "LMX",
+  "team": "Chivas de Guadalajara",
+  "opponent": "Santos Laguna",
+  "arena": "Estadio Akron",
+  "city": "Jalisco, Mexico",
+  "date": "2027-02-20T23:00Z"
+},
+
+{
+  "id": "lmx_2027022022",
+  "league": "LMX",
+  "team": "Querétaro",
+  "opponent": "Tijuana",
+  "arena": "Estadio Corregidora",
+  "city": "Querétaro, Mexico",
+  "date": "2027-02-20T23:00Z"
+},
+
+{
+  "id": "lmx_2027022123",
+  "league": "LMX",
+  "team": "Monterrey",
+  "opponent": "León",
+  "arena": "Estadio BBVA",
+  "city": "Nuevo Leon, Mexico",
+  "date": "2027-02-21T01:00Z"
+},
+
+{
+  "id": "lmx_2027022124",
+  "league": "LMX",
+  "team": "Cruz Azul",
+  "opponent": "Tigres UANL",
+  "arena": "Estadio Banorte",
+  "city": "Mexico City, Mexico",
+  "date": "2027-02-21T03:00Z"
+},
+
+{
+  "id": "lmx_2027022125",
+  "league": "LMX",
+  "team": "Pumas UNAM",
+  "opponent": "Atlante",
+  "arena": "Estadio Olímpico Universitario",
+  "city": "Mexico City, Mexico",
+  "date": "2027-02-21T18:00Z"
+},
+
+{
+  "id": "lmx_2027022226",
+  "league": "LMX",
+  "team": "Pachuca",
+  "opponent": "Juárez",
+  "arena": "Estadio Hidalgo",
+  "city": "Hidalgo, Mexico",
+  "date": "2027-02-22T00:00Z"
+},
+
+{
+  "id": "lmx_2027022227",
+  "league": "LMX",
+  "team": "Atlético San Luis",
+  "opponent": "Club América",
+  "arena": "Estadio Libertad Financiera",
+  "city": "San Luis Potosi, Mexico",
+  "date": "2027-02-22T02:00Z"
+},
+
+{
+  "id": "lmx_2027022728",
+  "league": "LMX",
+  "team": "Atlante",
+  "opponent": "Puebla",
+  "arena": "Estadio Banorte",
+  "city": "Mexico City, Mexico",
+  "date": "2027-02-27T01:00Z"
+},
+
+{
+  "id": "lmx_2027022729",
+  "league": "LMX",
+  "team": "Juárez",
+  "opponent": "Monterrey",
+  "arena": "Estadio Olímpico Benito Juárez",
+  "city": "Chihuahua, Mexico",
+  "date": "2027-02-27T01:00Z"
+},
+
+{
+  "id": "lmx_2027022730",
+  "league": "LMX",
+  "team": "Tigres UANL",
+  "opponent": "Pachuca",
+  "arena": "Estadio Universitario",
+  "city": "Nuevo Leon, Mexico",
+  "date": "2027-02-27T03:00Z"
+},
+
+{
+  "id": "lmx_2027022731",
+  "league": "LMX",
+  "team": "Querétaro",
+  "opponent": "Chivas de Guadalajara",
+  "arena": "Estadio Corregidora",
+  "city": "Querétaro, Mexico",
+  "date": "2027-02-27T23:00Z"
+},
+
+{
+  "id": "lmx_2027022832",
+  "league": "LMX",
+  "team": "Atlas",
+  "opponent": "Toluca",
+  "arena": "Estadio Jalisco",
+  "city": "Jalisco, Mexico",
+  "date": "2027-02-28T01:00Z"
+},
+
+{
+  "id": "lmx_2027022833",
+  "league": "LMX",
+  "team": "Club América",
+  "opponent": "Cruz Azul",
+  "arena": "Estadio Banorte",
+  "city": "Mexico City, Mexico",
+  "date": "2027-02-28T03:00Z"
+},
+
+{
+  "id": "lmx_2027022834",
+  "league": "LMX",
+  "team": "Pumas UNAM",
+  "opponent": "Santos Laguna",
+  "arena": "Estadio Olímpico Universitario",
+  "city": "Mexico City, Mexico",
+  "date": "2027-02-28T23:00Z"
+},
+
+{
+  "id": "lmx_2027030135",
+  "league": "LMX",
+  "team": "León",
+  "opponent": "Necaxa",
+  "arena": "Estadio León",
+  "city": "Guanajuato, Mexico",
+  "date": "2027-03-01T01:00Z"
+},
+
+{
+  "id": "lmx_2027030136",
+  "league": "LMX",
+  "team": "Tijuana",
+  "opponent": "Atlético San Luis",
+  "arena": "Estadio Caliente",
+  "city": "Tijuana, Mexico",
+  "date": "2027-03-01T03:00Z"
+},
+
+{
+  "id": "lmx_2027030601",
+  "league": "LMX",
+  "team": "Atlético San Luis",
+  "opponent": "Tigres UANL",
+  "arena": "Estadio Libertad Financiera",
+  "city": "San Luis Potosi, Mexico",
+  "date": "2027-03-06T01:00Z"
+},
+
+{
+  "id": "lmx_2027030602",
+  "league": "LMX",
+  "team": "Necaxa",
+  "opponent": "Pumas UNAM",
+  "arena": "Estadio Victoria",
+  "city": "Aguascalientes, Mexico",
+  "date": "2027-03-06T03:00Z"
+},
+
+{
+  "id": "lmx_2027030603",
+  "league": "LMX",
+  "team": "Puebla",
+  "opponent": "Juárez",
+  "arena": "Estadio Cuauhtémoc",
+  "city": "Puebla, Mexico",
+  "date": "2027-03-06T03:00Z"
+},
+
+{
+  "id": "lmx_2027030604",
+  "league": "LMX",
+  "team": "Chivas de Guadalajara",
+  "opponent": "León",
+  "arena": "Estadio Akron",
+  "city": "Jalisco, Mexico",
+  "date": "2027-03-06T23:00Z"
+},
+
+{
+  "id": "lmx_2027030705",
+  "league": "LMX",
+  "team": "Club América",
+  "opponent": "Atlas",
+  "arena": "Estadio Banorte",
+  "city": "Mexico City, Mexico",
+  "date": "2027-03-07T01:00Z"
+},
+
+{
+  "id": "lmx_2027030706",
+  "league": "LMX",
+  "team": "Toluca",
+  "opponent": "Cruz Azul",
+  "arena": "Estadio Nemesio Diez",
+  "city": "Toluca, Mexico",
+  "date": "2027-03-07T03:00Z"
+},
+
+{
+  "id": "lmx_2027030707",
+  "league": "LMX",
+  "team": "Santos Laguna",
+  "opponent": "Tijuana",
+  "arena": "Estadio Corona",
+  "city": "Coahuila, Mexico",
+  "date": "2027-03-07T23:00Z"
+},
+
+{
+  "id": "lmx_2027030808",
+  "league": "LMX",
+  "team": "Pachuca",
+  "opponent": "Atlante",
+  "arena": "Estadio Hidalgo",
+  "city": "Hidalgo, Mexico",
+  "date": "2027-03-08T01:00Z"
+},
+
+{
+  "id": "lmx_2027030809",
+  "league": "LMX",
+  "team": "Monterrey",
+  "opponent": "Querétaro",
+  "arena": "Estadio BBVA",
+  "city": "Nuevo Leon, Mexico",
+  "date": "2027-03-08T03:00Z"
+},
+
+{
+  "id": "lmx_2027031310",
+  "league": "LMX",
+  "team": "Atlante",
+  "opponent": "Juárez",
+  "arena": "Estadio Banorte",
+  "city": "Mexico City, Mexico",
+  "date": "2027-03-13T01:00Z"
+},
+
+{
+  "id": "lmx_2027031311",
+  "league": "LMX",
+  "team": "Querétaro",
+  "opponent": "Atlético San Luis",
+  "arena": "Estadio Corregidora",
+  "city": "Querétaro, Mexico",
+  "date": "2027-03-13T01:00Z"
+},
+
+{
+  "id": "lmx_2027031312",
+  "league": "LMX",
+  "team": "Tigres UANL",
+  "opponent": "Pumas UNAM",
+  "arena": "Estadio Universitario",
+  "city": "Nuevo Leon, Mexico",
+  "date": "2027-03-13T03:00Z"
+},
+
+{
+  "id": "lmx_2027031313",
+  "league": "LMX",
+  "team": "León",
+  "opponent": "Puebla",
+  "arena": "Estadio León",
+  "city": "Guanajuato, Mexico",
+  "date": "2027-03-13T23:00Z"
+},
+
+{
+  "id": "lmx_2027031414",
+  "league": "LMX",
+  "team": "Toluca",
+  "opponent": "Club América",
+  "arena": "Estadio Nemesio Diez",
+  "city": "Toluca, Mexico",
+  "date": "2027-03-14T01:00Z"
+},
+
+{
+  "id": "lmx_2027031415",
+  "league": "LMX",
+  "team": "Cruz Azul",
+  "opponent": "Chivas de Guadalajara",
+  "arena": "Estadio Banorte",
+  "city": "Mexico City, Mexico",
+  "date": "2027-03-14T03:00Z"
+},
+
+{
+  "id": "lmx_2027031416",
+  "league": "LMX",
+  "team": "Atlas",
+  "opponent": "Santos Laguna",
+  "arena": "Estadio Jalisco",
+  "city": "Jalisco, Mexico",
+  "date": "2027-03-14T23:00Z"
+},
+
+{
+  "id": "lmx_2027031517",
+  "league": "LMX",
+  "team": "Necaxa",
+  "opponent": "Pachuca",
+  "arena": "Estadio Victoria",
+  "city": "Aguascalientes, Mexico",
+  "date": "2027-03-15T01:00Z"
+},
+
+{
+  "id": "lmx_2027031518",
+  "league": "LMX",
+  "team": "Tijuana",
+  "opponent": "Monterrey",
+  "arena": "Estadio Caliente",
+  "city": "Tijuana, Mexico",
+  "date": "2027-03-15T03:00Z"
+},
+
+{
+  "id": "lmx_2027032019",
+  "league": "LMX",
+  "team": "Atlético San Luis",
+  "opponent": "León",
+  "arena": "Estadio Libertad Financiera",
+  "city": "San Luis Potosi, Mexico",
+  "date": "2027-03-20T01:00Z"
+},
+
+{
+  "id": "lmx_2027032020",
+  "league": "LMX",
+  "team": "Tigres UANL",
+  "opponent": "Querétaro",
+  "arena": "Estadio Universitario",
+  "city": "Nuevo Leon, Mexico",
+  "date": "2027-03-20T01:00Z"
+},
+
+{
+  "id": "lmx_2027032021",
+  "league": "LMX",
+  "team": "Puebla",
+  "opponent": "Cruz Azul",
+  "arena": "Estadio Cuauhtémoc",
+  "city": "Puebla, Mexico",
+  "date": "2027-03-20T03:00Z"
+},
+
+{
+  "id": "lmx_2027032022",
+  "league": "LMX",
+  "team": "Pachuca",
+  "opponent": "Club América",
+  "arena": "Estadio Hidalgo",
+  "city": "Hidalgo, Mexico",
+  "date": "2027-03-20T23:00Z"
+},
+
+{
+  "id": "lmx_2027032123",
+  "league": "LMX",
+  "team": "Juárez",
+  "opponent": "Necaxa",
+  "arena": "Estadio Olímpico Benito Juárez",
+  "city": "Chihuahua, Mexico",
+  "date": "2027-03-21T01:00Z"
+},
+
+{
+  "id": "lmx_2027032124",
+  "league": "LMX",
+  "team": "Monterrey",
+  "opponent": "Toluca",
+  "arena": "Estadio BBVA",
+  "city": "Nuevo Leon, Mexico",
+  "date": "2027-03-21T01:00Z"
+},
+
+{
+  "id": "lmx_2027032125",
+  "league": "LMX",
+  "team": "Chivas de Guadalajara",
+  "opponent": "Atlas",
+  "arena": "Estadio Akron",
+  "city": "Jalisco, Mexico",
+  "date": "2027-03-21T03:00Z"
+},
+
+{
+  "id": "lmx_2027032126",
+  "league": "LMX",
+  "team": "Santos Laguna",
+  "opponent": "Atlante",
+  "arena": "Estadio Corona",
+  "city": "Coahuila, Mexico",
+  "date": "2027-03-21T23:00Z"
+},
+
+{
+  "id": "lmx_2027032227",
+  "league": "LMX",
+  "team": "Pumas UNAM",
+  "opponent": "Tijuana",
+  "arena": "Estadio Olímpico Universitario",
+  "city": "Mexico City, Mexico",
+  "date": "2027-03-22T01:00Z"
+},
+
+{
+  "id": "lmx_2027040301",
+  "league": "LMX",
+  "team": "Juárez",
+  "opponent": "Atlético San Luis",
+  "arena": "Estadio Olímpico Benito Juárez",
+  "city": "Chihuahua, Mexico",
+  "date": "2027-04-03T01:00Z"
+},
+
+{
+  "id": "lmx_2027040302",
+  "league": "LMX",
+  "team": "Puebla",
+  "opponent": "Tigres UANL",
+  "arena": "Estadio Cuauhtémoc",
+  "city": "Puebla, Mexico",
+  "date": "2027-04-03T03:00Z"
+},
+
+{
+  "id": "lmx_2027040303",
+  "league": "LMX",
+  "team": "Atlas",
+  "opponent": "Tijuana",
+  "arena": "Estadio Jalisco",
+  "city": "Jalisco, Mexico",
+  "date": "2027-04-03T23:00Z"
+},
+
+{
+  "id": "lmx_2027040304",
+  "league": "LMX",
+  "team": "León",
+  "opponent": "Santos Laguna",
+  "arena": "Estadio León",
+  "city": "Guanajuato, Mexico",
+  "date": "2027-04-03T23:00Z"
+},
+
+{
+  "id": "lmx_2027040405",
+  "league": "LMX",
+  "team": "Toluca",
+  "opponent": "Chivas de Guadalajara",
+  "arena": "Estadio Nemesio Diez",
+  "city": "Toluca, Mexico",
+  "date": "2027-04-04T01:00Z"
+},
+
+{
+  "id": "lmx_2027040406",
+  "league": "LMX",
+  "team": "Cruz Azul",
+  "opponent": "Pumas UNAM",
+  "arena": "Estadio Banorte",
+  "city": "Mexico City, Mexico",
+  "date": "2027-04-04T03:00Z"
+},
+
+{
+  "id": "lmx_2027040407",
+  "league": "LMX",
+  "team": "Querétaro",
+  "opponent": "Pachuca",
+  "arena": "Estadio Corregidora",
+  "city": "Querétaro, Mexico",
+  "date": "2027-04-04T22:00Z"
+},
+
+{
+  "id": "lmx_2027040508",
+  "league": "LMX",
+  "team": "Monterrey",
+  "opponent": "Necaxa",
+  "arena": "Estadio BBVA",
+  "city": "Nuevo Leon, Mexico",
+  "date": "2027-04-05T00:00Z"
+},
+
+{
+  "id": "lmx_2027040509",
+  "league": "LMX",
+  "team": "Club América",
+  "opponent": "Atlante",
+  "arena": "Estadio Banorte",
+  "city": "Mexico City, Mexico",
+  "date": "2027-04-05T02:00Z"
+},
+
+{
+  "id": "lmx_2027041010",
+  "league": "LMX",
+  "team": "Atlante",
+  "opponent": "Atlas",
+  "arena": "Estadio Banorte",
+  "city": "Mexico City, Mexico",
+  "date": "2027-04-10T01:00Z"
+},
+
+{
+  "id": "lmx_2027041011",
+  "league": "LMX",
+  "team": "Tijuana",
+  "opponent": "Toluca",
+  "arena": "Estadio Caliente",
+  "city": "Tijuana, Mexico",
+  "date": "2027-04-10T03:00Z"
+},
+
+{
+  "id": "lmx_2027041012",
+  "league": "LMX",
+  "team": "León",
+  "opponent": "Cruz Azul",
+  "arena": "Estadio León",
+  "city": "Guanajuato, Mexico",
+  "date": "2027-04-10T23:00Z"
+},
+
+{
+  "id": "lmx_2027041113",
+  "league": "LMX",
+  "team": "Santos Laguna",
+  "opponent": "Monterrey",
+  "arena": "Estadio Corona",
+  "city": "Coahuila, Mexico",
+  "date": "2027-04-11T01:00Z"
+},
+
+{
+  "id": "lmx_2027041114",
+  "league": "LMX",
+  "team": "Tigres UANL",
+  "opponent": "Juárez",
+  "arena": "Estadio Universitario",
+  "city": "Nuevo Leon, Mexico",
+  "date": "2027-04-11T01:00Z"
+},
+
+{
+  "id": "lmx_2027041115",
+  "league": "LMX",
+  "team": "Chivas de Guadalajara",
+  "opponent": "Club América",
+  "arena": "Estadio Akron",
+  "city": "Jalisco, Mexico",
+  "date": "2027-04-11T03:00Z"
+},
+
+{
+  "id": "lmx_2027041116",
+  "league": "LMX",
+  "team": "Pumas UNAM",
+  "opponent": "Puebla",
+  "arena": "Estadio Olímpico Universitario",
+  "city": "Mexico City, Mexico",
+  "date": "2027-04-11T18:00Z"
+},
+
+{
+  "id": "lmx_2027041117",
+  "league": "LMX",
+  "team": "Necaxa",
+  "opponent": "Querétaro",
+  "arena": "Estadio Victoria",
+  "city": "Aguascalientes, Mexico",
+  "date": "2027-04-11T23:00Z"
+},
+
+{
+  "id": "lmx_2027041218",
+  "league": "LMX",
+  "team": "Pachuca",
+  "opponent": "Atlético San Luis",
+  "arena": "Estadio Hidalgo",
+  "city": "Hidalgo, Mexico",
+  "date": "2027-04-12T01:00Z"
+},
+
+{
+  "id": "lmx_2027041719",
+  "league": "LMX",
+  "team": "Puebla",
+  "opponent": "Necaxa",
+  "arena": "Estadio Cuauhtémoc",
+  "city": "Puebla, Mexico",
+  "date": "2027-04-17T01:00Z"
+},
+
+{
+  "id": "lmx_2027041720",
+  "league": "LMX",
+  "team": "Atlético San Luis",
+  "opponent": "Atlante",
+  "arena": "Estadio Libertad Financiera",
+  "city": "San Luis Potosi, Mexico",
+  "date": "2027-04-17T03:00Z"
+},
+
+{
+  "id": "lmx_2027041721",
+  "league": "LMX",
+  "team": "Juárez",
+  "opponent": "Santos Laguna",
+  "arena": "Estadio Olímpico Benito Juárez",
+  "city": "Chihuahua, Mexico",
+  "date": "2027-04-17T03:00Z"
+},
+
+{
+  "id": "lmx_2027041722",
+  "league": "LMX",
+  "team": "Toluca",
+  "opponent": "Tigres UANL",
+  "arena": "Estadio Nemesio Diez",
+  "city": "Toluca, Mexico",
+  "date": "2027-04-17T23:00Z"
+},
+
+{
+  "id": "lmx_2027041823",
+  "league": "LMX",
+  "team": "Pumas UNAM",
+  "opponent": "Chivas de Guadalajara",
+  "arena": "Estadio Olímpico Universitario",
+  "city": "Mexico City, Mexico",
+  "date": "2027-04-18T01:00Z"
+},
+
+{
+  "id": "lmx_2027041824",
+  "league": "LMX",
+  "team": "Monterrey",
+  "opponent": "Club América",
+  "arena": "Estadio BBVA",
+  "city": "Nuevo Leon, Mexico",
+  "date": "2027-04-18T03:00Z"
+},
+
+{
+  "id": "lmx_2027041825",
+  "league": "LMX",
+  "team": "Pachuca",
+  "opponent": "León",
+  "arena": "Estadio Hidalgo",
+  "city": "Hidalgo, Mexico",
+  "date": "2027-04-18T23:00Z"
+},
+
+{
+  "id": "lmx_2027041926",
+  "league": "LMX",
+  "team": "Querétaro",
+  "opponent": "Atlas",
+  "arena": "Estadio Corregidora",
+  "city": "Querétaro, Mexico",
+  "date": "2027-04-19T01:00Z"
+},
+
+{
+  "id": "lmx_2027041927",
+  "league": "LMX",
+  "team": "Cruz Azul",
+  "opponent": "Tijuana",
+  "arena": "Estadio Banorte",
+  "city": "Mexico City, Mexico",
+  "date": "2027-04-19T03:00Z"
+},
+
+{
+  "id": "lmx_2027042428",
+  "league": "LMX",
+  "team": "Toluca",
+  "opponent": "Pachuca",
+  "arena": "Estadio Nemesio Diez",
+  "city": "Toluca, Mexico",
+  "date": "2027-04-24T01:00Z"
+},
+
+{
+  "id": "lmx_2027042429",
+  "league": "LMX",
+  "team": "Atlante",
+  "opponent": "Chivas de Guadalajara",
+  "arena": "Estadio Banorte",
+  "city": "Mexico City, Mexico",
+  "date": "2027-04-24T03:00Z"
+},
+
+{
+  "id": "lmx_2027042430",
+  "league": "LMX",
+  "team": "León",
+  "opponent": "Querétaro",
+  "arena": "Estadio León",
+  "city": "Guanajuato, Mexico",
+  "date": "2027-04-24T23:00Z"
+},
+
+{
+  "id": "lmx_2027042531",
+  "league": "LMX",
+  "team": "Tigres UANL",
+  "opponent": "Monterrey",
+  "arena": "Estadio Universitario",
+  "city": "Nuevo Leon, Mexico",
+  "date": "2027-04-25T01:00Z"
+},
+
+{
+  "id": "lmx_2027042532",
+  "league": "LMX",
+  "team": "Club América",
+  "opponent": "Pumas UNAM",
+  "arena": "Estadio Banorte",
+  "city": "Mexico City, Mexico",
+  "date": "2027-04-25T03:00Z"
+},
+
+{
+  "id": "lmx_2027042533",
+  "league": "LMX",
+  "team": "Necaxa",
+  "opponent": "Atlético San Luis",
+  "arena": "Estadio Victoria",
+  "city": "Aguascalientes, Mexico",
+  "date": "2027-04-25T23:00Z"
+},
+
+{
+  "id": "lmx_2027042534",
+  "league": "LMX",
+  "team": "Santos Laguna",
+  "opponent": "Puebla",
+  "arena": "Estadio Corona",
+  "city": "Coahuila, Mexico",
+  "date": "2027-04-25T23:00Z"
+},
+
+{
+  "id": "lmx_2027042635",
+  "league": "LMX",
+  "team": "Atlas",
+  "opponent": "Cruz Azul",
+  "arena": "Estadio Jalisco",
+  "city": "Jalisco, Mexico",
+  "date": "2027-04-26T01:00Z"
+},
+
+{
+  "id": "lmx_2027042636",
+  "league": "LMX",
+  "team": "Tijuana",
+  "opponent": "Juárez",
+  "arena": "Estadio Caliente",
+  "city": "Tijuana, Mexico",
+  "date": "2027-04-26T03:00Z"
+},
+
+{
+  "id": "lmx_2027050137",
+  "league": "LMX",
+  "team": "Atlético San Luis",
+  "opponent": "Puebla",
+  "arena": "Estadio Libertad Financiera",
+  "city": "San Luis Potosi, Mexico",
+  "date": "2027-05-01T01:00Z"
+},
+
+{
+  "id": "lmx_2027050138",
+  "league": "LMX",
+  "team": "Atlante",
+  "opponent": "Necaxa",
+  "arena": "Estadio Banorte",
+  "city": "Mexico City, Mexico",
+  "date": "2027-05-01T03:00Z"
+},
+
+{
+  "id": "lmx_2027050101",
+  "league": "LMX",
+  "team": "Juárez",
+  "opponent": "León",
+  "arena": "Estadio Olímpico Benito Juárez",
+  "city": "Chihuahua, Mexico",
+  "date": "2027-05-01T23:00Z"
+},
+
+{
+  "id": "lmx_2027050102",
+  "league": "LMX",
+  "team": "Pachuca",
+  "opponent": "Atlas",
+  "arena": "Estadio Hidalgo",
+  "city": "Hidalgo, Mexico",
+  "date": "2027-05-01T23:00Z"
+},
+
+{
+  "id": "lmx_2027050203",
+  "league": "LMX",
+  "team": "Pumas UNAM",
+  "opponent": "Toluca",
+  "arena": "Estadio Olímpico Universitario",
+  "city": "Mexico City, Mexico",
+  "date": "2027-05-02T01:00Z"
+},
+
+{
+  "id": "lmx_2027050204",
+  "league": "LMX",
+  "team": "Tigres UANL",
+  "opponent": "Tijuana",
+  "arena": "Estadio Universitario",
+  "city": "Nuevo Leon, Mexico",
+  "date": "2027-05-02T01:00Z"
+},
+
+{
+  "id": "lmx_2027050205",
+  "league": "LMX",
+  "team": "Santos Laguna",
+  "opponent": "Club América",
+  "arena": "Estadio Corona",
+  "city": "Coahuila, Mexico",
+  "date": "2027-05-02T03:00Z"
+},
+
+{
+  "id": "lmx_2027050206",
+  "league": "LMX",
+  "team": "Chivas de Guadalajara",
+  "opponent": "Monterrey",
+  "arena": "Estadio Akron",
+  "city": "Jalisco, Mexico",
+  "date": "2027-05-02T23:00Z"
+},
+
+{
+  "id": "lmx_2027050307",
+  "league": "LMX",
+  "team": "Cruz Azul",
+  "opponent": "Querétaro",
+  "arena": "Estadio Banorte",
+  "city": "Mexico City, Mexico",
+  "date": "2027-05-03T01:00Z"
+},
+
+{
+  "id": "lmx_2027050808",
+  "league": "LMX",
+  "team": "Puebla",
+  "opponent": "Pachuca",
+  "arena": "Estadio Cuauhtémoc",
+  "city": "Puebla, Mexico",
+  "date": "2027-05-08T01:00Z"
+},
+
+{
+  "id": "lmx_2027050809",
+  "league": "LMX",
+  "team": "Toluca",
+  "opponent": "Atlante",
+  "arena": "Estadio Nemesio Diez",
+  "city": "Toluca, Mexico",
+  "date": "2027-05-08T03:00Z"
+},
+
+{
+  "id": "lmx_2027050810",
+  "league": "LMX",
+  "team": "Atlas",
+  "opponent": "Juárez",
+  "arena": "Estadio Jalisco",
+  "city": "Jalisco, Mexico",
+  "date": "2027-05-08T23:00Z"
+},
+
+{
+  "id": "lmx_2027050811",
+  "league": "LMX",
+  "team": "Querétaro",
+  "opponent": "Santos Laguna",
+  "arena": "Estadio Corregidora",
+  "city": "Querétaro, Mexico",
+  "date": "2027-05-08T23:00Z"
+},
+
+{
+  "id": "lmx_2027050912",
+  "league": "LMX",
+  "team": "Club América",
+  "opponent": "Tigres UANL",
+  "arena": "Estadio Banorte",
+  "city": "Mexico City, Mexico",
+  "date": "2027-05-09T01:00Z"
+},
+
+{
+  "id": "lmx_2027050913",
+  "league": "LMX",
+  "team": "Monterrey",
+  "opponent": "Pumas UNAM",
+  "arena": "Estadio BBVA",
+  "city": "Nuevo Leon, Mexico",
+  "date": "2027-05-09T03:00Z"
+},
+
+{
+  "id": "lmx_2027050914",
+  "league": "LMX",
+  "team": "León",
+  "opponent": "Tijuana",
+  "arena": "Estadio León",
+  "city": "Guanajuato, Mexico",
+  "date": "2027-05-09T23:00Z"
+},
+
+{
+  "id": "lmx_2027051015",
+  "league": "LMX",
+  "team": "Necaxa",
+  "opponent": "Chivas de Guadalajara",
+  "arena": "Estadio Victoria",
+  "city": "Aguascalientes, Mexico",
+  "date": "2027-05-10T01:00Z"
+},
+
+{
+  "id": "lmx_2027051016",
+  "league": "LMX",
+  "team": "Cruz Azul",
+  "opponent": "Atlético San Luis",
+  "arena": "Estadio Banorte",
+  "city": "Mexico City, Mexico",
+  "date": "2027-05-10T03:00Z"
+}
 ]
