@@ -1,471 +1,2531 @@
 [
   {
-    "id": "SD_2026112738",
-    "league": "SD",
-    "team": "Leganés",
-    "opponent": "Sabadell",
-    "arena": "Estadio Ontime Butarque",
-    "city": "v",
-    "date": "2026-11-27T19:30Z"
-  },
-  
-  {
-    "id": "SD_2026112839",
-    "league": "SD",
-    "team": "Las Palmas",
-    "opponent": "Andorra",
-    "arena": "Estadio de Gran Canaria",
-    "city": "Las Palmas, Spain",
-    "date": "2026-11-28T13:00Z"
-  },
-  
-  {
-    "id": "SD_2026112840",
-    "league": "SD",
-    "team": "Albacete",
-    "opponent": "Tenerife",
-    "arena": "Estadio Carlos Belmonte",
-    "city": "Albacete, Spain",
-    "date": "2026-11-28T15:15Z"
-  },
-  
-  {
-    "id": "SD_2026112841",
-    "league": "SD",
-    "team": "Eldense",
-    "opponent": "Girona",
-    "arena": "Estadio Municipal Nuevo Pepico Amat",
-    "city": "Alicante, Spain",
-    "date": "2026-11-28T15:15Z"
-  },
-  
-  {
-    "id": "SD_2026112842",
-    "league": "SD",
-    "team": "Eibar",
-    "opponent": "Burgos",
-    "arena": "Estadio Municipal de Ipurúa",
-    "city": "Gipuzkoa, Spain",
-    "date": "2026-11-28T17:30Z"
-  },
-  
-  {
-    "id": "SD_2026112843",
-    "league": "SD",
-    "team": "Real Valladolid",
-    "opponent": "Real Sociedad B",
-    "arena": "Estadio José Zorrilla",
-    "city": "Valladolid, Castile and León",
-    "date": "2026-11-28T20:00Z"
-  },
-  
-  {
-    "id": "SD_2026112944",
-    "league": "SD",
-    "team": "Granada",
-    "opponent": "Ceuta",
-    "arena": "Nuevo Estadio de Los Cármenes",
-    "city": "Granada, Spain",
-    "date": "2026-11-29T13:00Z"
-  },
-  
-  {
-    "id": "SD_2026112945",
-    "league": "SD",
-    "team": "Mallorca",
-    "opponent": "Castellón",
-    "arena": "Estadi Mallorca Son Moix",
-    "city": "Palma, Illes Balears",
-    "date": "2026-11-29T15:15Z"
-  },
-  
-  {
-    "id": "SD_2026112946",
-    "league": "SD",
-    "team": "Cádiz",
-    "opponent": "Córdoba",
-    "arena": "JP Financial Estadio",
-    "city": "Cádiz, Spain",
-    "date": "2026-11-29T17:30Z"
-  },
-  
-  {
-    "id": "SD_2026112947",
-    "league": "SD",
-    "team": "Almería",
-    "opponent": "Real Sporting Gijón",
-    "arena": "UD Almería Stadium",
-    "city": "Albacete, Spain",
-    "date": "2026-11-29T20:00Z"
-  },
-  
-  {
-    "id": "SD_2026113048",
-    "league": "SD",
-    "team": "Real Oviedo",
-    "opponent": "Celta Fortuna",
-    "arena": "Estadio Carlos Tartiere",
-    "city": "Oviedo, Asturias",
-    "date": "2026-11-30T19:30Z"
-  },
-
-  {
-  "id": "SD_2026120501",
-  "league": "SD",
-  "team": "Real Sociedad B",
-  "opponent": "Leganés",
-  "arena": "Zubieta",
-  "city": "Donostia / San Sebastián, Gipuzkoa",
-  "date": "2026-12-05T13:00Z"
-},
-
-{
-  "id": "SD_2026120502",
-  "league": "SD",
-  "team": "Sabadell",
-  "opponent": "Eibar",
-  "arena": "Estadi Municipal de la Nova Creu Alta",
-  "city": "Sabadell, Barcelona",
-  "date": "2026-12-05T15:15Z"
-},
-
-{
-  "id": "SD_2026120503",
-  "league": "SD",
-  "team": "Andorra",
-  "opponent": "Real Oviedo",
-  "arena": "L'Estadi de la FAF",
-  "city": "Andorra, Spain",
-  "date": "2026-12-05T17:30Z"
-},
-
-{
-  "id": "SD_2026120504",
-  "league": "SD",
-  "team": "Tenerife",
-  "opponent": "Eldense",
-  "arena": "Estadio Heliodoro Rodriguez Lopez",
-  "city": "Santa Cruz de Tenerife",
-  "date": "2026-12-05T20:00Z"
-},
-
-{
-  "id": "SD_2026120605",
-  "league": "SD",
-  "team": "Celta Fortuna",
-  "opponent": "Mallorca",
-  "arena": "Estadio Municipal de Balaídos",
-  "city": "Pontevedra, Spain",
-  "date": "2026-12-06T13:00Z"
-},
-
-{
-  "id": "SD_2026120606",
-  "league": "SD",
-  "team": "Castellón",
-  "opponent": "Almería",
-  "arena": "Estadio SkyFi Castalia",
-  "city": "Castelló de la Plana, Spain",
-  "date": "2026-12-06T15:15Z"
-},
-
-{
-  "id": "SD_2026120607",
-  "league": "SD",
-  "team": "Ceuta",
-  "opponent": "Albacete",
-  "arena": "Estadio Municipal Alfonso Murube",
-  "city": "Ceuta, Spain",
-  "date": "2026-12-06T17:30Z"
-},
-
-{
-  "id": "SD_2026120608",
-  "league": "SD",
-  "team": "Real Sporting Gijón",
-  "opponent": "Granada",
-  "arena": "Estadio El Molinón",
-  "city": "Gijón, Asturias",
-  "date": "2026-12-06T17:30Z"
-},
-
-{
-  "id": "SD_2026120609",
-  "league": "SD",
-  "team": "Girona",
-  "opponent": "Real Valladolid",
-  "arena": "Estadi Municipal de Montilivi",
-  "city": "Girona, Spain",
-  "date": "2026-12-06T20:00Z"
-},
-
-{
-  "id": "SD_2026120710",
-  "league": "SD",
-  "team": "Burgos",
-  "opponent": "Cádiz",
-  "arena": "Estadio Municipal El Plantío",
-  "city": "Burgos, Spain",
-  "date": "2026-12-07T15:15Z"
-},
-
-{
-  "id": "SD_2026120711",
-  "league": "SD",
-  "team": "Córdoba",
-  "opponent": "Las Palmas",
-  "arena": "Estadio Bahrain Victorious Nuevo Arcángel de Córdoba",
-  "city": "Córdoba, Spain",
-  "date": "2026-12-07T17:30Z"
-},
-
-{
-  "id": "SD_2026120912",
-  "league": "SD",
-  "team": "Castellón",
-  "opponent": "Eibar",
-  "arena": "Estadio SkyFi Castalia",
-  "city": "Castelló de la Plana, Spain",
-  "date": "2026-12-09T20:00Z"
-},
-
-{
-  "id": "SD_2026120913",
-  "league": "SD",
-  "team": "Andorra",
-  "opponent": "Mallorca",
-  "arena": "L'Estadi de la FAF",
-  "city": "Andorra, Spain",
-  "date": "2026-12-09T20:00Z"
-},
-
-{
-  "id": "SD_2026120914",
-  "league": "SD",
-  "team": "Granada",
-  "opponent": "Tenerife",
-  "arena": "Nuevo Estadio de Los Cármenes",
-  "city": "Granada, Spain",
-  "date": "2026-12-09T20:00Z"
-},
-
-{
-  "id": "SD_2026121315",
-  "league": "SD",
-  "team": "Almería",
-  "opponent": "Albacete",
-  "arena": "UD Almería Stadium",
-  "city": "Albacete, Spain",
-  "date": "2026-12-13T20:00Z"
-},
-
-{
-  "id": "SD_2026121316",
-  "league": "SD",
-  "team": "Cádiz",
-  "opponent": "Sabadell",
-  "arena": "JP Financial Estadio",
-  "city": "Cádiz, Spain",
-  "date": "2026-12-13T20:00Z"
-},
-
-{
-  "id": "SD_2026121317",
-  "league": "SD",
-  "team": "Córdoba",
-  "opponent": "Castellón",
-  "arena": "Estadio Bahrain Victorious Nuevo Arcángel de Córdoba",
-  "city": "Córdoba, Spain",
-  "date": "2026-12-13T20:00Z"
-},
-
-{
-  "id": "SD_2026121318",
+  "id": "SD_2027010201",
   "league": "SD",
   "team": "Eibar",
-  "opponent": "Real Sporting Gijón",
+  "opponent": "Real Sociedad B",
   "arena": "Estadio Municipal de Ipurúa",
   "city": "Gipuzkoa, Spain",
-  "date": "2026-12-13T20:00Z"
+  "date": "2027-01-02T13:00Z"
 },
 
 {
-  "id": "SD_2026121319",
+  "id": "SD_2027010202",
   "league": "SD",
-  "team": "Eldense",
-  "opponent": "Andorra",
-  "arena": "Estadio Municipal Nuevo Pepico Amat",
-  "city": "Alicante, Spain",
-  "date": "2026-12-13T20:00Z"
+  "team": "Girona",
+  "opponent": "Sabadell",
+  "arena": "Estadi Municipal de Montilivi",
+  "city": "Girona, Spain",
+  "date": "2027-01-02T15:15Z"
 },
 
 {
-  "id": "SD_2026121320",
-  "league": "SD",
-  "team": "Granada",
-  "opponent": "Girona",
-  "arena": "Nuevo Estadio de Los Cármenes",
-  "city": "Granada, Spain",
-  "date": "2026-12-13T20:00Z"
-},
-
-{
-  "id": "SD_2026121321",
-  "league": "SD",
-  "team": "Las Palmas",
-  "opponent": "Celta Fortuna",
-  "arena": "Estadio de Gran Canaria",
-  "city": "Las Palmas, Spain",
-  "date": "2026-12-13T20:00Z"
-},
-
-{
-  "id": "SD_2026121322",
-  "league": "SD",
-  "team": "Leganés",
-  "opponent": "Ceuta",
-  "arena": "Estadio Ontime Butarque",
-  "city": "v",
-  "date": "2026-12-13T20:00Z"
-},
-
-{
-  "id": "SD_2026121323",
-  "league": "SD",
-  "team": "Mallorca",
-  "opponent": "Burgos",
-  "arena": "Estadi Mallorca Son Moix",
-  "city": "Palma, Illes Balears",
-  "date": "2026-12-13T20:00Z"
-},
-
-{
-  "id": "SD_2026121324",
-  "league": "SD",
-  "team": "Real Oviedo",
-  "opponent": "Real Sociedad B",
-  "arena": "Estadio Carlos Tartiere",
-  "city": "Oviedo, Asturias",
-  "date": "2026-12-13T20:00Z"
-},
-
-{
-  "id": "SD_2026121325",
+  "id": "SD_2027010203",
   "league": "SD",
   "team": "Real Valladolid",
-  "opponent": "Tenerife",
+  "opponent": "Burgos",
   "arena": "Estadio José Zorrilla",
   "city": "Valladolid, Castile and León",
-  "date": "2026-12-13T20:00Z"
+  "date": "2027-01-02T17:30Z"
 },
 
 {
-  "id": "SD_2026122026",
+  "id": "SD_2027010204",
+  "league": "SD",
+  "team": "Granada",
+  "opponent": "Almería",
+  "arena": "Nuevo Estadio de Los Cármenes",
+  "city": "Granada, Spain",
+  "date": "2027-01-02T20:00Z"
+},
+
+{
+  "id": "SD_2027010305",
+  "league": "SD",
+  "team": "Córdoba",
+  "opponent": "Andorra",
+  "arena": "Estadio Bahrain Victorious Nuevo Arcángel de Córdoba",
+  "city": "Córdoba, Spain",
+  "date": "2027-01-03T13:00Z"
+},
+
+{
+  "id": "SD_2027010306",
+  "league": "SD",
+  "team": "Cádiz",
+  "opponent": "Albacete",
+  "arena": "JP Financial Estadio",
+  "city": "Cádiz, Spain",
+  "date": "2027-01-03T15:15Z"
+},
+
+{
+  "id": "SD_2027010307",
+  "league": "SD",
+  "team": "Las Palmas",
+  "opponent": "Tenerife",
+  "arena": "Estadio de Gran Canaria",
+  "city": "Las Palmas, Spain",
+  "date": "2027-01-03T17:30Z"
+},
+
+{
+  "id": "SD_2027010308",
+  "league": "SD",
+  "team": "Real Oviedo",
+  "opponent": "Castellón",
+  "arena": "Estadio Carlos Tartiere",
+  "city": "Oviedo, Asturias",
+  "date": "2027-01-03T17:30Z"
+},
+
+{
+  "id": "SD_2027010309",
+  "league": "SD",
+  "team": "Mallorca",
+  "opponent": "Real Sporting Gijón",
+  "arena": "Estadi Mallorca Son Moix",
+  "city": "Palma, Illes Balears",
+  "date": "2027-01-03T20:00Z"
+},
+
+{
+  "id": "SD_2027010410",
+  "league": "SD",
+  "team": "Leganés",
+  "opponent": "Celta Fortuna",
+  "arena": "Estadio Ontime Butarque",
+  "city": "v",
+  "date": "2027-01-04T18:00Z"
+},
+
+{
+  "id": "SD_2027010411",
+  "league": "SD",
+  "team": "Eldense",
+  "opponent": "Ceuta",
+  "arena": "Estadio Municipal Nuevo Pepico Amat",
+  "city": "Alicante, Spain",
+  "date": "2027-01-04T20:00Z"
+},
+
+{
+  "id": "SD_2027011012",
   "league": "SD",
   "team": "Albacete",
-  "opponent": "Mallorca",
+  "opponent": "Andorra",
   "arena": "Estadio Carlos Belmonte",
   "city": "Albacete, Spain",
-  "date": "2026-12-20T20:00Z"
+  "date": "2027-01-10T20:00Z"
 },
 
 {
-  "id": "SD_2026122027",
+  "id": "SD_2027011013",
   "league": "SD",
   "team": "Almería",
-  "opponent": "Real Valladolid",
+  "opponent": "Las Palmas",
   "arena": "UD Almería Stadium",
   "city": "Albacete, Spain",
-  "date": "2026-12-20T20:00Z"
+  "date": "2027-01-10T20:00Z"
 },
 
 {
-  "id": "SD_2026122028",
-  "league": "SD",
-  "team": "Burgos",
-  "opponent": "Girona",
-  "arena": "Estadio Municipal El Plantío",
-  "city": "Burgos, Spain",
-  "date": "2026-12-20T20:00Z"
-},
-
-{
-  "id": "SD_2026122029",
+  "id": "SD_2027011014",
   "league": "SD",
   "team": "Castellón",
-  "opponent": "Granada",
+  "opponent": "Cádiz",
   "arena": "Estadio SkyFi Castalia",
   "city": "Castelló de la Plana, Spain",
-  "date": "2026-12-20T20:00Z"
+  "date": "2027-01-10T20:00Z"
 },
 
 {
-  "id": "SD_2026122030",
+  "id": "SD_2027011015",
   "league": "SD",
   "team": "Sabadell",
-  "opponent": "Las Palmas",
+  "opponent": "Real Valladolid",
   "arena": "Estadi Municipal de la Nova Creu Alta",
   "city": "Sabadell, Barcelona",
-  "date": "2026-12-20T20:00Z"
+  "date": "2027-01-10T20:00Z"
 },
 
 {
-  "id": "SD_2026122031",
+  "id": "SD_2027011016",
   "league": "SD",
   "team": "Ceuta",
-  "opponent": "Eibar",
+  "opponent": "Girona",
   "arena": "Estadio Municipal Alfonso Murube",
   "city": "Ceuta, Spain",
-  "date": "2026-12-20T20:00Z"
+  "date": "2027-01-10T20:00Z"
 },
 
 {
-  "id": "SD_2026122032",
+  "id": "SD_2027011017",
   "league": "SD",
-  "team": "Andorra",
-  "opponent": "Cádiz",
-  "arena": "L'Estadi de la FAF",
-  "city": "Andorra, Spain",
-  "date": "2026-12-20T20:00Z"
+  "team": "Leganés",
+  "opponent": "Eibar",
+  "arena": "Estadio Ontime Butarque",
+  "city": "v",
+  "date": "2027-01-10T20:00Z"
 },
 
 {
-  "id": "SD_2026122033",
+  "id": "SD_2027011018",
+  "league": "SD",
+  "team": "Mallorca",
+  "opponent": "Real Oviedo",
+  "arena": "Estadi Mallorca Son Moix",
+  "city": "Palma, Illes Balears",
+  "date": "2027-01-10T20:00Z"
+},
+
+{
+  "id": "SD_2027011019",
   "league": "SD",
   "team": "Celta Fortuna",
-  "opponent": "Eldense",
+  "opponent": "Granada",
   "arena": "Estadio Municipal de Balaídos",
   "city": "Pontevedra, Spain",
-  "date": "2026-12-20T20:00Z"
+  "date": "2027-01-10T20:00Z"
 },
 
 {
-  "id": "SD_2026122034",
+  "id": "SD_2027011020",
   "league": "SD",
   "team": "Real Sociedad B",
-  "opponent": "Córdoba",
+  "opponent": "Eldense",
   "arena": "Zubieta",
   "city": "Donostia / San Sebastián, Gipuzkoa",
-  "date": "2026-12-20T20:00Z"
+  "date": "2027-01-10T20:00Z"
 },
 
 {
-  "id": "SD_2026122035",
+  "id": "SD_2027011021",
   "league": "SD",
   "team": "Real Sporting Gijón",
-  "opponent": "Leganés",
+  "opponent": "Córdoba",
   "arena": "Estadio El Molinón",
   "city": "Gijón, Asturias",
-  "date": "2026-12-20T20:00Z"
+  "date": "2027-01-10T20:00Z"
 },
 
 {
-  "id": "SD_2026122036",
+  "id": "SD_2027011022",
   "league": "SD",
   "team": "Tenerife",
-  "opponent": "Real Oviedo",
+  "opponent": "Burgos",
   "arena": "Estadio Heliodoro Rodriguez Lopez",
   "city": "Santa Cruz de Tenerife",
-  "date": "2026-12-20T20:00Z"
+  "date": "2027-01-10T20:00Z"
+},
+
+{
+  "id": "SD_2027011723",
+  "league": "SD",
+  "team": "Burgos",
+  "opponent": "Real Sporting Gijón",
+  "arena": "Estadio Municipal El Plantío",
+  "city": "Burgos, Spain",
+  "date": "2027-01-17T20:00Z"
+},
+
+{
+  "id": "SD_2027011724",
+  "league": "SD",
+  "team": "Cádiz",
+  "opponent": "Mallorca",
+  "arena": "JP Financial Estadio",
+  "city": "Cádiz, Spain",
+  "date": "2027-01-17T20:00Z"
+},
+
+{
+  "id": "SD_2027011725",
+  "league": "SD",
+  "team": "Castellón",
+  "opponent": "Leganés",
+  "arena": "Estadio SkyFi Castalia",
+  "city": "Castelló de la Plana, Spain",
+  "date": "2027-01-17T20:00Z"
+},
+
+{
+  "id": "SD_2027011726",
+  "league": "SD",
+  "team": "Córdoba",
+  "opponent": "Sabadell",
+  "arena": "Estadio Bahrain Victorious Nuevo Arcángel de Córdoba",
+  "city": "Córdoba, Spain",
+  "date": "2027-01-17T20:00Z"
+},
+
+{
+  "id": "SD_2027011727",
+  "league": "SD",
+  "team": "Eibar",
+  "opponent": "Celta Fortuna",
+  "arena": "Estadio Municipal de Ipurúa",
+  "city": "Gipuzkoa, Spain",
+  "date": "2027-01-17T20:00Z"
+},
+
+{
+  "id": "SD_2027011728",
+  "league": "SD",
+  "team": "Eldense",
+  "opponent": "Albacete",
+  "arena": "Estadio Municipal Nuevo Pepico Amat",
+  "city": "Alicante, Spain",
+  "date": "2027-01-17T20:00Z"
+},
+
+{
+  "id": "SD_2027011729",
+  "league": "SD",
+  "team": "Andorra",
+  "opponent": "Tenerife",
+  "arena": "L'Estadi de la FAF",
+  "city": "Andorra, Spain",
+  "date": "2027-01-17T20:00Z"
+},
+
+{
+  "id": "SD_2027011730",
+  "league": "SD",
+  "team": "Granada",
+  "opponent": "Real Sociedad B",
+  "arena": "Nuevo Estadio de Los Cármenes",
+  "city": "Granada, Spain",
+  "date": "2027-01-17T20:00Z"
+},
+
+{
+  "id": "SD_2027011731",
+  "league": "SD",
+  "team": "Las Palmas",
+  "opponent": "Girona",
+  "arena": "Estadio de Gran Canaria",
+  "city": "Las Palmas, Spain",
+  "date": "2027-01-17T20:00Z"
+},
+
+{
+  "id": "SD_2027011732",
+  "league": "SD",
+  "team": "Real Oviedo",
+  "opponent": "Almería",
+  "arena": "Estadio Carlos Tartiere",
+  "city": "Oviedo, Asturias",
+  "date": "2027-01-17T20:00Z"
+},
+
+{
+  "id": "SD_2027011733",
+  "league": "SD",
+  "team": "Real Valladolid",
+  "opponent": "Ceuta",
+  "arena": "Estadio José Zorrilla",
+  "city": "Valladolid, Castile and León",
+  "date": "2027-01-17T20:00Z"
+},
+
+{
+  "id": "SD_2027012434",
+  "league": "SD",
+  "team": "Albacete",
+  "opponent": "Granada",
+  "arena": "Estadio Carlos Belmonte",
+  "city": "Albacete, Spain",
+  "date": "2027-01-24T20:00Z"
+},
+
+{
+  "id": "SD_2027012435",
+  "league": "SD",
+  "team": "Almería",
+  "opponent": "Córdoba",
+  "arena": "UD Almería Stadium",
+  "city": "Albacete, Spain",
+  "date": "2027-01-24T20:00Z"
+},
+
+{
+  "id": "SD_2027012436",
+  "league": "SD",
+  "team": "Cádiz",
+  "opponent": "Eldense",
+  "arena": "JP Financial Estadio",
+  "city": "Cádiz, Spain",
+  "date": "2027-01-24T20:00Z"
+},
+
+{
+  "id": "SD_2027012437",
+  "league": "SD",
+  "team": "Sabadell",
+  "opponent": "Ceuta",
+  "arena": "Estadi Municipal de la Nova Creu Alta",
+  "city": "Sabadell, Barcelona",
+  "date": "2027-01-24T20:00Z"
+},
+
+{
+  "id": "SD_2027012438",
+  "league": "SD",
+  "team": "Girona",
+  "opponent": "Real Oviedo",
+  "arena": "Estadi Municipal de Montilivi",
+  "city": "Girona, Spain",
+  "date": "2027-01-24T20:00Z"
+},
+
+{
+  "id": "SD_2027012439",
+  "league": "SD",
+  "team": "Leganés",
+  "opponent": "Real Valladolid",
+  "arena": "Estadio Ontime Butarque",
+  "city": "v",
+  "date": "2027-01-24T20:00Z"
+},
+
+{
+  "id": "SD_2027012440",
+  "league": "SD",
+  "team": "Mallorca",
+  "opponent": "Andorra",
+  "arena": "Estadi Mallorca Son Moix",
+  "city": "Palma, Illes Balears",
+  "date": "2027-01-24T20:00Z"
+},
+
+{
+  "id": "SD_2027012441",
+  "league": "SD",
+  "team": "Celta Fortuna",
+  "opponent": "Burgos",
+  "arena": "Estadio Municipal de Balaídos",
+  "city": "Pontevedra, Spain",
+  "date": "2027-01-24T20:00Z"
+},
+
+{
+  "id": "SD_2027012442",
+  "league": "SD",
+  "team": "Real Sociedad B",
+  "opponent": "Las Palmas",
+  "arena": "Zubieta",
+  "city": "Donostia / San Sebastián, Gipuzkoa",
+  "date": "2027-01-24T20:00Z"
+},
+
+{
+  "id": "SD_2027012443",
+  "league": "SD",
+  "team": "Real Sporting Gijón",
+  "opponent": "Castellón",
+  "arena": "Estadio El Molinón",
+  "city": "Gijón, Asturias",
+  "date": "2027-01-24T20:00Z"
+},
+
+{
+  "id": "SD_2027012444",
+  "league": "SD",
+  "team": "Tenerife",
+  "opponent": "Eibar",
+  "arena": "Estadio Heliodoro Rodriguez Lopez",
+  "city": "Santa Cruz de Tenerife",
+  "date": "2027-01-24T20:00Z"
+},
+
+{
+  "id": "SD_2027013145",
+  "league": "SD",
+  "team": "Burgos",
+  "opponent": "Leganés",
+  "arena": "Estadio Municipal El Plantío",
+  "city": "Burgos, Spain",
+  "date": "2027-01-31T20:00Z"
+},
+
+{
+  "id": "SD_2027013146",
+  "league": "SD",
+  "team": "Ceuta",
+  "opponent": "Tenerife",
+  "arena": "Estadio Municipal Alfonso Murube",
+  "city": "Ceuta, Spain",
+  "date": "2027-01-31T20:00Z"
+},
+
+{
+  "id": "SD_2027013147",
+  "league": "SD",
+  "team": "Córdoba",
+  "opponent": "Mallorca",
+  "arena": "Estadio Bahrain Victorious Nuevo Arcángel de Córdoba",
+  "city": "Córdoba, Spain",
+  "date": "2027-01-31T20:00Z"
+},
+
+{
+  "id": "SD_2027013148",
+  "league": "SD",
+  "team": "Eibar",
+  "opponent": "Albacete",
+  "arena": "Estadio Municipal de Ipurúa",
+  "city": "Gipuzkoa, Spain",
+  "date": "2027-01-31T20:00Z"
+},
+
+{
+  "id": "SD_2027013149",
+  "league": "SD",
+  "team": "Eldense",
+  "opponent": "Castellón",
+  "arena": "Estadio Municipal Nuevo Pepico Amat",
+  "city": "Alicante, Spain",
+  "date": "2027-01-31T20:00Z"
+},
+
+{
+  "id": "SD_2027013150",
+  "league": "SD",
+  "team": "Andorra",
+  "opponent": "Almería",
+  "arena": "L'Estadi de la FAF",
+  "city": "Andorra, Spain",
+  "date": "2027-01-31T20:00Z"
+},
+
+{
+  "id": "SD_2027013151",
+  "league": "SD",
+  "team": "Girona",
+  "opponent": "Real Sociedad B",
+  "arena": "Estadi Municipal de Montilivi",
+  "city": "Girona, Spain",
+  "date": "2027-01-31T20:00Z"
+},
+
+{
+  "id": "SD_2027013152",
+  "league": "SD",
+  "team": "Granada",
+  "opponent": "Sabadell",
+  "arena": "Nuevo Estadio de Los Cármenes",
+  "city": "Granada, Spain",
+  "date": "2027-01-31T20:00Z"
+},
+
+{
+  "id": "SD_2027013153",
+  "league": "SD",
+  "team": "Las Palmas",
+  "opponent": "Real Sporting Gijón",
+  "arena": "Estadio de Gran Canaria",
+  "city": "Las Palmas, Spain",
+  "date": "2027-01-31T20:00Z"
+},
+
+{
+  "id": "SD_2027013154",
+  "league": "SD",
+  "team": "Real Oviedo",
+  "opponent": "Cádiz",
+  "arena": "Estadio Carlos Tartiere",
+  "city": "Oviedo, Asturias",
+  "date": "2027-01-31T20:00Z"
+},
+
+{
+  "id": "SD_2027013155",
+  "league": "SD",
+  "team": "Real Valladolid",
+  "opponent": "Celta Fortuna",
+  "arena": "Estadio José Zorrilla",
+  "city": "Valladolid, Castile and León",
+  "date": "2027-01-31T20:00Z"
+},
+
+{
+  "id": "SD_2027020701",
+  "league": "SD",
+  "team": "Albacete",
+  "opponent": "Real Valladolid",
+  "arena": "Estadio Carlos Belmonte",
+  "city": "Albacete, Spain",
+  "date": "2027-02-07T20:00Z"
+},
+
+{
+  "id": "SD_2027020702",
+  "league": "SD",
+  "team": "Almería",
+  "opponent": "Eibar",
+  "arena": "UD Almería Stadium",
+  "city": "Albacete, Spain",
+  "date": "2027-02-07T20:00Z"
+},
+
+{
+  "id": "SD_2027020703",
+  "league": "SD",
+  "team": "Castellón",
+  "opponent": "Las Palmas",
+  "arena": "Estadio SkyFi Castalia",
+  "city": "Castelló de la Plana, Spain",
+  "date": "2027-02-07T20:00Z"
+},
+
+{
+  "id": "SD_2027020704",
+  "league": "SD",
+  "team": "Sabadell",
+  "opponent": "Burgos",
+  "arena": "Estadi Municipal de la Nova Creu Alta",
+  "city": "Sabadell, Barcelona",
+  "date": "2027-02-07T20:00Z"
+},
+
+{
+  "id": "SD_2027020705",
+  "league": "SD",
+  "team": "Córdoba",
+  "opponent": "Cádiz",
+  "arena": "Estadio Bahrain Victorious Nuevo Arcángel de Córdoba",
+  "city": "Córdoba, Spain",
+  "date": "2027-02-07T20:00Z"
+},
+
+{
+  "id": "SD_2027020706",
+  "league": "SD",
+  "team": "Leganés",
+  "opponent": "Real Oviedo",
+  "arena": "Estadio Ontime Butarque",
+  "city": "v",
+  "date": "2027-02-07T20:00Z"
+},
+
+{
+  "id": "SD_2027020707",
+  "league": "SD",
+  "team": "Mallorca",
+  "opponent": "Eldense",
+  "arena": "Estadi Mallorca Son Moix",
+  "city": "Palma, Illes Balears",
+  "date": "2027-02-07T20:00Z"
+},
+
+{
+  "id": "SD_2027020708",
+  "league": "SD",
+  "team": "Celta Fortuna",
+  "opponent": "Girona",
+  "arena": "Estadio Municipal de Balaídos",
+  "city": "Pontevedra, Spain",
+  "date": "2027-02-07T20:00Z"
+},
+
+{
+  "id": "SD_2027020709",
+  "league": "SD",
+  "team": "Real Sociedad B",
+  "opponent": "Andorra",
+  "arena": "Zubieta",
+  "city": "Donostia / San Sebastián, Gipuzkoa",
+  "date": "2027-02-07T20:00Z"
+},
+
+{
+  "id": "SD_2027020710",
+  "league": "SD",
+  "team": "Real Sporting Gijón",
+  "opponent": "Ceuta",
+  "arena": "Estadio El Molinón",
+  "city": "Gijón, Asturias",
+  "date": "2027-02-07T20:00Z"
+},
+
+{
+  "id": "SD_2027020711",
+  "league": "SD",
+  "team": "Tenerife",
+  "opponent": "Granada",
+  "arena": "Estadio Heliodoro Rodriguez Lopez",
+  "city": "Santa Cruz de Tenerife",
+  "date": "2027-02-07T20:00Z"
+},
+
+{
+  "id": "SD_2027021412",
+  "league": "SD",
+  "team": "Albacete",
+  "opponent": "Castellón",
+  "arena": "Estadio Carlos Belmonte",
+  "city": "Albacete, Spain",
+  "date": "2027-02-14T20:00Z"
+},
+
+{
+  "id": "SD_2027021413",
+  "league": "SD",
+  "team": "Burgos",
+  "opponent": "Almería",
+  "arena": "Estadio Municipal El Plantío",
+  "city": "Burgos, Spain",
+  "date": "2027-02-14T20:00Z"
+},
+
+{
+  "id": "SD_2027021414",
+  "league": "SD",
+  "team": "Cádiz",
+  "opponent": "Real Sociedad B",
+  "arena": "JP Financial Estadio",
+  "city": "Cádiz, Spain",
+  "date": "2027-02-14T20:00Z"
+},
+
+{
+  "id": "SD_2027021415",
+  "league": "SD",
+  "team": "Ceuta",
+  "opponent": "Mallorca",
+  "arena": "Estadio Municipal Alfonso Murube",
+  "city": "Ceuta, Spain",
+  "date": "2027-02-14T20:00Z"
+},
+
+{
+  "id": "SD_2027021416",
+  "league": "SD",
+  "team": "Eldense",
+  "opponent": "Tenerife",
+  "arena": "Estadio Municipal Nuevo Pepico Amat",
+  "city": "Alicante, Spain",
+  "date": "2027-02-14T20:00Z"
+},
+
+{
+  "id": "SD_2027021417",
+  "league": "SD",
+  "team": "Andorra",
+  "opponent": "Celta Fortuna",
+  "arena": "L'Estadi de la FAF",
+  "city": "Andorra, Spain",
+  "date": "2027-02-14T20:00Z"
+},
+
+{
+  "id": "SD_2027021418",
+  "league": "SD",
+  "team": "Girona",
+  "opponent": "Córdoba",
+  "arena": "Estadi Municipal de Montilivi",
+  "city": "Girona, Spain",
+  "date": "2027-02-14T20:00Z"
+},
+
+{
+  "id": "SD_2027021419",
+  "league": "SD",
+  "team": "Granada",
+  "opponent": "Leganés",
+  "arena": "Nuevo Estadio de Los Cármenes",
+  "city": "Granada, Spain",
+  "date": "2027-02-14T20:00Z"
+},
+
+{
+  "id": "SD_2027021420",
+  "league": "SD",
+  "team": "Las Palmas",
+  "opponent": "Eibar",
+  "arena": "Estadio de Gran Canaria",
+  "city": "Las Palmas, Spain",
+  "date": "2027-02-14T20:00Z"
+},
+
+{
+  "id": "SD_2027021421",
+  "league": "SD",
+  "team": "Real Oviedo",
+  "opponent": "Sabadell",
+  "arena": "Estadio Carlos Tartiere",
+  "city": "Oviedo, Asturias",
+  "date": "2027-02-14T20:00Z"
+},
+
+{
+  "id": "SD_2027021422",
+  "league": "SD",
+  "team": "Real Valladolid",
+  "opponent": "Real Sporting Gijón",
+  "arena": "Estadio José Zorrilla",
+  "city": "Valladolid, Castile and León",
+  "date": "2027-02-14T20:00Z"
+},
+
+{
+  "id": "SD_2027022123",
+  "league": "SD",
+  "team": "Almería",
+  "opponent": "Ceuta",
+  "arena": "UD Almería Stadium",
+  "city": "Albacete, Spain",
+  "date": "2027-02-21T20:00Z"
+},
+
+{
+  "id": "SD_2027022124",
+  "league": "SD",
+  "team": "Castellón",
+  "opponent": "Girona",
+  "arena": "Estadio SkyFi Castalia",
+  "city": "Castelló de la Plana, Spain",
+  "date": "2027-02-21T20:00Z"
+},
+
+{
+  "id": "SD_2027022125",
+  "league": "SD",
+  "team": "Sabadell",
+  "opponent": "Eldense",
+  "arena": "Estadi Municipal de la Nova Creu Alta",
+  "city": "Sabadell, Barcelona",
+  "date": "2027-02-21T20:00Z"
+},
+
+{
+  "id": "SD_2027022126",
+  "league": "SD",
+  "team": "Córdoba",
+  "opponent": "Burgos",
+  "arena": "Estadio Bahrain Victorious Nuevo Arcángel de Córdoba",
+  "city": "Córdoba, Spain",
+  "date": "2027-02-21T20:00Z"
+},
+
+{
+  "id": "SD_2027022127",
+  "league": "SD",
+  "team": "Eibar",
+  "opponent": "Real Oviedo",
+  "arena": "Estadio Municipal de Ipurúa",
+  "city": "Gipuzkoa, Spain",
+  "date": "2027-02-21T20:00Z"
+},
+
+{
+  "id": "SD_2027022128",
+  "league": "SD",
+  "team": "Leganés",
+  "opponent": "Cádiz",
+  "arena": "Estadio Ontime Butarque",
+  "city": "v",
+  "date": "2027-02-21T20:00Z"
+},
+
+{
+  "id": "SD_2027022129",
+  "league": "SD",
+  "team": "Mallorca",
+  "opponent": "Granada",
+  "arena": "Estadi Mallorca Son Moix",
+  "city": "Palma, Illes Balears",
+  "date": "2027-02-21T20:00Z"
+},
+
+{
+  "id": "SD_2027022130",
+  "league": "SD",
+  "team": "Celta Fortuna",
+  "opponent": "Las Palmas",
+  "arena": "Estadio Municipal de Balaídos",
+  "city": "Pontevedra, Spain",
+  "date": "2027-02-21T20:00Z"
+},
+
+{
+  "id": "SD_2027022131",
+  "league": "SD",
+  "team": "Real Sociedad B",
+  "opponent": "Real Valladolid",
+  "arena": "Zubieta",
+  "city": "Donostia / San Sebastián, Gipuzkoa",
+  "date": "2027-02-21T20:00Z"
+},
+
+{
+  "id": "SD_2027022132",
+  "league": "SD",
+  "team": "Real Sporting Gijón",
+  "opponent": "Andorra",
+  "arena": "Estadio El Molinón",
+  "city": "Gijón, Asturias",
+  "date": "2027-02-21T20:00Z"
+},
+
+{
+  "id": "SD_2027022133",
+  "league": "SD",
+  "team": "Tenerife",
+  "opponent": "Albacete",
+  "arena": "Estadio Heliodoro Rodriguez Lopez",
+  "city": "Santa Cruz de Tenerife",
+  "date": "2027-02-21T20:00Z"
+},
+
+{
+  "id": "SD_2027022834",
+  "league": "SD",
+  "team": "Albacete",
+  "opponent": "Burgos",
+  "arena": "Estadio Carlos Belmonte",
+  "city": "Albacete, Spain",
+  "date": "2027-02-28T20:00Z"
+},
+
+{
+  "id": "SD_2027022835",
+  "league": "SD",
+  "team": "Cádiz",
+  "opponent": "Almería",
+  "arena": "JP Financial Estadio",
+  "city": "Cádiz, Spain",
+  "date": "2027-02-28T20:00Z"
+},
+
+{
+  "id": "SD_2027022836",
+  "league": "SD",
+  "team": "Castellón",
+  "opponent": "Andorra",
+  "arena": "Estadio SkyFi Castalia",
+  "city": "Castelló de la Plana, Spain",
+  "date": "2027-02-28T20:00Z"
+},
+
+{
+  "id": "SD_2027022837",
+  "league": "SD",
+  "team": "Ceuta",
+  "opponent": "Leganés",
+  "arena": "Estadio Municipal Alfonso Murube",
+  "city": "Ceuta, Spain",
+  "date": "2027-02-28T20:00Z"
+},
+
+{
+  "id": "SD_2027022838",
+  "league": "SD",
+  "team": "Eldense",
+  "opponent": "Celta Fortuna",
+  "arena": "Estadio Municipal Nuevo Pepico Amat",
+  "city": "Alicante, Spain",
+  "date": "2027-02-28T20:00Z"
+},
+
+{
+  "id": "SD_2027022839",
+  "league": "SD",
+  "team": "Girona",
+  "opponent": "Real Sporting Gijón",
+  "arena": "Estadi Municipal de Montilivi",
+  "city": "Girona, Spain",
+  "date": "2027-02-28T20:00Z"
+},
+
+{
+  "id": "SD_2027022840",
+  "league": "SD",
+  "team": "Granada",
+  "opponent": "Córdoba",
+  "arena": "Nuevo Estadio de Los Cármenes",
+  "city": "Granada, Spain",
+  "date": "2027-02-28T20:00Z"
+},
+
+{
+  "id": "SD_2027022841",
+  "league": "SD",
+  "team": "Las Palmas",
+  "opponent": "Sabadell",
+  "arena": "Estadio de Gran Canaria",
+  "city": "Las Palmas, Spain",
+  "date": "2027-02-28T20:00Z"
+},
+
+{
+  "id": "SD_2027022842",
+  "league": "SD",
+  "team": "Mallorca",
+  "opponent": "Real Sociedad B",
+  "arena": "Estadi Mallorca Son Moix",
+  "city": "Palma, Illes Balears",
+  "date": "2027-02-28T20:00Z"
+},
+
+{
+  "id": "SD_2027022843",
+  "league": "SD",
+  "team": "Real Oviedo",
+  "opponent": "Tenerife",
+  "arena": "Estadio Carlos Tartiere",
+  "city": "Oviedo, Asturias",
+  "date": "2027-02-28T20:00Z"
+},
+
+{
+  "id": "SD_2027022844",
+  "league": "SD",
+  "team": "Real Valladolid",
+  "opponent": "Eibar",
+  "arena": "Estadio José Zorrilla",
+  "city": "Valladolid, Castile and León",
+  "date": "2027-02-28T20:00Z"
+},
+
+{
+  "id": "SD_2027030701",
+  "league": "SD",
+  "team": "Almería",
+  "opponent": "Castellón",
+  "arena": "UD Almería Stadium",
+  "city": "Albacete, Spain",
+  "date": "2027-03-07T20:00Z"
+},
+
+{
+  "id": "SD_2027030702",
+  "league": "SD",
+  "team": "Burgos",
+  "opponent": "Mallorca",
+  "arena": "Estadio Municipal El Plantío",
+  "city": "Burgos, Spain",
+  "date": "2027-03-07T20:00Z"
+},
+
+{
+  "id": "SD_2027030703",
+  "league": "SD",
+  "team": "Sabadell",
+  "opponent": "Albacete",
+  "arena": "Estadi Municipal de la Nova Creu Alta",
+  "city": "Sabadell, Barcelona",
+  "date": "2027-03-07T20:00Z"
+},
+
+{
+  "id": "SD_2027030704",
+  "league": "SD",
+  "team": "Córdoba",
+  "opponent": "Real Valladolid",
+  "arena": "Estadio Bahrain Victorious Nuevo Arcángel de Córdoba",
+  "city": "Córdoba, Spain",
+  "date": "2027-03-07T20:00Z"
+},
+
+{
+  "id": "SD_2027030705",
+  "league": "SD",
+  "team": "Eibar",
+  "opponent": "Eldense",
+  "arena": "Estadio Municipal de Ipurúa",
+  "city": "Gipuzkoa, Spain",
+  "date": "2027-03-07T20:00Z"
+},
+
+{
+  "id": "SD_2027030706",
+  "league": "SD",
+  "team": "Andorra",
+  "opponent": "Girona",
+  "arena": "L'Estadi de la FAF",
+  "city": "Andorra, Spain",
+  "date": "2027-03-07T20:00Z"
+},
+
+{
+  "id": "SD_2027030707",
+  "league": "SD",
+  "team": "Las Palmas",
+  "opponent": "Granada",
+  "arena": "Estadio de Gran Canaria",
+  "city": "Las Palmas, Spain",
+  "date": "2027-03-07T20:00Z"
+},
+
+{
+  "id": "SD_2027030708",
+  "league": "SD",
+  "team": "Leganés",
+  "opponent": "Tenerife",
+  "arena": "Estadio Ontime Butarque",
+  "city": "v",
+  "date": "2027-03-07T20:00Z"
+},
+
+{
+  "id": "SD_2027030709",
+  "league": "SD",
+  "team": "Celta Fortuna",
+  "opponent": "Real Oviedo",
+  "arena": "Estadio Municipal de Balaídos",
+  "city": "Pontevedra, Spain",
+  "date": "2027-03-07T20:00Z"
+},
+
+{
+  "id": "SD_2027030710",
+  "league": "SD",
+  "team": "Real Sociedad B",
+  "opponent": "Ceuta",
+  "arena": "Zubieta",
+  "city": "Donostia / San Sebastián, Gipuzkoa",
+  "date": "2027-03-07T20:00Z"
+},
+
+{
+  "id": "SD_2027030711",
+  "league": "SD",
+  "team": "Real Sporting Gijón",
+  "opponent": "Cádiz",
+  "arena": "Estadio El Molinón",
+  "city": "Gijón, Asturias",
+  "date": "2027-03-07T20:00Z"
+},
+
+{
+  "id": "SD_2027031412",
+  "league": "SD",
+  "team": "Albacete",
+  "opponent": "Las Palmas",
+  "arena": "Estadio Carlos Belmonte",
+  "city": "Albacete, Spain",
+  "date": "2027-03-14T18:00Z"
+},
+
+{
+  "id": "SD_2027031413",
+  "league": "SD",
+  "team": "Cádiz",
+  "opponent": "Granada",
+  "arena": "JP Financial Estadio",
+  "city": "Cádiz, Spain",
+  "date": "2027-03-14T18:00Z"
+},
+
+{
+  "id": "SD_2027031414",
+  "league": "SD",
+  "team": "Castellón",
+  "opponent": "Celta Fortuna",
+  "arena": "Estadio SkyFi Castalia",
+  "city": "Castelló de la Plana, Spain",
+  "date": "2027-03-14T18:00Z"
+},
+
+{
+  "id": "SD_2027031415",
+  "league": "SD",
+  "team": "Ceuta",
+  "opponent": "Andorra",
+  "arena": "Estadio Municipal Alfonso Murube",
+  "city": "Ceuta, Spain",
+  "date": "2027-03-14T18:00Z"
+},
+
+{
+  "id": "SD_2027031416",
+  "league": "SD",
+  "team": "Eldense",
+  "opponent": "Real Sporting Gijón",
+  "arena": "Estadio Municipal Nuevo Pepico Amat",
+  "city": "Alicante, Spain",
+  "date": "2027-03-14T18:00Z"
+},
+
+{
+  "id": "SD_2027031417",
+  "league": "SD",
+  "team": "Girona",
+  "opponent": "Burgos",
+  "arena": "Estadi Municipal de Montilivi",
+  "city": "Girona, Spain",
+  "date": "2027-03-14T18:00Z"
+},
+
+{
+  "id": "SD_2027031418",
+  "league": "SD",
+  "team": "Mallorca",
+  "opponent": "Leganés",
+  "arena": "Estadi Mallorca Son Moix",
+  "city": "Palma, Illes Balears",
+  "date": "2027-03-14T18:00Z"
+},
+
+{
+  "id": "SD_2027031419",
+  "league": "SD",
+  "team": "Real Oviedo",
+  "opponent": "Córdoba",
+  "arena": "Estadio Carlos Tartiere",
+  "city": "Oviedo, Asturias",
+  "date": "2027-03-14T18:00Z"
+},
+
+{
+  "id": "SD_2027031420",
+  "league": "SD",
+  "team": "Real Sociedad B",
+  "opponent": "Eibar",
+  "arena": "Zubieta",
+  "city": "Donostia / San Sebastián, Gipuzkoa",
+  "date": "2027-03-14T18:00Z"
+},
+
+{
+  "id": "SD_2027031421",
+  "league": "SD",
+  "team": "Real Valladolid",
+  "opponent": "Almería",
+  "arena": "Estadio José Zorrilla",
+  "city": "Valladolid, Castile and León",
+  "date": "2027-03-14T18:00Z"
+},
+
+{
+  "id": "SD_2027031422",
+  "league": "SD",
+  "team": "Tenerife",
+  "opponent": "Sabadell",
+  "arena": "Estadio Heliodoro Rodriguez Lopez",
+  "city": "Santa Cruz de Tenerife",
+  "date": "2027-03-14T18:00Z"
+},
+
+{
+  "id": "SD_2027032123",
+  "league": "SD",
+  "team": "Almería",
+  "opponent": "Real Sociedad B",
+  "arena": "UD Almería Stadium",
+  "city": "Albacete, Spain",
+  "date": "2027-03-21T18:00Z"
+},
+
+{
+  "id": "SD_2027032124",
+  "league": "SD",
+  "team": "Burgos",
+  "opponent": "Tenerife",
+  "arena": "Estadio Municipal El Plantío",
+  "city": "Burgos, Spain",
+  "date": "2027-03-21T18:00Z"
+},
+
+{
+  "id": "SD_2027032125",
+  "league": "SD",
+  "team": "Sabadell",
+  "opponent": "Celta Fortuna",
+  "arena": "Estadi Municipal de la Nova Creu Alta",
+  "city": "Sabadell, Barcelona",
+  "date": "2027-03-21T18:00Z"
+},
+
+{
+  "id": "SD_2027032126",
+  "league": "SD",
+  "team": "Córdoba",
+  "opponent": "Eldense",
+  "arena": "Estadio Bahrain Victorious Nuevo Arcángel de Córdoba",
+  "city": "Córdoba, Spain",
+  "date": "2027-03-21T18:00Z"
+},
+
+{
+  "id": "SD_2027032127",
+  "league": "SD",
+  "team": "Eibar",
+  "opponent": "Ceuta",
+  "arena": "Estadio Municipal de Ipurúa",
+  "city": "Gipuzkoa, Spain",
+  "date": "2027-03-21T18:00Z"
+},
+
+{
+  "id": "SD_2027032128",
+  "league": "SD",
+  "team": "Andorra",
+  "opponent": "Albacete",
+  "arena": "L'Estadi de la FAF",
+  "city": "Andorra, Spain",
+  "date": "2027-03-21T18:00Z"
+},
+
+{
+  "id": "SD_2027032129",
+  "league": "SD",
+  "team": "Granada",
+  "opponent": "Castellón",
+  "arena": "Nuevo Estadio de Los Cármenes",
+  "city": "Granada, Spain",
+  "date": "2027-03-21T18:00Z"
+},
+
+{
+  "id": "SD_2027032130",
+  "league": "SD",
+  "team": "Las Palmas",
+  "opponent": "Real Oviedo",
+  "arena": "Estadio de Gran Canaria",
+  "city": "Las Palmas, Spain",
+  "date": "2027-03-21T18:00Z"
+},
+
+{
+  "id": "SD_2027032131",
+  "league": "SD",
+  "team": "Leganés",
+  "opponent": "Girona",
+  "arena": "Estadio Ontime Butarque",
+  "city": "v",
+  "date": "2027-03-21T18:00Z"
+},
+
+{
+  "id": "SD_2027032132",
+  "league": "SD",
+  "team": "Real Valladolid",
+  "opponent": "Cádiz",
+  "arena": "Estadio José Zorrilla",
+  "city": "Valladolid, Castile and León",
+  "date": "2027-03-21T18:00Z"
+},
+
+{
+  "id": "SD_2027032133",
+  "league": "SD",
+  "team": "Real Sporting Gijón",
+  "opponent": "Mallorca",
+  "arena": "Estadio El Molinón",
+  "city": "Gijón, Asturias",
+  "date": "2027-03-21T18:00Z"
+},
+
+{
+  "id": "SD_2027032834",
+  "league": "SD",
+  "team": "Albacete",
+  "opponent": "Almería",
+  "arena": "Estadio Carlos Belmonte",
+  "city": "Albacete, Spain",
+  "date": "2027-03-28T18:00Z"
+},
+
+{
+  "id": "SD_2027032835",
+  "league": "SD",
+  "team": "Castellón",
+  "opponent": "Córdoba",
+  "arena": "Estadio SkyFi Castalia",
+  "city": "Castelló de la Plana, Spain",
+  "date": "2027-03-28T18:00Z"
+},
+
+{
+  "id": "SD_2027032836",
+  "league": "SD",
+  "team": "Sabadell",
+  "opponent": "Mallorca",
+  "arena": "Estadi Municipal de la Nova Creu Alta",
+  "city": "Sabadell, Barcelona",
+  "date": "2027-03-28T18:00Z"
+},
+
+{
+  "id": "SD_2027032837",
+  "league": "SD",
+  "team": "Ceuta",
+  "opponent": "Granada",
+  "arena": "Estadio Municipal Alfonso Murube",
+  "city": "Ceuta, Spain",
+  "date": "2027-03-28T18:00Z"
+},
+
+{
+  "id": "SD_2027032838",
+  "league": "SD",
+  "team": "Eibar",
+  "opponent": "Andorra",
+  "arena": "Estadio Municipal de Ipurúa",
+  "city": "Gipuzkoa, Spain",
+  "date": "2027-03-28T18:00Z"
+},
+
+{
+  "id": "SD_2027032839",
+  "league": "SD",
+  "team": "Eldense",
+  "opponent": "Leganés",
+  "arena": "Estadio Municipal Nuevo Pepico Amat",
+  "city": "Alicante, Spain",
+  "date": "2027-03-28T18:00Z"
+},
+
+{
+  "id": "SD_2027032840",
+  "league": "SD",
+  "team": "Girona",
+  "opponent": "Cádiz",
+  "arena": "Estadi Municipal de Montilivi",
+  "city": "Girona, Spain",
+  "date": "2027-03-28T18:00Z"
+},
+
+{
+  "id": "SD_2027032841",
+  "league": "SD",
+  "team": "Celta Fortuna",
+  "opponent": "Real Sporting Gijón",
+  "arena": "Estadio Municipal de Balaídos",
+  "city": "Pontevedra, Spain",
+  "date": "2027-03-28T18:00Z"
+},
+
+{
+  "id": "SD_2027032842",
+  "league": "SD",
+  "team": "Real Oviedo",
+  "opponent": "Real Valladolid",
+  "arena": "Estadio Carlos Tartiere",
+  "city": "Oviedo, Asturias",
+  "date": "2027-03-28T18:00Z"
+},
+
+{
+  "id": "SD_2027032843",
+  "league": "SD",
+  "team": "Real Sociedad B",
+  "opponent": "Burgos",
+  "arena": "Zubieta",
+  "city": "Donostia / San Sebastián, Gipuzkoa",
+  "date": "2027-03-28T18:00Z"
+},
+
+{
+  "id": "SD_2027032844",
+  "league": "SD",
+  "team": "Tenerife",
+  "opponent": "Las Palmas",
+  "arena": "Estadio Heliodoro Rodriguez Lopez",
+  "city": "Santa Cruz de Tenerife",
+  "date": "2027-03-28T18:00Z"
+},
+
+{
+  "id": "SD_2027040401",
+  "league": "SD",
+  "team": "Burgos",
+  "opponent": "Real Oviedo",
+  "arena": "Estadio Municipal El Plantío",
+  "city": "Burgos, Spain",
+  "date": "2027-04-04T18:00Z"
+},
+
+{
+  "id": "SD_2027040402",
+  "league": "SD",
+  "team": "Cádiz",
+  "opponent": "Castellón",
+  "arena": "JP Financial Estadio",
+  "city": "Cádiz, Spain",
+  "date": "2027-04-04T18:00Z"
+},
+
+{
+  "id": "SD_2027040403",
+  "league": "SD",
+  "team": "Córdoba",
+  "opponent": "Celta Fortuna",
+  "arena": "Estadio Bahrain Victorious Nuevo Arcángel de Córdoba",
+  "city": "Córdoba, Spain",
+  "date": "2027-04-04T18:00Z"
+},
+
+{
+  "id": "SD_2027040404",
+  "league": "SD",
+  "team": "Andorra",
+  "opponent": "Eldense",
+  "arena": "L'Estadi de la FAF",
+  "city": "Andorra, Spain",
+  "date": "2027-04-04T18:00Z"
+},
+
+{
+  "id": "SD_2027040405",
+  "league": "SD",
+  "team": "Granada",
+  "opponent": "Eibar",
+  "arena": "Nuevo Estadio de Los Cármenes",
+  "city": "Granada, Spain",
+  "date": "2027-04-04T18:00Z"
+},
+
+{
+  "id": "SD_2027040406",
+  "league": "SD",
+  "team": "Las Palmas",
+  "opponent": "Ceuta",
+  "arena": "Estadio de Gran Canaria",
+  "city": "Las Palmas, Spain",
+  "date": "2027-04-04T18:00Z"
+},
+
+{
+  "id": "SD_2027040407",
+  "league": "SD",
+  "team": "Leganés",
+  "opponent": "Almería",
+  "arena": "Estadio Ontime Butarque",
+  "city": "v",
+  "date": "2027-04-04T18:00Z"
+},
+
+{
+  "id": "SD_2027040408",
+  "league": "SD",
+  "team": "Mallorca",
+  "opponent": "Girona",
+  "arena": "Estadi Mallorca Son Moix",
+  "city": "Palma, Illes Balears",
+  "date": "2027-04-04T18:00Z"
+},
+
+{
+  "id": "SD_2027040409",
+  "league": "SD",
+  "team": "Real Sociedad B",
+  "opponent": "Albacete",
+  "arena": "Zubieta",
+  "city": "Donostia / San Sebastián, Gipuzkoa",
+  "date": "2027-04-04T18:00Z"
+},
+
+{
+  "id": "SD_2027040410",
+  "league": "SD",
+  "team": "Real Valladolid",
+  "opponent": "Sabadell",
+  "arena": "Estadio José Zorrilla",
+  "city": "Valladolid, Castile and León",
+  "date": "2027-04-04T18:00Z"
+},
+
+{
+  "id": "SD_2027040411",
+  "league": "SD",
+  "team": "Real Sporting Gijón",
+  "opponent": "Tenerife",
+  "arena": "Estadio El Molinón",
+  "city": "Gijón, Asturias",
+  "date": "2027-04-04T18:00Z"
+},
+
+{
+  "id": "SD_2027041112",
+  "league": "SD",
+  "team": "Albacete",
+  "opponent": "Ceuta",
+  "arena": "Estadio Carlos Belmonte",
+  "city": "Albacete, Spain",
+  "date": "2027-04-11T18:00Z"
+},
+
+{
+  "id": "SD_2027041113",
+  "league": "SD",
+  "team": "Almería",
+  "opponent": "Tenerife",
+  "arena": "UD Almería Stadium",
+  "city": "Albacete, Spain",
+  "date": "2027-04-11T18:00Z"
+},
+
+{
+  "id": "SD_2027041114",
+  "league": "SD",
+  "team": "Castellón",
+  "opponent": "Burgos",
+  "arena": "Estadio SkyFi Castalia",
+  "city": "Castelló de la Plana, Spain",
+  "date": "2027-04-11T18:00Z"
+},
+
+{
+  "id": "SD_2027041115",
+  "league": "SD",
+  "team": "Sabadell",
+  "opponent": "Leganés",
+  "arena": "Estadi Municipal de la Nova Creu Alta",
+  "city": "Sabadell, Barcelona",
+  "date": "2027-04-11T18:00Z"
+},
+
+{
+  "id": "SD_2027041116",
+  "league": "SD",
+  "team": "Eibar",
+  "opponent": "Córdoba",
+  "arena": "Estadio Municipal de Ipurúa",
+  "city": "Gipuzkoa, Spain",
+  "date": "2027-04-11T18:00Z"
+},
+
+{
+  "id": "SD_2027041117",
+  "league": "SD",
+  "team": "Andorra",
+  "opponent": "Real Valladolid",
+  "arena": "L'Estadi de la FAF",
+  "city": "Andorra, Spain",
+  "date": "2027-04-11T18:00Z"
+},
+
+{
+  "id": "SD_2027041118",
+  "league": "SD",
+  "team": "Girona",
+  "opponent": "Granada",
+  "arena": "Estadi Municipal de Montilivi",
+  "city": "Girona, Spain",
+  "date": "2027-04-11T18:00Z"
+},
+
+{
+  "id": "SD_2027041119",
+  "league": "SD",
+  "team": "Las Palmas",
+  "opponent": "Mallorca",
+  "arena": "Estadio de Gran Canaria",
+  "city": "Las Palmas, Spain",
+  "date": "2027-04-11T18:00Z"
+},
+
+{
+  "id": "SD_2027041120",
+  "league": "SD",
+  "team": "Celta Fortuna",
+  "opponent": "Cádiz",
+  "arena": "Estadio Municipal de Balaídos",
+  "city": "Pontevedra, Spain",
+  "date": "2027-04-11T18:00Z"
+},
+
+{
+  "id": "SD_2027041121",
+  "league": "SD",
+  "team": "Real Oviedo",
+  "opponent": "Eldense",
+  "arena": "Estadio Carlos Tartiere",
+  "city": "Oviedo, Asturias",
+  "date": "2027-04-11T18:00Z"
+},
+
+{
+  "id": "SD_2027041122",
+  "league": "SD",
+  "team": "Real Sporting Gijón",
+  "opponent": "Real Sociedad B",
+  "arena": "Estadio El Molinón",
+  "city": "Gijón, Asturias",
+  "date": "2027-04-11T18:00Z"
+},
+
+{
+  "id": "SD_2027041823",
+  "league": "SD",
+  "team": "Cádiz",
+  "opponent": "Andorra",
+  "arena": "JP Financial Estadio",
+  "city": "Cádiz, Spain",
+  "date": "2027-04-18T18:00Z"
+},
+
+{
+  "id": "SD_2027041824",
+  "league": "SD",
+  "team": "Sabadell",
+  "opponent": "Real Sporting Gijón",
+  "arena": "Estadi Municipal de la Nova Creu Alta",
+  "city": "Sabadell, Barcelona",
+  "date": "2027-04-18T18:00Z"
+},
+
+{
+  "id": "SD_2027041825",
+  "league": "SD",
+  "team": "Ceuta",
+  "opponent": "Castellón",
+  "arena": "Estadio Municipal Alfonso Murube",
+  "city": "Ceuta, Spain",
+  "date": "2027-04-18T18:00Z"
+},
+
+{
+  "id": "SD_2027041826",
+  "league": "SD",
+  "team": "Córdoba",
+  "opponent": "Albacete",
+  "arena": "Estadio Bahrain Victorious Nuevo Arcángel de Córdoba",
+  "city": "Córdoba, Spain",
+  "date": "2027-04-18T18:00Z"
+},
+
+{
+  "id": "SD_2027041827",
+  "league": "SD",
+  "team": "Eldense",
+  "opponent": "Burgos",
+  "arena": "Estadio Municipal Nuevo Pepico Amat",
+  "city": "Alicante, Spain",
+  "date": "2027-04-18T18:00Z"
+},
+
+{
+  "id": "SD_2027041828",
+  "league": "SD",
+  "team": "Granada",
+  "opponent": "Real Oviedo",
+  "arena": "Nuevo Estadio de Los Cármenes",
+  "city": "Granada, Spain",
+  "date": "2027-04-18T18:00Z"
+},
+
+{
+  "id": "SD_2027041829",
+  "league": "SD",
+  "team": "Leganés",
+  "opponent": "Las Palmas",
+  "arena": "Estadio Ontime Butarque",
+  "city": "v",
+  "date": "2027-04-18T18:00Z"
+},
+
+{
+  "id": "SD_2027041830",
+  "league": "SD",
+  "team": "Mallorca",
+  "opponent": "Eibar",
+  "arena": "Estadi Mallorca Son Moix",
+  "city": "Palma, Illes Balears",
+  "date": "2027-04-18T18:00Z"
+},
+
+{
+  "id": "SD_2027041831",
+  "league": "SD",
+  "team": "Celta Fortuna",
+  "opponent": "Almería",
+  "arena": "Estadio Municipal de Balaídos",
+  "city": "Pontevedra, Spain",
+  "date": "2027-04-18T18:00Z"
+},
+
+{
+  "id": "SD_2027041832",
+  "league": "SD",
+  "team": "Real Valladolid",
+  "opponent": "Girona",
+  "arena": "Estadio José Zorrilla",
+  "city": "Valladolid, Castile and León",
+  "date": "2027-04-18T18:00Z"
+},
+
+{
+  "id": "SD_2027041833",
+  "league": "SD",
+  "team": "Tenerife",
+  "opponent": "Real Sociedad B",
+  "arena": "Estadio Heliodoro Rodriguez Lopez",
+  "city": "Santa Cruz de Tenerife",
+  "date": "2027-04-18T18:00Z"
+},
+
+{
+  "id": "SD_2027042534",
+  "league": "SD",
+  "team": "Albacete",
+  "opponent": "Leganés",
+  "arena": "Estadio Carlos Belmonte",
+  "city": "Albacete, Spain",
+  "date": "2027-04-25T18:00Z"
+},
+
+{
+  "id": "SD_2027042535",
+  "league": "SD",
+  "team": "Almería",
+  "opponent": "Granada",
+  "arena": "UD Almería Stadium",
+  "city": "Albacete, Spain",
+  "date": "2027-04-25T18:00Z"
+},
+
+{
+  "id": "SD_2027042536",
+  "league": "SD",
+  "team": "Burgos",
+  "opponent": "Real Valladolid",
+  "arena": "Estadio Municipal El Plantío",
+  "city": "Burgos, Spain",
+  "date": "2027-04-25T18:00Z"
+},
+
+{
+  "id": "SD_2027042537",
+  "league": "SD",
+  "team": "Castellón",
+  "opponent": "Mallorca",
+  "arena": "Estadio SkyFi Castalia",
+  "city": "Castelló de la Plana, Spain",
+  "date": "2027-04-25T18:00Z"
+},
+
+{
+  "id": "SD_2027042538",
+  "league": "SD",
+  "team": "Ceuta",
+  "opponent": "Eldense",
+  "arena": "Estadio Municipal Alfonso Murube",
+  "city": "Ceuta, Spain",
+  "date": "2027-04-25T18:00Z"
+},
+
+{
+  "id": "SD_2027042539",
+  "league": "SD",
+  "team": "Eibar",
+  "opponent": "Sabadell",
+  "arena": "Estadio Municipal de Ipurúa",
+  "city": "Gipuzkoa, Spain",
+  "date": "2027-04-25T18:00Z"
+},
+
+{
+  "id": "SD_2027042540",
+  "league": "SD",
+  "team": "Andorra",
+  "opponent": "Córdoba",
+  "arena": "L'Estadi de la FAF",
+  "city": "Andorra, Spain",
+  "date": "2027-04-25T18:00Z"
+},
+
+{
+  "id": "SD_2027042541",
+  "league": "SD",
+  "team": "Girona",
+  "opponent": "Tenerife",
+  "arena": "Estadi Municipal de Montilivi",
+  "city": "Girona, Spain",
+  "date": "2027-04-25T18:00Z"
+},
+
+{
+  "id": "SD_2027042542",
+  "league": "SD",
+  "team": "Las Palmas",
+  "opponent": "Cádiz",
+  "arena": "Estadio de Gran Canaria",
+  "city": "Las Palmas, Spain",
+  "date": "2027-04-25T18:00Z"
+},
+
+{
+  "id": "SD_2027042543",
+  "league": "SD",
+  "team": "Real Sociedad B",
+  "opponent": "Celta Fortuna",
+  "arena": "Zubieta",
+  "city": "Donostia / San Sebastián, Gipuzkoa",
+  "date": "2027-04-25T18:00Z"
+},
+
+{
+  "id": "SD_2027042544",
+  "league": "SD",
+  "team": "Real Sporting Gijón",
+  "opponent": "Real Oviedo",
+  "arena": "Estadio El Molinón",
+  "city": "Gijón, Asturias",
+  "date": "2027-04-25T18:00Z"
+},
+
+{
+  "id": "SD_2027050201",
+  "league": "SD",
+  "team": "Cádiz",
+  "opponent": "Eibar",
+  "arena": "JP Financial Estadio",
+  "city": "Cádiz, Spain",
+  "date": "2027-05-02T18:00Z"
+},
+
+{
+  "id": "SD_2027050202",
+  "league": "SD",
+  "team": "Sabadell",
+  "opponent": "Girona",
+  "arena": "Estadi Municipal de la Nova Creu Alta",
+  "city": "Sabadell, Barcelona",
+  "date": "2027-05-02T18:00Z"
+},
+
+{
+  "id": "SD_2027050203",
+  "league": "SD",
+  "team": "Córdoba",
+  "opponent": "Real Sociedad B",
+  "arena": "Estadio Bahrain Victorious Nuevo Arcángel de Córdoba",
+  "city": "Córdoba, Spain",
+  "date": "2027-05-02T18:00Z"
+},
+
+{
+  "id": "SD_2027050204",
+  "league": "SD",
+  "team": "Eldense",
+  "opponent": "Almería",
+  "arena": "Estadio Municipal Nuevo Pepico Amat",
+  "city": "Alicante, Spain",
+  "date": "2027-05-02T18:00Z"
+},
+
+{
+  "id": "SD_2027050205",
+  "league": "SD",
+  "team": "Andorra",
+  "opponent": "Las Palmas",
+  "arena": "L'Estadi de la FAF",
+  "city": "Andorra, Spain",
+  "date": "2027-05-02T18:00Z"
+},
+
+{
+  "id": "SD_2027050206",
+  "league": "SD",
+  "team": "Granada",
+  "opponent": "Burgos",
+  "arena": "Nuevo Estadio de Los Cármenes",
+  "city": "Granada, Spain",
+  "date": "2027-05-02T18:00Z"
+},
+
+{
+  "id": "SD_2027050207",
+  "league": "SD",
+  "team": "Leganés",
+  "opponent": "Real Sporting Gijón",
+  "arena": "Estadio Ontime Butarque",
+  "city": "v",
+  "date": "2027-05-02T18:00Z"
+},
+
+{
+  "id": "SD_2027050208",
+  "league": "SD",
+  "team": "Celta Fortuna",
+  "opponent": "Ceuta",
+  "arena": "Estadio Municipal de Balaídos",
+  "city": "Pontevedra, Spain",
+  "date": "2027-05-02T18:00Z"
+},
+
+{
+  "id": "SD_2027050209",
+  "league": "SD",
+  "team": "Real Oviedo",
+  "opponent": "Albacete",
+  "arena": "Estadio Carlos Tartiere",
+  "city": "Oviedo, Asturias",
+  "date": "2027-05-02T18:00Z"
+},
+
+{
+  "id": "SD_2027050210",
+  "league": "SD",
+  "team": "Real Valladolid",
+  "opponent": "Mallorca",
+  "arena": "Estadio José Zorrilla",
+  "city": "Valladolid, Castile and León",
+  "date": "2027-05-02T18:00Z"
+},
+
+{
+  "id": "SD_2027050211",
+  "league": "SD",
+  "team": "Tenerife",
+  "opponent": "Castellón",
+  "arena": "Estadio Heliodoro Rodriguez Lopez",
+  "city": "Santa Cruz de Tenerife",
+  "date": "2027-05-02T18:00Z"
+},
+
+{
+  "id": "SD_2027050912",
+  "league": "SD",
+  "team": "Albacete",
+  "opponent": "Girona",
+  "arena": "Estadio Carlos Belmonte",
+  "city": "Albacete, Spain",
+  "date": "2027-05-09T18:00Z"
+},
+
+{
+  "id": "SD_2027050913",
+  "league": "SD",
+  "team": "Almería",
+  "opponent": "Sabadell",
+  "arena": "UD Almería Stadium",
+  "city": "Albacete, Spain",
+  "date": "2027-05-09T18:00Z"
+},
+
+{
+  "id": "SD_2027050914",
+  "league": "SD",
+  "team": "Burgos",
+  "opponent": "Andorra",
+  "arena": "Estadio Municipal El Plantío",
+  "city": "Burgos, Spain",
+  "date": "2027-05-09T18:00Z"
+},
+
+{
+  "id": "SD_2027050915",
+  "league": "SD",
+  "team": "Castellón",
+  "opponent": "Real Valladolid",
+  "arena": "Estadio SkyFi Castalia",
+  "city": "Castelló de la Plana, Spain",
+  "date": "2027-05-09T18:00Z"
+},
+
+{
+  "id": "SD_2027050916",
+  "league": "SD",
+  "team": "Ceuta",
+  "opponent": "Cádiz",
+  "arena": "Estadio Municipal Alfonso Murube",
+  "city": "Ceuta, Spain",
+  "date": "2027-05-09T18:00Z"
+},
+
+{
+  "id": "SD_2027050917",
+  "league": "SD",
+  "team": "Eibar",
+  "opponent": "Leganés",
+  "arena": "Estadio Municipal de Ipurúa",
+  "city": "Gipuzkoa, Spain",
+  "date": "2027-05-09T18:00Z"
+},
+
+{
+  "id": "SD_2027050918",
+  "league": "SD",
+  "team": "Eldense",
+  "opponent": "Las Palmas",
+  "arena": "Estadio Municipal Nuevo Pepico Amat",
+  "city": "Alicante, Spain",
+  "date": "2027-05-09T18:00Z"
+},
+
+{
+  "id": "SD_2027050919",
+  "league": "SD",
+  "team": "Granada",
+  "opponent": "Real Sporting Gijón",
+  "arena": "Nuevo Estadio de Los Cármenes",
+  "city": "Granada, Spain",
+  "date": "2027-05-09T18:00Z"
+},
+
+{
+  "id": "SD_2027050920",
+  "league": "SD",
+  "team": "Mallorca",
+  "opponent": "Celta Fortuna",
+  "arena": "Estadi Mallorca Son Moix",
+  "city": "Palma, Illes Balears",
+  "date": "2027-05-09T18:00Z"
+},
+
+{
+  "id": "SD_2027050921",
+  "league": "SD",
+  "team": "Real Sociedad B",
+  "opponent": "Real Oviedo",
+  "arena": "Zubieta",
+  "city": "Donostia / San Sebastián, Gipuzkoa",
+  "date": "2027-05-09T18:00Z"
+},
+
+{
+  "id": "SD_2027050922",
+  "league": "SD",
+  "team": "Tenerife",
+  "opponent": "Córdoba",
+  "arena": "Estadio Heliodoro Rodriguez Lopez",
+  "city": "Santa Cruz de Tenerife",
+  "date": "2027-05-09T18:00Z"
+},
+
+{
+  "id": "SD_2027051623",
+  "league": "SD",
+  "team": "Cádiz",
+  "opponent": "Burgos",
+  "arena": "JP Financial Estadio",
+  "city": "Cádiz, Spain",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "SD_2027051624",
+  "league": "SD",
+  "team": "Castellón",
+  "opponent": "Real Sociedad B",
+  "arena": "Estadio SkyFi Castalia",
+  "city": "Castelló de la Plana, Spain",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "SD_2027051625",
+  "league": "SD",
+  "team": "Córdoba",
+  "opponent": "Leganés",
+  "arena": "Estadio Bahrain Victorious Nuevo Arcángel de Córdoba",
+  "city": "Córdoba, Spain",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "SD_2027051626",
+  "league": "SD",
+  "team": "Andorra",
+  "opponent": "Sabadell",
+  "arena": "L'Estadi de la FAF",
+  "city": "Andorra, Spain",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "SD_2027051627",
+  "league": "SD",
+  "team": "Girona",
+  "opponent": "Eldense",
+  "arena": "Estadi Municipal de Montilivi",
+  "city": "Girona, Spain",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "SD_2027051628",
+  "league": "SD",
+  "team": "Las Palmas",
+  "opponent": "Almería",
+  "arena": "Estadio de Gran Canaria",
+  "city": "Las Palmas, Spain",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "SD_2027051629",
+  "league": "SD",
+  "team": "Mallorca",
+  "opponent": "Tenerife",
+  "arena": "Estadi Mallorca Son Moix",
+  "city": "Palma, Illes Balears",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "SD_2027051630",
+  "league": "SD",
+  "team": "Celta Fortuna",
+  "opponent": "Albacete",
+  "arena": "Estadio Municipal de Balaídos",
+  "city": "Pontevedra, Spain",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "SD_2027051631",
+  "league": "SD",
+  "team": "Real Oviedo",
+  "opponent": "Ceuta",
+  "arena": "Estadio Carlos Tartiere",
+  "city": "Oviedo, Asturias",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "SD_2027051632",
+  "league": "SD",
+  "team": "Real Valladolid",
+  "opponent": "Granada",
+  "arena": "Estadio José Zorrilla",
+  "city": "Valladolid, Castile and León",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "SD_2027051633",
+  "league": "SD",
+  "team": "Real Sporting Gijón",
+  "opponent": "Eibar",
+  "arena": "Estadio El Molinón",
+  "city": "Gijón, Asturias",
+  "date": "2027-05-16T18:00Z"
+},
+
+{
+  "id": "SD_2027052334",
+  "league": "SD",
+  "team": "Albacete",
+  "opponent": "Real Sporting Gijón",
+  "arena": "Estadio Carlos Belmonte",
+  "city": "Albacete, Spain",
+  "date": "2027-05-23T18:00Z"
+},
+
+{
+  "id": "SD_2027052335",
+  "league": "SD",
+  "team": "Almería",
+  "opponent": "Girona",
+  "arena": "UD Almería Stadium",
+  "city": "Albacete, Spain",
+  "date": "2027-05-23T18:00Z"
+},
+
+{
+  "id": "SD_2027052336",
+  "league": "SD",
+  "team": "Burgos",
+  "opponent": "Las Palmas",
+  "arena": "Estadio Municipal El Plantío",
+  "city": "Burgos, Spain",
+  "date": "2027-05-23T18:00Z"
+},
+
+{
+  "id": "SD_2027052337",
+  "league": "SD",
+  "team": "Sabadell",
+  "opponent": "Cádiz",
+  "arena": "Estadi Municipal de la Nova Creu Alta",
+  "city": "Sabadell, Barcelona",
+  "date": "2027-05-23T18:00Z"
+},
+
+{
+  "id": "SD_2027052338",
+  "league": "SD",
+  "team": "Ceuta",
+  "opponent": "Córdoba",
+  "arena": "Estadio Municipal Alfonso Murube",
+  "city": "Ceuta, Spain",
+  "date": "2027-05-23T18:00Z"
+},
+
+{
+  "id": "SD_2027052339",
+  "league": "SD",
+  "team": "Eibar",
+  "opponent": "Castellón",
+  "arena": "Estadio Municipal de Ipurúa",
+  "city": "Gipuzkoa, Spain",
+  "date": "2027-05-23T18:00Z"
+},
+
+{
+  "id": "SD_2027052340",
+  "league": "SD",
+  "team": "Eldense",
+  "opponent": "Real Sociedad B",
+  "arena": "Estadio Municipal Nuevo Pepico Amat",
+  "city": "Alicante, Spain",
+  "date": "2027-05-23T18:00Z"
+},
+
+{
+  "id": "SD_2027052341",
+  "league": "SD",
+  "team": "Granada",
+  "opponent": "Celta Fortuna",
+  "arena": "Nuevo Estadio de Los Cármenes",
+  "city": "Granada, Spain",
+  "date": "2027-05-23T18:00Z"
+},
+
+{
+  "id": "SD_2027052342",
+  "league": "SD",
+  "team": "Leganés",
+  "opponent": "Andorra",
+  "arena": "Estadio Ontime Butarque",
+  "city": "v",
+  "date": "2027-05-23T18:00Z"
+},
+
+{
+  "id": "SD_2027052343",
+  "league": "SD",
+  "team": "Real Oviedo",
+  "opponent": "Mallorca",
+  "arena": "Estadio Carlos Tartiere",
+  "city": "Oviedo, Asturias",
+  "date": "2027-05-23T18:00Z"
+},
+
+{
+  "id": "SD_2027052344",
+  "league": "SD",
+  "team": "Tenerife",
+  "opponent": "Real Valladolid",
+  "arena": "Estadio Heliodoro Rodriguez Lopez",
+  "city": "Santa Cruz de Tenerife",
+  "date": "2027-05-23T18:00Z"
+},
+
+{
+  "id": "SD_2027053045",
+  "league": "SD",
+  "team": "Burgos",
+  "opponent": "Eibar",
+  "arena": "Estadio Municipal El Plantío",
+  "city": "Burgos, Spain",
+  "date": "2027-05-30T18:00Z"
+},
+
+{
+  "id": "SD_2027053046",
+  "league": "SD",
+  "team": "Cádiz",
+  "opponent": "Tenerife",
+  "arena": "JP Financial Estadio",
+  "city": "Cádiz, Spain",
+  "date": "2027-05-30T18:00Z"
+},
+
+{
+  "id": "SD_2027053047",
+  "league": "SD",
+  "team": "Castellón",
+  "opponent": "Real Oviedo",
+  "arena": "Estadio SkyFi Castalia",
+  "city": "Castelló de la Plana, Spain",
+  "date": "2027-05-30T18:00Z"
+},
+
+{
+  "id": "SD_2027053048",
+  "league": "SD",
+  "team": "Eldense",
+  "opponent": "Real Valladolid",
+  "arena": "Estadio Municipal Nuevo Pepico Amat",
+  "city": "Alicante, Spain",
+  "date": "2027-05-30T18:00Z"
+},
+
+{
+  "id": "SD_2027053049",
+  "league": "SD",
+  "team": "Andorra",
+  "opponent": "Granada",
+  "arena": "L'Estadi de la FAF",
+  "city": "Andorra, Spain",
+  "date": "2027-05-30T18:00Z"
+},
+
+{
+  "id": "SD_2027053050",
+  "league": "SD",
+  "team": "Girona",
+  "opponent": "Ceuta",
+  "arena": "Estadi Municipal de Montilivi",
+  "city": "Girona, Spain",
+  "date": "2027-05-30T18:00Z"
+},
+
+{
+  "id": "SD_2027053051",
+  "league": "SD",
+  "team": "Las Palmas",
+  "opponent": "Córdoba",
+  "arena": "Estadio de Gran Canaria",
+  "city": "Las Palmas, Spain",
+  "date": "2027-05-30T18:00Z"
+},
+
+{
+  "id": "SD_2027053052",
+  "league": "SD",
+  "team": "Mallorca",
+  "opponent": "Albacete",
+  "arena": "Estadi Mallorca Son Moix",
+  "city": "Palma, Illes Balears",
+  "date": "2027-05-30T18:00Z"
+},
+
+{
+  "id": "SD_2027053053",
+  "league": "SD",
+  "team": "Celta Fortuna",
+  "opponent": "Leganés",
+  "arena": "Estadio Municipal de Balaídos",
+  "city": "Pontevedra, Spain",
+  "date": "2027-05-30T18:00Z"
+},
+
+{
+  "id": "SD_2027053054",
+  "league": "SD",
+  "team": "Real Sociedad B",
+  "opponent": "Sabadell",
+  "arena": "Zubieta",
+  "city": "Donostia / San Sebastián, Gipuzkoa",
+  "date": "2027-05-30T18:00Z"
+},
+
+{
+  "id": "SD_2027053055",
+  "league": "SD",
+  "team": "Real Sporting Gijón",
+  "opponent": "Almería",
+  "arena": "Estadio El Molinón",
+  "city": "Gijón, Asturias",
+  "date": "2027-05-30T18:00Z"
+},
+
+{
+  "id": "SD_2027060601",
+  "league": "SD",
+  "team": "Albacete",
+  "opponent": "Cádiz",
+  "arena": "Estadio Carlos Belmonte",
+  "city": "Albacete, Spain",
+  "date": "2027-06-06T18:00Z"
+},
+
+{
+  "id": "SD_2027060602",
+  "league": "SD",
+  "team": "Almería",
+  "opponent": "Mallorca",
+  "arena": "UD Almería Stadium",
+  "city": "Albacete, Spain",
+  "date": "2027-06-06T18:00Z"
+},
+
+{
+  "id": "SD_2027060603",
+  "league": "SD",
+  "team": "Sabadell",
+  "opponent": "Castellón",
+  "arena": "Estadi Municipal de la Nova Creu Alta",
+  "city": "Sabadell, Barcelona",
+  "date": "2027-06-06T18:00Z"
+},
+
+{
+  "id": "SD_2027060604",
+  "league": "SD",
+  "team": "Ceuta",
+  "opponent": "Burgos",
+  "arena": "Estadio Municipal Alfonso Murube",
+  "city": "Ceuta, Spain",
+  "date": "2027-06-06T18:00Z"
+},
+
+{
+  "id": "SD_2027060605",
+  "league": "SD",
+  "team": "Córdoba",
+  "opponent": "Real Sporting Gijón",
+  "arena": "Estadio Bahrain Victorious Nuevo Arcángel de Córdoba",
+  "city": "Córdoba, Spain",
+  "date": "2027-06-06T18:00Z"
+},
+
+{
+  "id": "SD_2027060606",
+  "league": "SD",
+  "team": "Eibar",
+  "opponent": "Girona",
+  "arena": "Estadio Municipal de Ipurúa",
+  "city": "Gipuzkoa, Spain",
+  "date": "2027-06-06T18:00Z"
+},
+
+{
+  "id": "SD_2027060607",
+  "league": "SD",
+  "team": "Granada",
+  "opponent": "Eldense",
+  "arena": "Nuevo Estadio de Los Cármenes",
+  "city": "Granada, Spain",
+  "date": "2027-06-06T18:00Z"
+},
+
+{
+  "id": "SD_2027060608",
+  "league": "SD",
+  "team": "Leganés",
+  "opponent": "Real Sociedad B",
+  "arena": "Estadio Ontime Butarque",
+  "city": "v",
+  "date": "2027-06-06T18:00Z"
+},
+
+{
+  "id": "SD_2027060609",
+  "league": "SD",
+  "team": "Real Oviedo",
+  "opponent": "Andorra",
+  "arena": "Estadio Carlos Tartiere",
+  "city": "Oviedo, Asturias",
+  "date": "2027-06-06T18:00Z"
+},
+
+{
+  "id": "SD_2027060610",
+  "league": "SD",
+  "team": "Real Valladolid",
+  "opponent": "Las Palmas",
+  "arena": "Estadio José Zorrilla",
+  "city": "Valladolid, Castile and León",
+  "date": "2027-06-06T18:00Z"
+},
+
+{
+  "id": "SD_2027060611",
+  "league": "SD",
+  "team": "Tenerife",
+  "opponent": "Celta Fortuna",
+  "arena": "Estadio Heliodoro Rodriguez Lopez",
+  "city": "Santa Cruz de Tenerife",
+  "date": "2027-06-06T18:00Z"
 }
 ]
