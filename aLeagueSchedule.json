@@ -545,5 +545,373 @@
   "arena": "Polytec Stadium",
   "city": "Gosford, New South Wales",
   "date": "2027-01-31T06:00Z"
+},
+  {
+  "id": "alm_2027020501",
+  "league": "ALM",
+  "team": "Newcastle Jets",
+  "opponent": "Perth Glory",
+  "arena": "McDonald Jones Stadium",
+  "city": "Broadmeadow, New South Wales",
+  "date": "2027-02-05T08:40Z"
+},
+
+{
+  "id": "alm_2027020602",
+  "league": "ALM",
+  "team": "Wellington Phoenix",
+  "opponent": "Western Sydney Wanderers",
+  "arena": "Hnry Stadium",
+  "city": "Wellington, New Zealand",
+  "date": "2027-02-06T04:00Z"
+},
+
+{
+  "id": "alm_2027020603",
+  "league": "ALM",
+  "team": "Macarthur",
+  "opponent": "Auckland",
+  "arena": "Campbelltown Sports Stadium",
+  "city": "Leumeah, New South Wales",
+  "date": "2027-02-06T06:00Z"
+},
+
+{
+  "id": "alm_2027020604",
+  "league": "ALM",
+  "team": "Adelaide United",
+  "opponent": "Melbourne Victory",
+  "arena": "Coopers Stadium",
+  "city": "Hindmarsh, South Australia",
+  "date": "2027-02-06T08:40Z"
+},
+
+{
+  "id": "alm_2027020705",
+  "league": "ALM",
+  "team": "Sydney",
+  "opponent": "Melbourne City",
+  "arena": "Allianz Stadium",
+  "city": "Moore Park, New South Wales",
+  "date": "2027-02-07T06:00Z"
+},
+
+{
+  "id": "alm_2027020706",
+  "league": "ALM",
+  "team": "Brisbane Roar",
+  "opponent": "Central Coast Mariners",
+  "arena": "Suncorp Stadium",
+  "city": "Milton, Queensland",
+  "date": "2027-02-07T07:00Z"
+},
+
+{
+  "id": "alm_2027021307",
+  "league": "ALM",
+  "team": "Auckland",
+  "opponent": "Wellington Phoenix",
+  "arena": "Go Media Stadium",
+  "city": "Auckland, New Zealand",
+  "date": "2027-02-13T04:00Z"
+},
+
+{
+  "id": "alm_2027021308",
+  "league": "ALM",
+  "team": "Newcastle Jets",
+  "opponent": "Brisbane Roar",
+  "arena": "McDonald Jones Stadium",
+  "city": "Broadmeadow, New South Wales",
+  "date": "2027-02-13T06:00Z"
+},
+
+{
+  "id": "alm_2027021309",
+  "league": "ALM",
+  "team": "Melbourne City",
+  "opponent": "Central Coast Mariners",
+  "arena": "AAMI Park",
+  "city": "Melbourne, Victoria",
+  "date": "2027-02-13T08:40Z"
+},
+
+{
+  "id": "alm_2027021410",
+  "league": "ALM",
+  "team": "Melbourne Victory",
+  "opponent": "Western Sydney Wanderers",
+  "arena": "AAMI Park",
+  "city": "Melbourne, Victoria",
+  "date": "2027-02-14T06:00Z"
+},
+
+{
+  "id": "alm_2027021911",
+  "league": "ALM",
+  "team": "Brisbane Roar",
+  "opponent": "Macarthur",
+  "arena": "Suncorp Stadium",
+  "city": "Milton, Queensland",
+  "date": "2027-02-19T09:00Z"
+},
+
+{
+  "id": "alm_2027022012",
+  "league": "ALM",
+  "team": "Perth Glory",
+  "opponent": "Sydney",
+  "arena": "HBF Park",
+  "city": "Perth, Western Australia",
+  "date": "2027-02-20T09:00Z"
+},
+
+{
+  "id": "alm_2027022113",
+  "league": "ALM",
+  "team": "Newcastle Jets",
+  "opponent": "Adelaide United",
+  "arena": "McDonald Jones Stadium",
+  "city": "Broadmeadow, New South Wales",
+  "date": "2027-02-21T06:00Z"
+},
+
+{
+  "id": "alm_2027022614",
+  "league": "ALM",
+  "team": "Newcastle Jets",
+  "opponent": "Western Sydney Wanderers",
+  "arena": "McDonald Jones Stadium",
+  "city": "Broadmeadow, New South Wales",
+  "date": "2027-02-26T08:40Z"
+},
+
+{
+  "id": "alm_2027022715",
+  "league": "ALM",
+  "team": "Sydney",
+  "opponent": "Auckland",
+  "arena": "Allianz Stadium",
+  "city": "Moore Park, New South Wales",
+  "date": "2027-02-27T06:00Z"
+},
+
+{
+  "id": "alm_2027022716",
+  "league": "ALM",
+  "team": "Melbourne Victory",
+  "opponent": "Macarthur",
+  "arena": "AAMI Park",
+  "city": "Melbourne, Victoria",
+  "date": "2027-02-27T08:40Z"
+},
+
+{
+  "id": "alm_2027022717",
+  "league": "ALM",
+  "team": "Perth Glory",
+  "opponent": "Brisbane Roar",
+  "arena": "HBF Park",
+  "city": "Perth, Western Australia",
+  "date": "2027-02-27T10:45Z"
+},
+
+{
+  "id": "alm_2027022818",
+  "league": "ALM",
+  "team": "Central Coast Mariners",
+  "opponent": "Adelaide United",
+  "arena": "Polytec Stadium",
+  "city": "Gosford, New South Wales",
+  "date": "2027-02-28T04:00Z"
+},
+
+{
+  "id": "alm_2027022819",
+  "league": "ALM",
+  "team": "Melbourne City",
+  "opponent": "Wellington Phoenix",
+  "arena": "AAMI Park",
+  "city": "Melbourne, Victoria",
+  "date": "2027-02-28T05:00Z"
+},
+  {
+  "id": "alm_2027030501",
+  "league": "ALM",
+  "team": "Adelaide United",
+  "opponent": "Perth Glory",
+  "arena": "Coopers Stadium",
+  "city": "Hindmarsh, South Australia",
+  "date": "2027-03-05T08:40Z"
+},
+
+{
+  "id": "alm_2027030602",
+  "league": "ALM",
+  "team": "Wellington Phoenix",
+  "opponent": "Sydney",
+  "arena": "Hnry Stadium",
+  "city": "Wellington, New Zealand",
+  "date": "2027-03-06T04:00Z"
+},
+
+{
+  "id": "alm_2027030603",
+  "league": "ALM",
+  "team": "Macarthur",
+  "opponent": "Newcastle Jets",
+  "arena": "Campbelltown Sports Stadium",
+  "city": "Leumeah, New South Wales",
+  "date": "2027-03-06T06:00Z"
+},
+
+{
+  "id": "alm_2027030604",
+  "league": "ALM",
+  "team": "Melbourne Victory",
+  "opponent": "Melbourne City",
+  "arena": "AAMI Park",
+  "city": "Melbourne, Victoria",
+  "date": "2027-03-06T08:40Z"
+},
+
+{
+  "id": "alm_2027030705",
+  "league": "ALM",
+  "team": "Auckland",
+  "opponent": "Central Coast Mariners",
+  "arena": "Go Media Stadium",
+  "city": "Auckland, New Zealand",
+  "date": "2027-03-07T02:00Z"
+},
+
+{
+  "id": "alm_2027030706",
+  "league": "ALM",
+  "team": "Western Sydney Wanderers",
+  "opponent": "Brisbane Roar",
+  "arena": "CommBank Stadium",
+  "city": "Parramatta, New South Wales",
+  "date": "2027-03-07T04:00Z"
+},
+
+{
+  "id": "alm_2027031207",
+  "league": "ALM",
+  "team": "Western Sydney Wanderers",
+  "opponent": "Melbourne City",
+  "arena": "CommBank Stadium",
+  "city": "Parramatta, New South Wales",
+  "date": "2027-03-12T08:40Z"
+},
+
+{
+  "id": "alm_2027031308",
+  "league": "ALM",
+  "team": "Auckland",
+  "opponent": "Newcastle Jets",
+  "arena": "Go Media Stadium",
+  "city": "Auckland, New Zealand",
+  "date": "2027-03-13T04:00Z"
+},
+
+{
+  "id": "alm_2027031309",
+  "league": "ALM",
+  "team": "Central Coast Mariners",
+  "opponent": "Wellington Phoenix",
+  "arena": "Polytec Stadium",
+  "city": "Gosford, New South Wales",
+  "date": "2027-03-13T06:00Z"
+},
+
+{
+  "id": "alm_2027031310",
+  "league": "ALM",
+  "team": "Macarthur",
+  "opponent": "Sydney",
+  "arena": "Campbelltown Sports Stadium",
+  "city": "Leumeah, New South Wales",
+  "date": "2027-03-13T08:40Z"
+},
+
+{
+  "id": "alm_2027031411",
+  "league": "ALM",
+  "team": "Brisbane Roar",
+  "opponent": "Adelaide United",
+  "arena": "Suncorp Stadium",
+  "city": "Milton, Queensland",
+  "date": "2027-03-14T06:00Z"
+},
+
+{
+  "id": "alm_2027031412",
+  "league": "ALM",
+  "team": "Perth Glory",
+  "opponent": "Melbourne Victory",
+  "arena": "HBF Park",
+  "city": "Perth, Western Australia",
+  "date": "2027-03-14T09:00Z"
+},
+
+{
+  "id": "alm_2027031913",
+  "league": "ALM",
+  "team": "Central Coast Mariners",
+  "opponent": "Perth Glory",
+  "arena": "Polytec Stadium",
+  "city": "Gosford, New South Wales",
+  "date": "2027-03-19T08:40Z"
+},
+
+{
+  "id": "alm_2027032014",
+  "league": "ALM",
+  "team": "Wellington Phoenix",
+  "opponent": "Macarthur",
+  "arena": "Hnry Stadium",
+  "city": "Wellington, New Zealand",
+  "date": "2027-03-20T04:00Z"
+},
+
+{
+  "id": "alm_2027032015",
+  "league": "ALM",
+  "team": "Western Sydney Wanderers",
+  "opponent": "Auckland",
+  "arena": "CommBank Stadium",
+  "city": "Parramatta, New South Wales",
+  "date": "2027-03-20T06:00Z"
+},
+
+{
+  "id": "alm_2027032016",
+  "league": "ALM",
+  "team": "Newcastle Jets",
+  "opponent": "Sydney",
+  "arena": "McDonald Jones Stadium",
+  "city": "Broadmeadow, New South Wales",
+  "date": "2027-03-20T08:40Z"
+},
+
+{
+  "id": "alm_2027032117",
+  "league": "ALM",
+  "team": "Melbourne City",
+  "opponent": "Adelaide United",
+  "arena": "AAMI Park",
+  "city": "Melbourne, Victoria",
+  "date": "2027-03-21T04:00Z"
+},
+
+{
+  "id": "alm_2027032118",
+  "league": "ALM",
+  "team": "Brisbane Roar",
+  "opponent": "Melbourne Victory",
+  "arena": "Suncorp Stadium",
+  "city": "Milton, Queensland",
+  "date": "2027-03-21T06:00Z"
 }
 ]
