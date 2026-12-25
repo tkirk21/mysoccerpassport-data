@@ -1692,5 +1692,2604 @@
   "arena": "Grosvenor Vale",
   "city": "Ruislip, England",
   "date": "2026-12-29T19:45Z"
+},
+  {
+  "id": "NL_2027010201",
+  "league": "NL",
+  "team": "Wealdstone",
+  "opponent": "Aldershot Town",
+  "arena": "Grosvenor Vale",
+  "city": "Ruislip, England",
+  "date": "2027-01-02T13:00Z"
+},
+
+{
+  "id": "NL_2027010202",
+  "league": "NL",
+  "team": "AFC Fylde",
+  "opponent": "Boreham Wood",
+  "arena": "Mill Farm",
+  "city": "Preston, England",
+  "date": "2027-01-02T15:00Z"
+},
+
+{
+  "id": "NL_2027010203",
+  "league": "NL",
+  "team": "Hornchurch",
+  "opponent": "Hartlepool United",
+  "arena": "Hornchurch Stadium",
+  "city": "Upminster, England",
+  "date": "2027-01-02T15:00Z"
+},
+
+{
+  "id": "NL_2027010204",
+  "league": "NL",
+  "team": "Altrincham",
+  "opponent": "Yeovil Town",
+  "arena": " The J. Davidson Stadium",
+  "city": "Altrincham, England",
+  "date": "2027-01-02T15:00Z"
+},
+
+{
+  "id": "NL_2027010205",
+  "league": "NL",
+  "team": "Boston United",
+  "opponent": "Eastleigh",
+  "arena": "Jakemans Community Stadium",
+  "city": "Boston, England",
+  "date": "2027-01-02T15:00Z"
+},
+
+{
+  "id": "NL_2027010206",
+  "league": "NL",
+  "team": "Carlisle United",
+  "opponent": "Solihull Moors",
+  "arena": "Brunton Park",
+  "city": "Carlisle, England",
+  "date": "2027-01-02T15:00Z"
+},
+
+{
+  "id": "NL_2027010207",
+  "league": "NL",
+  "team": "FC Halifax Town",
+  "opponent": "Southend United",
+  "arena": "The Shay",
+  "city": "Halifax, England",
+  "date": "2027-01-02T15:00Z"
+},
+
+{
+  "id": "NL_2027010208",
+  "league": "NL",
+  "team": "Forest Green Rovers",
+  "opponent": "Barrow",
+  "arena": "The Bolt New Lawn",
+  "city": "Stroud, England",
+  "date": "2027-01-02T15:00Z"
+},
+
+{
+  "id": "NL_2027010209",
+  "league": "NL",
+  "team": "Sutton United",
+  "opponent": "Harrogate Town",
+  "arena": "VBS Community Stadium",
+  "city": "Sutton, England",
+  "date": "2027-01-02T15:00Z"
+},
+
+{
+  "id": "NL_2027010210",
+  "league": "NL",
+  "team": "Tamworth",
+  "opponent": "Gateshead",
+  "arena": "The Lamb Ground",
+  "city": "Tamworth, England",
+  "date": "2027-01-02T15:00Z"
+},
+
+{
+  "id": "NL_2027010211",
+  "league": "NL",
+  "team": "Woking",
+  "opponent": "Scunthorpe United",
+  "arena": "The Laithwaite Community Stadium",
+  "city": "Woking, England",
+  "date": "2027-01-02T15:00Z"
+},
+
+{
+  "id": "NL_2027010212",
+  "league": "NL",
+  "team": "Worthing",
+  "opponent": "Kidderminster Harriers",
+  "arena": "Woodside Road",
+  "city": "Worthing, England",
+  "date": "2027-01-02T15:00Z"
+},
+
+{
+  "id": "NL_2027010513",
+  "league": "NL",
+  "team": "FC Halifax Town",
+  "opponent": "Carlisle United",
+  "arena": "The Shay",
+  "city": "Halifax, England",
+  "date": "2027-01-05T19:45Z"
+},
+
+{
+  "id": "NL_2027010514",
+  "league": "NL",
+  "team": "Scunthorpe United",
+  "opponent": "Forest Green Rovers",
+  "arena": "Glanford Park",
+  "city": "Scunthorpe, England",
+  "date": "2027-01-05T19:45Z"
+},
+
+{
+  "id": "NL_2027010815",
+  "league": "NL",
+  "team": "Aldershot Town",
+  "opponent": "Sutton United",
+  "arena": "The Recreation Ground",
+  "city": "Aldershot, England",
+  "date": "2027-01-08T19:45Z"
+},
+
+{
+  "id": "NL_2027010916",
+  "league": "NL",
+  "team": "Boreham Wood",
+  "opponent": "Woking",
+  "arena": "Meadow Park",
+  "city": "Borehamwood, England",
+  "date": "2027-01-09T12:30Z"
+},
+
+{
+  "id": "NL_2027010917",
+  "league": "NL",
+  "team": "Hartlepool United",
+  "opponent": "AFC Fylde",
+  "arena": "Victoria Park",
+  "city": "Hartlepool, England",
+  "date": "2027-01-09T12:30Z"
+},
+
+{
+  "id": "NL_2027010918",
+  "league": "NL",
+  "team": "Eastleigh",
+  "opponent": "Forest Green Rovers",
+  "arena": "Silverlake Stadium",
+  "city": "Eastleigh, England",
+  "date": "2027-01-09T15:00Z"
+},
+
+{
+  "id": "NL_2027010919",
+  "league": "NL",
+  "team": "Gateshead",
+  "opponent": "Boston United",
+  "arena": "Gateshead International Stadium",
+  "city": "Gateshead, England",
+  "date": "2027-01-09T15:00Z"
+},
+
+{
+  "id": "NL_2027010920",
+  "league": "NL",
+  "team": "Harrogate Town",
+  "opponent": "Carlisle United",
+  "arena": "Marcy Fitness Stadium",
+  "city": "Harrogate, England",
+  "date": "2027-01-09T15:00Z"
+},
+
+{
+  "id": "NL_2027010921",
+  "league": "NL",
+  "team": "Kidderminster Harriers",
+  "opponent": "Altrincham",
+  "arena": "Aggborough",
+  "city": "Kidderminster, England",
+  "date": "2027-01-09T15:00Z"
+},
+
+{
+  "id": "NL_2027010922",
+  "league": "NL",
+  "team": "Scunthorpe United",
+  "opponent": "Tamworth",
+  "arena": "Glanford Park",
+  "city": "Scunthorpe, England",
+  "date": "2027-01-09T15:00Z"
+},
+
+{
+  "id": "NL_2027010923",
+  "league": "NL",
+  "team": "Solihull Moors",
+  "opponent": "Wealdstone",
+  "arena": "Damson Park",
+  "city": "Solihull, England",
+  "date": "2027-01-09T15:00Z"
+},
+
+{
+  "id": "NL_2027010924",
+  "league": "NL",
+  "team": "Southend United",
+  "opponent": "Worthing",
+  "arena": "Roots Hall",
+  "city": "Southend-on-Sea, England",
+  "date": "2027-01-09T15:00Z"
+},
+
+{
+  "id": "NL_2027010925",
+  "league": "NL",
+  "team": "Yeovil Town",
+  "opponent": "Hornchurch",
+  "arena": "Huish Park",
+  "city": "Yeovil, England",
+  "date": "2027-01-09T15:00Z"
+},
+
+{
+  "id": "NL_2027011226",
+  "league": "NL",
+  "team": "Harrogate Town",
+  "opponent": "Yeovil Town",
+  "arena": "Marcy Fitness Stadium",
+  "city": "Harrogate, England",
+  "date": "2027-01-12T19:45Z"
+},
+
+{
+  "id": "NL_2027011227",
+  "league": "NL",
+  "team": "Kidderminster Harriers",
+  "opponent": "Scunthorpe United",
+  "arena": "Aggborough",
+  "city": "Kidderminster, England",
+  "date": "2027-01-12T19:45Z"
+},
+
+{
+  "id": "NL_2027011228",
+  "league": "NL",
+  "team": "Woking",
+  "opponent": "Forest Green Rovers",
+  "arena": "The Laithwaite Community Stadium",
+  "city": "Woking, England",
+  "date": "2027-01-12T19:45Z"
+},
+
+{
+  "id": "NL_2027011629",
+  "league": "NL",
+  "team": "Gateshead",
+  "opponent": "Tamworth",
+  "arena": "Gateshead International Stadium",
+  "city": "Gateshead, England",
+  "date": "2027-01-16T15:00Z"
+},
+
+{
+  "id": "NL_2027011630",
+  "league": "NL",
+  "team": "Sutton United",
+  "opponent": "AFC Fylde",
+  "arena": "VBS Community Stadium",
+  "city": "Sutton, England",
+  "date": "2027-01-16T15:00Z"
+},
+
+{
+  "id": "NL_2027011931",
+  "league": "NL",
+  "team": "Barrow",
+  "opponent": "Boreham Wood",
+  "arena": "Holker Street",
+  "city": "Barrow-in-Furness, England",
+  "date": "2027-01-19T19:45Z"
+},
+
+{
+  "id": "NL_2027012232",
+  "league": "NL",
+  "team": "Eastleigh",
+  "opponent": "Kidderminster Harriers",
+  "arena": "Silverlake Stadium",
+  "city": "Eastleigh, England",
+  "date": "2027-01-22T19:45Z"
+},
+
+{
+  "id": "NL_2027012333",
+  "league": "NL",
+  "team": "Boston United",
+  "opponent": "Solihull Moors",
+  "arena": "Jakemans Community Stadium",
+  "city": "Boston, England",
+  "date": "2027-01-23T12:30Z"
+},
+
+{
+  "id": "NL_2027012334",
+  "league": "NL",
+  "team": "Woking",
+  "opponent": "Gateshead",
+  "arena": "The Laithwaite Community Stadium",
+  "city": "Woking, England",
+  "date": "2027-01-23T12:30Z"
+},
+
+{
+  "id": "NL_2027012335",
+  "league": "NL",
+  "team": "AFC Fylde",
+  "opponent": "Tamworth",
+  "arena": "Mill Farm",
+  "city": "Preston, England",
+  "date": "2027-01-23T15:00Z"
+},
+
+{
+  "id": "NL_2027012336",
+  "league": "NL",
+  "team": "Hornchurch",
+  "opponent": "Barrow",
+  "arena": "Hornchurch Stadium",
+  "city": "Upminster, England",
+  "date": "2027-01-23T15:00Z"
+},
+
+{
+  "id": "NL_2027012337",
+  "league": "NL",
+  "team": "Altrincham",
+  "opponent": "Sutton United",
+  "arena": " The J. Davidson Stadium",
+  "city": "Altrincham, England",
+  "date": "2027-01-23T15:00Z"
+},
+
+{
+  "id": "NL_2027012338",
+  "league": "NL",
+  "team": "Boreham Wood",
+  "opponent": "FC Halifax Town",
+  "arena": "Meadow Park",
+  "city": "Borehamwood, England",
+  "date": "2027-01-23T15:00Z"
+},
+
+{
+  "id": "NL_2027012339",
+  "league": "NL",
+  "team": "Carlisle United",
+  "opponent": "Yeovil Town",
+  "arena": "Brunton Park",
+  "city": "Carlisle, England",
+  "date": "2027-01-23T15:00Z"
+},
+
+{
+  "id": "NL_2027012340",
+  "league": "NL",
+  "team": "Forest Green Rovers",
+  "opponent": "Worthing",
+  "arena": "The Bolt New Lawn",
+  "city": "Stroud, England",
+  "date": "2027-01-23T15:00Z"
+},
+
+{
+  "id": "NL_2027012341",
+  "league": "NL",
+  "team": "Harrogate Town",
+  "opponent": "Wealdstone",
+  "arena": "Marcy Fitness Stadium",
+  "city": "Harrogate, England",
+  "date": "2027-01-23T15:00Z"
+},
+
+{
+  "id": "NL_2027012342",
+  "league": "NL",
+  "team": "Hartlepool United",
+  "opponent": "Aldershot Town",
+  "arena": "Victoria Park",
+  "city": "Hartlepool, England",
+  "date": "2027-01-23T15:00Z"
+},
+
+{
+  "id": "NL_2027012343",
+  "league": "NL",
+  "team": "Scunthorpe United",
+  "opponent": "Southend United",
+  "arena": "Glanford Park",
+  "city": "Scunthorpe, England",
+  "date": "2027-01-23T17:30Z"
+},
+
+{
+  "id": "NL_2027012644",
+  "league": "NL",
+  "team": "Aldershot Town",
+  "opponent": "Boreham Wood",
+  "arena": "The Recreation Ground",
+  "city": "Aldershot, England",
+  "date": "2027-01-26T19:45Z"
+},
+
+{
+  "id": "NL_2027012645",
+  "league": "NL",
+  "team": "Barrow",
+  "opponent": "Boston United",
+  "arena": "Holker Street",
+  "city": "Barrow-in-Furness, England",
+  "date": "2027-01-26T19:45Z"
+},
+
+{
+  "id": "NL_2027012646",
+  "league": "NL",
+  "team": "Gateshead",
+  "opponent": "Scunthorpe United",
+  "arena": "Gateshead International Stadium",
+  "city": "Gateshead, England",
+  "date": "2027-01-26T19:45Z"
+},
+
+{
+  "id": "NL_2027012647",
+  "league": "NL",
+  "team": "Kidderminster Harriers",
+  "opponent": "Harrogate Town",
+  "arena": "Aggborough",
+  "city": "Kidderminster, England",
+  "date": "2027-01-26T19:45Z"
+},
+
+{
+  "id": "NL_2027012648",
+  "league": "NL",
+  "team": "Solihull Moors",
+  "opponent": "Hartlepool United",
+  "arena": "Damson Park",
+  "city": "Solihull, England",
+  "date": "2027-01-26T19:45Z"
+},
+
+{
+  "id": "NL_2027012649",
+  "league": "NL",
+  "team": "Sutton United",
+  "opponent": "Hornchurch",
+  "arena": "VBS Community Stadium",
+  "city": "Sutton, England",
+  "date": "2027-01-26T19:45Z"
+},
+
+{
+  "id": "NL_2027012650",
+  "league": "NL",
+  "team": "Tamworth",
+  "opponent": "Carlisle United",
+  "arena": "The Lamb Ground",
+  "city": "Tamworth, England",
+  "date": "2027-01-26T19:45Z"
+},
+
+{
+  "id": "NL_2027012651",
+  "league": "NL",
+  "team": "Worthing",
+  "opponent": "Woking",
+  "arena": "Woodside Road",
+  "city": "Worthing, England",
+  "date": "2027-01-26T19:45Z"
+},
+
+{
+  "id": "NL_2027012652",
+  "league": "NL",
+  "team": "Yeovil Town",
+  "opponent": "Eastleigh",
+  "arena": "Huish Park",
+  "city": "Yeovil, England",
+  "date": "2027-01-26T19:45Z"
+},
+
+{
+  "id": "NL_2027012753",
+  "league": "NL",
+  "team": "FC Halifax Town",
+  "opponent": "AFC Fylde",
+  "arena": "The Shay",
+  "city": "Halifax, England",
+  "date": "2027-01-27T19:45Z"
+},
+
+{
+  "id": "NL_2027012754",
+  "league": "NL",
+  "team": "Southend United",
+  "opponent": "Forest Green Rovers",
+  "arena": "Roots Hall",
+  "city": "Southend-on-Sea, England",
+  "date": "2027-01-27T19:45Z"
+},
+
+{
+  "id": "NL_2027012755",
+  "league": "NL",
+  "team": "Wealdstone",
+  "opponent": "Altrincham",
+  "arena": "Grosvenor Vale",
+  "city": "Ruislip, England",
+  "date": "2027-01-27T19:45Z"
+},
+
+{
+  "id": "NL_2027012956",
+  "league": "NL",
+  "team": "Solihull Moors",
+  "opponent": "Harrogate Town",
+  "arena": "Damson Park",
+  "city": "Solihull, England",
+  "date": "2027-01-29T19:45Z"
+},
+
+{
+  "id": "NL_2027013057",
+  "league": "NL",
+  "team": "Wealdstone",
+  "opponent": "AFC Fylde",
+  "arena": "Grosvenor Vale",
+  "city": "Ruislip, England",
+  "date": "2027-01-30T12:30Z"
+},
+
+{
+  "id": "NL_2027013058",
+  "league": "NL",
+  "team": "Yeovil Town",
+  "opponent": "Scunthorpe United",
+  "arena": "Huish Park",
+  "city": "Yeovil, England",
+  "date": "2027-01-30T12:30Z"
+},
+
+{
+  "id": "NL_2027013059",
+  "league": "NL",
+  "team": "Aldershot Town",
+  "opponent": "Boston United",
+  "arena": "The Recreation Ground",
+  "city": "Aldershot, England",
+  "date": "2027-01-30T15:00Z"
+},
+
+{
+  "id": "NL_2027013060",
+  "league": "NL",
+  "team": "Barrow",
+  "opponent": "Hartlepool United",
+  "arena": "Holker Street",
+  "city": "Barrow-in-Furness, England",
+  "date": "2027-01-30T15:00Z"
+},
+
+{
+  "id": "NL_2027013061",
+  "league": "NL",
+  "team": "FC Halifax Town",
+  "opponent": "Forest Green Rovers",
+  "arena": "The Shay",
+  "city": "Halifax, England",
+  "date": "2027-01-30T15:00Z"
+},
+
+{
+  "id": "NL_2027013062",
+  "league": "NL",
+  "team": "Gateshead",
+  "opponent": "Eastleigh",
+  "arena": "Gateshead International Stadium",
+  "city": "Gateshead, England",
+  "date": "2027-01-30T15:00Z"
+},
+
+{
+  "id": "NL_2027013063",
+  "league": "NL",
+  "team": "Kidderminster Harriers",
+  "opponent": "Hornchurch",
+  "arena": "Aggborough",
+  "city": "Kidderminster, England",
+  "date": "2027-01-30T15:00Z"
+},
+
+{
+  "id": "NL_2027013064",
+  "league": "NL",
+  "team": "Southend United",
+  "opponent": "Altrincham",
+  "arena": "Roots Hall",
+  "city": "Southend-on-Sea, England",
+  "date": "2027-01-30T15:00Z"
+},
+
+{
+  "id": "NL_2027013065",
+  "league": "NL",
+  "team": "Sutton United",
+  "opponent": "Woking",
+  "arena": "VBS Community Stadium",
+  "city": "Sutton, England",
+  "date": "2027-01-30T15:00Z"
+},
+
+{
+  "id": "NL_2027013066",
+  "league": "NL",
+  "team": "Tamworth",
+  "opponent": "Boreham Wood",
+  "arena": "The Lamb Ground",
+  "city": "Tamworth, England",
+  "date": "2027-01-30T15:00Z"
+},
+
+{
+  "id": "NL_2027013067",
+  "league": "NL",
+  "team": "Worthing",
+  "opponent": "Carlisle United",
+  "arena": "Woodside Road",
+  "city": "Worthing, England",
+  "date": "2027-01-30T17:30Z"
+},
+
+{
+  "id": "NL_2027020501",
+  "league": "NL",
+  "team": "Altrincham",
+  "opponent": "Solihull Moors",
+  "arena": " The J. Davidson Stadium",
+  "city": "Altrincham, England",
+  "date": "2027-02-05T19:45Z"
+},
+
+{
+  "id": "NL_2027020602",
+  "league": "NL",
+  "team": "Hornchurch",
+  "opponent": "Wealdstone",
+  "arena": "Hornchurch Stadium",
+  "city": "Upminster, England",
+  "date": "2027-02-06T12:30Z"
+},
+
+{
+  "id": "NL_2027020603",
+  "league": "NL",
+  "team": "Harrogate Town",
+  "opponent": "Worthing",
+  "arena": "Marcy Fitness Stadium",
+  "city": "Harrogate, England",
+  "date": "2027-02-06T12:30Z"
+},
+
+{
+  "id": "NL_2027020604",
+  "league": "NL",
+  "team": "AFC Fylde",
+  "opponent": "Kidderminster Harriers",
+  "arena": "Mill Farm",
+  "city": "Preston, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "NL_2027020605",
+  "league": "NL",
+  "team": "Boston United",
+  "opponent": "Sutton United",
+  "arena": "Jakemans Community Stadium",
+  "city": "Boston, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "NL_2027020606",
+  "league": "NL",
+  "team": "Carlisle United",
+  "opponent": "Barrow",
+  "arena": "Brunton Park",
+  "city": "Carlisle, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "NL_2027020607",
+  "league": "NL",
+  "team": "Eastleigh",
+  "opponent": "Tamworth",
+  "arena": "Silverlake Stadium",
+  "city": "Eastleigh, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "NL_2027020608",
+  "league": "NL",
+  "team": "Forest Green Rovers",
+  "opponent": "Yeovil Town",
+  "arena": "The Bolt New Lawn",
+  "city": "Stroud, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "NL_2027020609",
+  "league": "NL",
+  "team": "Hartlepool United",
+  "opponent": "Gateshead",
+  "arena": "Victoria Park",
+  "city": "Hartlepool, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "NL_2027020610",
+  "league": "NL",
+  "team": "Scunthorpe United",
+  "opponent": "Aldershot Town",
+  "arena": "Glanford Park",
+  "city": "Scunthorpe, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "NL_2027020611",
+  "league": "NL",
+  "team": "Woking",
+  "opponent": "FC Halifax Town",
+  "arena": "The Laithwaite Community Stadium",
+  "city": "Woking, England",
+  "date": "2027-02-06T15:00Z"
+},
+
+{
+  "id": "NL_2027020612",
+  "league": "NL",
+  "team": "Boreham Wood",
+  "opponent": "Southend United",
+  "arena": "Meadow Park",
+  "city": "Borehamwood, England",
+  "date": "2027-02-06T17:30Z"
+},
+
+{
+  "id": "NL_2027020913",
+  "league": "NL",
+  "team": "Barrow",
+  "opponent": "FC Halifax Town",
+  "arena": "Holker Street",
+  "city": "Barrow-in-Furness, England",
+  "date": "2027-02-09T19:45Z"
+},
+
+{
+  "id": "NL_2027021214",
+  "league": "NL",
+  "team": "Hartlepool United",
+  "opponent": "Scunthorpe United",
+  "arena": "Victoria Park",
+  "city": "Hartlepool, England",
+  "date": "2027-02-12T19:45Z"
+},
+
+{
+  "id": "NL_2027021315",
+  "league": "NL",
+  "team": "AFC Fylde",
+  "opponent": "Boston United",
+  "arena": "Mill Farm",
+  "city": "Preston, England",
+  "date": "2027-02-13T12:30Z"
+},
+
+{
+  "id": "NL_2027021316",
+  "league": "NL",
+  "team": "Forest Green Rovers",
+  "opponent": "Sutton United",
+  "arena": "The Bolt New Lawn",
+  "city": "Stroud, England",
+  "date": "2027-02-13T12:30Z"
+},
+
+{
+  "id": "NL_2027021317",
+  "league": "NL",
+  "team": "Hornchurch",
+  "opponent": "Altrincham",
+  "arena": "Hornchurch Stadium",
+  "city": "Upminster, England",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "NL_2027021318",
+  "league": "NL",
+  "team": "Barrow",
+  "opponent": "Southend United",
+  "arena": "Holker Street",
+  "city": "Barrow-in-Furness, England",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "NL_2027021319",
+  "league": "NL",
+  "team": "Boreham Wood",
+  "opponent": "Solihull Moors",
+  "arena": "Meadow Park",
+  "city": "Borehamwood, England",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "NL_2027021320",
+  "league": "NL",
+  "team": "Eastleigh",
+  "opponent": "Harrogate Town",
+  "arena": "Silverlake Stadium",
+  "city": "Eastleigh, England",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "NL_2027021321",
+  "league": "NL",
+  "team": "FC Halifax Town",
+  "opponent": "Worthing",
+  "arena": "The Shay",
+  "city": "Halifax, England",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "NL_2027021322",
+  "league": "NL",
+  "team": "Gateshead",
+  "opponent": "Wealdstone",
+  "arena": "Gateshead International Stadium",
+  "city": "Gateshead, England",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "NL_2027021323",
+  "league": "NL",
+  "team": "Tamworth",
+  "opponent": "Aldershot Town",
+  "arena": "The Lamb Ground",
+  "city": "Tamworth, England",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "NL_2027021324",
+  "league": "NL",
+  "team": "Yeovil Town",
+  "opponent": "Kidderminster Harriers",
+  "arena": "Huish Park",
+  "city": "Yeovil, England",
+  "date": "2027-02-13T15:00Z"
+},
+
+{
+  "id": "NL_2027021325",
+  "league": "NL",
+  "team": "Woking",
+  "opponent": "Carlisle United",
+  "arena": "The Laithwaite Community Stadium",
+  "city": "Woking, England",
+  "date": "2027-02-13T17:30Z"
+},
+
+{
+  "id": "NL_2027021626",
+  "league": "NL",
+  "team": "Altrincham",
+  "opponent": "Gateshead",
+  "arena": " The J. Davidson Stadium",
+  "city": "Altrincham, England",
+  "date": "2027-02-16T19:45Z"
+},
+
+{
+  "id": "NL_2027021627",
+  "league": "NL",
+  "team": "Boston United",
+  "opponent": "FC Halifax Town",
+  "arena": "Jakemans Community Stadium",
+  "city": "Boston, England",
+  "date": "2027-02-16T19:45Z"
+},
+
+{
+  "id": "NL_2027021628",
+  "league": "NL",
+  "team": "Carlisle United",
+  "opponent": "AFC Fylde",
+  "arena": "Brunton Park",
+  "city": "Carlisle, England",
+  "date": "2027-02-16T19:45Z"
+},
+
+{
+  "id": "NL_2027021629",
+  "league": "NL",
+  "team": "Harrogate Town",
+  "opponent": "Hartlepool United",
+  "arena": "Marcy Fitness Stadium",
+  "city": "Harrogate, England",
+  "date": "2027-02-16T19:45Z"
+},
+
+{
+  "id": "NL_2027021630",
+  "league": "NL",
+  "team": "Kidderminster Harriers",
+  "opponent": "Boreham Wood",
+  "arena": "Aggborough",
+  "city": "Kidderminster, England",
+  "date": "2027-02-16T19:45Z"
+},
+
+{
+  "id": "NL_2027021631",
+  "league": "NL",
+  "team": "Scunthorpe United",
+  "opponent": "Barrow",
+  "arena": "Glanford Park",
+  "city": "Scunthorpe, England",
+  "date": "2027-02-16T19:45Z"
+},
+
+{
+  "id": "NL_2027021632",
+  "league": "NL",
+  "team": "Southend United",
+  "opponent": "Eastleigh",
+  "arena": "Roots Hall",
+  "city": "Southend-on-Sea, England",
+  "date": "2027-02-16T19:45Z"
+},
+
+{
+  "id": "NL_2027021633",
+  "league": "NL",
+  "team": "Sutton United",
+  "opponent": "Tamworth",
+  "arena": "VBS Community Stadium",
+  "city": "Sutton, England",
+  "date": "2027-02-16T19:45Z"
+},
+
+{
+  "id": "NL_2027021634",
+  "league": "NL",
+  "team": "Wealdstone",
+  "opponent": "Forest Green Rovers",
+  "arena": "Grosvenor Vale",
+  "city": "Ruislip, England",
+  "date": "2027-02-16T19:45Z"
+},
+
+{
+  "id": "NL_2027021735",
+  "league": "NL",
+  "team": "Aldershot Town",
+  "opponent": "Hornchurch",
+  "arena": "The Recreation Ground",
+  "city": "Aldershot, England",
+  "date": "2027-02-17T19:45Z"
+},
+
+{
+  "id": "NL_2027021736",
+  "league": "NL",
+  "team": "Solihull Moors",
+  "opponent": "Woking",
+  "arena": "Damson Park",
+  "city": "Solihull, England",
+  "date": "2027-02-17T19:45Z"
+},
+
+{
+  "id": "NL_2027021737",
+  "league": "NL",
+  "team": "Worthing",
+  "opponent": "Yeovil Town",
+  "arena": "Woodside Road",
+  "city": "Worthing, England",
+  "date": "2027-02-17T19:45Z"
+},
+
+{
+  "id": "NL_2027021938",
+  "league": "NL",
+  "team": "Wealdstone",
+  "opponent": "Tamworth",
+  "arena": "Grosvenor Vale",
+  "city": "Ruislip, England",
+  "date": "2027-02-19T19:45Z"
+},
+
+{
+  "id": "NL_2027022039",
+  "league": "NL",
+  "team": "Aldershot Town",
+  "opponent": "Barrow",
+  "arena": "The Recreation Ground",
+  "city": "Aldershot, England",
+  "date": "2027-02-20T12:30Z"
+},
+
+{
+  "id": "NL_2027022040",
+  "league": "NL",
+  "team": "Southend United",
+  "opponent": "Gateshead",
+  "arena": "Roots Hall",
+  "city": "Southend-on-Sea, England",
+  "date": "2027-02-20T12:30Z"
+},
+
+{
+  "id": "NL_2027022041",
+  "league": "NL",
+  "team": "Altrincham",
+  "opponent": "AFC Fylde",
+  "arena": " The J. Davidson Stadium",
+  "city": "Altrincham, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "NL_2027022042",
+  "league": "NL",
+  "team": "Boston United",
+  "opponent": "Forest Green Rovers",
+  "arena": "Jakemans Community Stadium",
+  "city": "Boston, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "NL_2027022043",
+  "league": "NL",
+  "team": "Carlisle United",
+  "opponent": "Eastleigh",
+  "arena": "Brunton Park",
+  "city": "Carlisle, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "NL_2027022044",
+  "league": "NL",
+  "team": "Kidderminster Harriers",
+  "opponent": "Woking",
+  "arena": "Aggborough",
+  "city": "Kidderminster, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "NL_2027022045",
+  "league": "NL",
+  "team": "Scunthorpe United",
+  "opponent": "Hornchurch",
+  "arena": "Glanford Park",
+  "city": "Scunthorpe, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "NL_2027022046",
+  "league": "NL",
+  "team": "Solihull Moors",
+  "opponent": "Yeovil Town",
+  "arena": "Damson Park",
+  "city": "Solihull, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "NL_2027022047",
+  "league": "NL",
+  "team": "Sutton United",
+  "opponent": "FC Halifax Town",
+  "arena": "VBS Community Stadium",
+  "city": "Sutton, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "NL_2027022048",
+  "league": "NL",
+  "team": "Worthing",
+  "opponent": "Hartlepool United",
+  "arena": "Woodside Road",
+  "city": "Worthing, England",
+  "date": "2027-02-20T15:00Z"
+},
+
+{
+  "id": "NL_2027022049",
+  "league": "NL",
+  "team": "Harrogate Town",
+  "opponent": "Boreham Wood",
+  "arena": "Marcy Fitness Stadium",
+  "city": "Harrogate, England",
+  "date": "2027-02-20T17:30Z"
+},
+
+{
+  "id": "NL_2027022350",
+  "league": "NL",
+  "team": "Boreham Wood",
+  "opponent": "Scunthorpe United",
+  "arena": "Meadow Park",
+  "city": "Borehamwood, England",
+  "date": "2027-02-23T19:00Z"
+},
+
+{
+  "id": "NL_2027022351",
+  "league": "NL",
+  "team": "AFC Fylde",
+  "opponent": "Harrogate Town",
+  "arena": "Mill Farm",
+  "city": "Preston, England",
+  "date": "2027-02-23T19:45Z"
+},
+
+{
+  "id": "NL_2027022352",
+  "league": "NL",
+  "team": "Barrow",
+  "opponent": "Solihull Moors",
+  "arena": "Holker Street",
+  "city": "Barrow-in-Furness, England",
+  "date": "2027-02-23T19:45Z"
+},
+
+{
+  "id": "NL_2027022353",
+  "league": "NL",
+  "team": "Eastleigh",
+  "opponent": "Sutton United",
+  "arena": "Silverlake Stadium",
+  "city": "Eastleigh, England",
+  "date": "2027-02-23T19:45Z"
+},
+
+{
+  "id": "NL_2027022354",
+  "league": "NL",
+  "team": "FC Halifax Town",
+  "opponent": "Wealdstone",
+  "arena": "The Shay",
+  "city": "Halifax, England",
+  "date": "2027-02-23T19:45Z"
+},
+
+{
+  "id": "NL_2027022355",
+  "league": "NL",
+  "team": "Forest Green Rovers",
+  "opponent": "Carlisle United",
+  "arena": "The Bolt New Lawn",
+  "city": "Stroud, England",
+  "date": "2027-02-23T19:45Z"
+},
+
+{
+  "id": "NL_2027022356",
+  "league": "NL",
+  "team": "Gateshead",
+  "opponent": "Kidderminster Harriers",
+  "arena": "Gateshead International Stadium",
+  "city": "Gateshead, England",
+  "date": "2027-02-23T19:45Z"
+},
+
+{
+  "id": "NL_2027022357",
+  "league": "NL",
+  "team": "Hartlepool United",
+  "opponent": "Altrincham",
+  "arena": "Victoria Park",
+  "city": "Hartlepool, England",
+  "date": "2027-02-23T19:45Z"
+},
+
+{
+  "id": "NL_2027022358",
+  "league": "NL",
+  "team": "Tamworth",
+  "opponent": "Southend United",
+  "arena": "The Lamb Ground",
+  "city": "Tamworth, England",
+  "date": "2027-02-23T19:45Z"
+},
+
+{
+  "id": "NL_2027022359",
+  "league": "NL",
+  "team": "Yeovil Town",
+  "opponent": "Aldershot Town",
+  "arena": "Huish Park",
+  "city": "Yeovil, England",
+  "date": "2027-02-23T19:45Z"
+},
+
+{
+  "id": "NL_2027022460",
+  "league": "NL",
+  "team": "Hornchurch",
+  "opponent": "Worthing",
+  "arena": "Hornchurch Stadium",
+  "city": "Upminster, England",
+  "date": "2027-02-24T19:45Z"
+},
+
+{
+  "id": "NL_2027022461",
+  "league": "NL",
+  "team": "Woking",
+  "opponent": "Boston United",
+  "arena": "The Laithwaite Community Stadium",
+  "city": "Woking, England",
+  "date": "2027-02-24T19:45Z"
+},
+
+{
+  "id": "NL_2027022662",
+  "league": "NL",
+  "team": "Tamworth",
+  "opponent": "FC Halifax Town",
+  "arena": "The Lamb Ground",
+  "city": "Tamworth, England",
+  "date": "2027-02-26T19:45Z"
+},
+
+{
+  "id": "NL_2027022763",
+  "league": "NL",
+  "team": "Hornchurch",
+  "opponent": "Carlisle United",
+  "arena": "Hornchurch Stadium",
+  "city": "Upminster, England",
+  "date": "2027-02-27T12:30Z"
+},
+
+{
+  "id": "NL_2027022764",
+  "league": "NL",
+  "team": "Aldershot Town",
+  "opponent": "Kidderminster Harriers",
+  "arena": "The Recreation Ground",
+  "city": "Aldershot, England",
+  "date": "2027-02-27T12:30Z"
+},
+
+{
+  "id": "NL_2027022765",
+  "league": "NL",
+  "team": "AFC Fylde",
+  "opponent": "Woking",
+  "arena": "Mill Farm",
+  "city": "Preston, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "NL_2027022766",
+  "league": "NL",
+  "team": "Altrincham",
+  "opponent": "Boston United",
+  "arena": " The J. Davidson Stadium",
+  "city": "Altrincham, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "NL_2027022767",
+  "league": "NL",
+  "team": "Barrow",
+  "opponent": "Harrogate Town",
+  "arena": "Holker Street",
+  "city": "Barrow-in-Furness, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "NL_2027022768",
+  "league": "NL",
+  "team": "Boreham Wood",
+  "opponent": "Forest Green Rovers",
+  "arena": "Meadow Park",
+  "city": "Borehamwood, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "NL_2027022769",
+  "league": "NL",
+  "team": "Hartlepool United",
+  "opponent": "Sutton United",
+  "arena": "Victoria Park",
+  "city": "Hartlepool, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "NL_2027022770",
+  "league": "NL",
+  "team": "Scunthorpe United",
+  "opponent": "Eastleigh",
+  "arena": "Glanford Park",
+  "city": "Scunthorpe, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "NL_2027022771",
+  "league": "NL",
+  "team": "Southend United",
+  "opponent": "Solihull Moors",
+  "arena": "Roots Hall",
+  "city": "Southend-on-Sea, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "NL_2027022772",
+  "league": "NL",
+  "team": "Wealdstone",
+  "opponent": "Worthing",
+  "arena": "Grosvenor Vale",
+  "city": "Ruislip, England",
+  "date": "2027-02-27T15:00Z"
+},
+
+{
+  "id": "NL_2027022773",
+  "league": "NL",
+  "team": "Gateshead",
+  "opponent": "Yeovil Town",
+  "arena": "Gateshead International Stadium",
+  "city": "Gateshead, England",
+  "date": "2027-02-27T17:30Z"
+},
+
+{
+  "id": "NL_2027030501",
+  "league": "NL",
+  "team": "FC Halifax Town",
+  "opponent": "Altrincham",
+  "arena": "The Shay",
+  "city": "Halifax, England",
+  "date": "2027-03-05T19:45Z"
+},
+
+{
+  "id": "NL_2027030602",
+  "league": "NL",
+  "team": "Solihull Moors",
+  "opponent": "Scunthorpe United",
+  "arena": "Damson Park",
+  "city": "Solihull, England",
+  "date": "2027-03-06T12:30Z"
+},
+
+{
+  "id": "NL_2027030603",
+  "league": "NL",
+  "team": "Sutton United",
+  "opponent": "Gateshead",
+  "arena": "VBS Community Stadium",
+  "city": "Sutton, England",
+  "date": "2027-03-06T12:30Z"
+},
+
+{
+  "id": "NL_2027030604",
+  "league": "NL",
+  "team": "Boston United",
+  "opponent": "Boreham Wood",
+  "arena": "Jakemans Community Stadium",
+  "city": "Boston, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "NL_2027030605",
+  "league": "NL",
+  "team": "Carlisle United",
+  "opponent": "Wealdstone",
+  "arena": "Brunton Park",
+  "city": "Carlisle, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "NL_2027030606",
+  "league": "NL",
+  "team": "Eastleigh",
+  "opponent": "Hartlepool United",
+  "arena": "Silverlake Stadium",
+  "city": "Eastleigh, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "NL_2027030607",
+  "league": "NL",
+  "team": "Forest Green Rovers",
+  "opponent": "AFC Fylde",
+  "arena": "The Bolt New Lawn",
+  "city": "Stroud, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "NL_2027030608",
+  "league": "NL",
+  "team": "Harrogate Town",
+  "opponent": "Aldershot Town",
+  "arena": "Marcy Fitness Stadium",
+  "city": "Harrogate, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "NL_2027030609",
+  "league": "NL",
+  "team": "Woking",
+  "opponent": "Hornchurch",
+  "arena": "The Laithwaite Community Stadium",
+  "city": "Woking, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "NL_2027030610",
+  "league": "NL",
+  "team": "Worthing",
+  "opponent": "Tamworth",
+  "arena": "Woodside Road",
+  "city": "Worthing, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "NL_2027030611",
+  "league": "NL",
+  "team": "Yeovil Town",
+  "opponent": "Barrow",
+  "arena": "Huish Park",
+  "city": "Yeovil, England",
+  "date": "2027-03-06T15:00Z"
+},
+
+{
+  "id": "NL_2027030612",
+  "league": "NL",
+  "team": "Kidderminster Harriers",
+  "opponent": "Southend United",
+  "arena": "Aggborough",
+  "city": "Kidderminster, England",
+  "date": "2027-03-06T17:30Z"
+},
+
+{
+  "id": "NL_2027030913",
+  "league": "NL",
+  "team": "Boreham Wood",
+  "opponent": "Worthing",
+  "arena": "Meadow Park",
+  "city": "Borehamwood, England",
+  "date": "2027-03-09T19:00Z"
+},
+
+{
+  "id": "NL_2027030914",
+  "league": "NL",
+  "team": "AFC Fylde",
+  "opponent": "Solihull Moors",
+  "arena": "Mill Farm",
+  "city": "Preston, England",
+  "date": "2027-03-09T19:45Z"
+},
+
+{
+  "id": "NL_2027030915",
+  "league": "NL",
+  "team": "Hornchurch",
+  "opponent": "Boston United",
+  "arena": "Hornchurch Stadium",
+  "city": "Upminster, England",
+  "date": "2027-03-09T19:45Z"
+},
+
+{
+  "id": "NL_2027030916",
+  "league": "NL",
+  "team": "Altrincham",
+  "opponent": "Forest Green Rovers",
+  "arena": " The J. Davidson Stadium",
+  "city": "Altrincham, England",
+  "date": "2027-03-09T19:45Z"
+},
+
+{
+  "id": "NL_2027030917",
+  "league": "NL",
+  "team": "Barrow",
+  "opponent": "Kidderminster Harriers",
+  "arena": "Holker Street",
+  "city": "Barrow-in-Furness, England",
+  "date": "2027-03-09T19:45Z"
+},
+
+{
+  "id": "NL_2027030918",
+  "league": "NL",
+  "team": "Gateshead",
+  "opponent": "Harrogate Town",
+  "arena": "Gateshead International Stadium",
+  "city": "Gateshead, England",
+  "date": "2027-03-09T19:45Z"
+},
+
+{
+  "id": "NL_2027030919",
+  "league": "NL",
+  "team": "Scunthorpe United",
+  "opponent": "Carlisle United",
+  "arena": "Glanford Park",
+  "city": "Scunthorpe, England",
+  "date": "2027-03-09T19:45Z"
+},
+
+{
+  "id": "NL_2027030920",
+  "league": "NL",
+  "team": "Southend United",
+  "opponent": "Woking",
+  "arena": "Roots Hall",
+  "city": "Southend-on-Sea, England",
+  "date": "2027-03-09T19:45Z"
+},
+
+{
+  "id": "NL_2027030921",
+  "league": "NL",
+  "team": "Tamworth",
+  "opponent": "Yeovil Town",
+  "arena": "The Lamb Ground",
+  "city": "Tamworth, England",
+  "date": "2027-03-09T19:45Z"
+},
+
+{
+  "id": "NL_2027030922",
+  "league": "NL",
+  "team": "Wealdstone",
+  "opponent": "Sutton United",
+  "arena": "Grosvenor Vale",
+  "city": "Ruislip, England",
+  "date": "2027-03-09T19:45Z"
+},
+
+{
+  "id": "NL_2027031023",
+  "league": "NL",
+  "team": "Aldershot Town",
+  "opponent": "Eastleigh",
+  "arena": "The Recreation Ground",
+  "city": "Aldershot, England",
+  "date": "2027-03-10T19:45Z"
+},
+
+{
+  "id": "NL_2027031024",
+  "league": "NL",
+  "team": "Hartlepool United",
+  "opponent": "FC Halifax Town",
+  "arena": "Victoria Park",
+  "city": "Hartlepool, England",
+  "date": "2027-03-10T19:45Z"
+},
+
+{
+  "id": "NL_2027031225",
+  "league": "NL",
+  "team": "Yeovil Town",
+  "opponent": "Southend United",
+  "arena": "Huish Park",
+  "city": "Yeovil, England",
+  "date": "2027-03-12T19:45Z"
+},
+
+{
+  "id": "NL_2027031326",
+  "league": "NL",
+  "team": "Forest Green Rovers",
+  "opponent": "Hornchurch",
+  "arena": "The Bolt New Lawn",
+  "city": "Stroud, England",
+  "date": "2027-03-13T12:30Z"
+},
+
+{
+  "id": "NL_2027031327",
+  "league": "NL",
+  "team": "Worthing",
+  "opponent": "AFC Fylde",
+  "arena": "Woodside Road",
+  "city": "Worthing, England",
+  "date": "2027-03-13T12:30Z"
+},
+
+{
+  "id": "NL_2027031328",
+  "league": "NL",
+  "team": "Boston United",
+  "opponent": "Tamworth",
+  "arena": "Jakemans Community Stadium",
+  "city": "Boston, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "NL_2027031329",
+  "league": "NL",
+  "team": "Eastleigh",
+  "opponent": "Altrincham",
+  "arena": "Silverlake Stadium",
+  "city": "Eastleigh, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "NL_2027031330",
+  "league": "NL",
+  "team": "FC Halifax Town",
+  "opponent": "Aldershot Town",
+  "arena": "The Shay",
+  "city": "Halifax, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "NL_2027031331",
+  "league": "NL",
+  "team": "Harrogate Town",
+  "opponent": "Scunthorpe United",
+  "arena": "Marcy Fitness Stadium",
+  "city": "Harrogate, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "NL_2027031332",
+  "league": "NL",
+  "team": "Kidderminster Harriers",
+  "opponent": "Wealdstone",
+  "arena": "Aggborough",
+  "city": "Kidderminster, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "NL_2027031333",
+  "league": "NL",
+  "team": "Solihull Moors",
+  "opponent": "Gateshead",
+  "arena": "Damson Park",
+  "city": "Solihull, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "NL_2027031334",
+  "league": "NL",
+  "team": "Sutton United",
+  "opponent": "Barrow",
+  "arena": "VBS Community Stadium",
+  "city": "Sutton, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "NL_2027031335",
+  "league": "NL",
+  "team": "Woking",
+  "opponent": "Hartlepool United",
+  "arena": "The Laithwaite Community Stadium",
+  "city": "Woking, England",
+  "date": "2027-03-13T15:00Z"
+},
+
+{
+  "id": "NL_2027031336",
+  "league": "NL",
+  "team": "Carlisle United",
+  "opponent": "Boreham Wood",
+  "arena": "Brunton Park",
+  "city": "Carlisle, England",
+  "date": "2027-03-13T17:30Z"
+},
+
+{
+  "id": "NL_2027032037",
+  "league": "NL",
+  "team": "AFC Fylde",
+  "opponent": "Yeovil Town",
+  "arena": "Mill Farm",
+  "city": "Preston, England",
+  "date": "2027-03-20T12:30Z"
+},
+
+{
+  "id": "NL_2027032038",
+  "league": "NL",
+  "team": "Hornchurch",
+  "opponent": "FC Halifax Town",
+  "arena": "Hornchurch Stadium",
+  "city": "Upminster, England",
+  "date": "2027-03-20T12:30Z"
+},
+
+{
+  "id": "NL_2027032039",
+  "league": "NL",
+  "team": "Aldershot Town",
+  "opponent": "Solihull Moors",
+  "arena": "The Recreation Ground",
+  "city": "Aldershot, England",
+  "date": "2027-03-20T12:30Z"
+},
+
+{
+  "id": "NL_2027032040",
+  "league": "NL",
+  "team": "Altrincham",
+  "opponent": "Woking",
+  "arena": " The J. Davidson Stadium",
+  "city": "Altrincham, England",
+  "date": "2027-03-20T12:30Z"
+},
+
+{
+  "id": "NL_2027032041",
+  "league": "NL",
+  "team": "Barrow",
+  "opponent": "Worthing",
+  "arena": "Holker Street",
+  "city": "Barrow-in-Furness, England",
+  "date": "2027-03-20T12:30Z"
+},
+
+{
+  "id": "NL_2027032042",
+  "league": "NL",
+  "team": "Boreham Wood",
+  "opponent": "Eastleigh",
+  "arena": "Meadow Park",
+  "city": "Borehamwood, England",
+  "date": "2027-03-20T12:30Z"
+},
+
+{
+  "id": "NL_2027032043",
+  "league": "NL",
+  "team": "Gateshead",
+  "opponent": "Forest Green Rovers",
+  "arena": "Gateshead International Stadium",
+  "city": "Gateshead, England",
+  "date": "2027-03-20T12:30Z"
+},
+
+{
+  "id": "NL_2027032044",
+  "league": "NL",
+  "team": "Hartlepool United",
+  "opponent": "Kidderminster Harriers",
+  "arena": "Victoria Park",
+  "city": "Hartlepool, England",
+  "date": "2027-03-20T12:30Z"
+},
+
+{
+  "id": "NL_2027032045",
+  "league": "NL",
+  "team": "Scunthorpe United",
+  "opponent": "Sutton United",
+  "arena": "Glanford Park",
+  "city": "Scunthorpe, England",
+  "date": "2027-03-20T12:30Z"
+},
+
+{
+  "id": "NL_2027032046",
+  "league": "NL",
+  "team": "Southend United",
+  "opponent": "Carlisle United",
+  "arena": "Roots Hall",
+  "city": "Southend-on-Sea, England",
+  "date": "2027-03-20T12:30Z"
+},
+
+{
+  "id": "NL_2027032047",
+  "league": "NL",
+  "team": "Tamworth",
+  "opponent": "Harrogate Town",
+  "arena": "The Lamb Ground",
+  "city": "Tamworth, England",
+  "date": "2027-03-20T12:30Z"
+},
+
+{
+  "id": "NL_2027032048",
+  "league": "NL",
+  "team": "Wealdstone",
+  "opponent": "Boston United",
+  "arena": "Grosvenor Vale",
+  "city": "Ruislip, England",
+  "date": "2027-03-20T12:30Z"
+},
+
+{
+  "id": "NL_2027032649",
+  "league": "NL",
+  "team": "Aldershot Town",
+  "opponent": "Worthing",
+  "arena": "The Recreation Ground",
+  "city": "Aldershot, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "NL_2027032650",
+  "league": "NL",
+  "team": "Barrow",
+  "opponent": "Altrincham",
+  "arena": "Holker Street",
+  "city": "Barrow-in-Furness, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "NL_2027032651",
+  "league": "NL",
+  "team": "Boreham Wood",
+  "opponent": "Hornchurch",
+  "arena": "Meadow Park",
+  "city": "Borehamwood, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "NL_2027032652",
+  "league": "NL",
+  "team": "Eastleigh",
+  "opponent": "Wealdstone",
+  "arena": "Silverlake Stadium",
+  "city": "Eastleigh, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "NL_2027032653",
+  "league": "NL",
+  "team": "Gateshead",
+  "opponent": "AFC Fylde",
+  "arena": "Gateshead International Stadium",
+  "city": "Gateshead, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "NL_2027032654",
+  "league": "NL",
+  "team": "Harrogate Town",
+  "opponent": "Boston United",
+  "arena": "Marcy Fitness Stadium",
+  "city": "Harrogate, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "NL_2027032655",
+  "league": "NL",
+  "team": "Hartlepool United",
+  "opponent": "Carlisle United",
+  "arena": "Victoria Park",
+  "city": "Hartlepool, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "NL_2027032656",
+  "league": "NL",
+  "team": "Kidderminster Harriers",
+  "opponent": "Tamworth",
+  "arena": "Aggborough",
+  "city": "Kidderminster, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "NL_2027032657",
+  "league": "NL",
+  "team": "Scunthorpe United",
+  "opponent": "FC Halifax Town",
+  "arena": "Glanford Park",
+  "city": "Scunthorpe, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "NL_2027032658",
+  "league": "NL",
+  "team": "Solihull Moors",
+  "opponent": "Forest Green Rovers",
+  "arena": "Damson Park",
+  "city": "Solihull, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "NL_2027032659",
+  "league": "NL",
+  "team": "Southend United",
+  "opponent": "Sutton United",
+  "arena": "Roots Hall",
+  "city": "Southend-on-Sea, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "NL_2027032660",
+  "league": "NL",
+  "team": "Yeovil Town",
+  "opponent": "Woking",
+  "arena": "Huish Park",
+  "city": "Yeovil, England",
+  "date": "2027-03-26T15:00Z"
+},
+
+{
+  "id": "NL_2027032961",
+  "league": "NL",
+  "team": "AFC Fylde",
+  "opponent": "Barrow",
+  "arena": "Mill Farm",
+  "city": "Preston, England",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "NL_2027032962",
+  "league": "NL",
+  "team": "Hornchurch",
+  "opponent": "Southend United",
+  "arena": "Hornchurch Stadium",
+  "city": "Upminster, England",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "NL_2027032963",
+  "league": "NL",
+  "team": "Altrincham",
+  "opponent": "Scunthorpe United",
+  "arena": " The J. Davidson Stadium",
+  "city": "Altrincham, England",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "NL_2027032964",
+  "league": "NL",
+  "team": "Boston United",
+  "opponent": "Hartlepool United",
+  "arena": "Jakemans Community Stadium",
+  "city": "Boston, England",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "NL_2027032965",
+  "league": "NL",
+  "team": "Carlisle United",
+  "opponent": "Gateshead",
+  "arena": "Brunton Park",
+  "city": "Carlisle, England",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "NL_2027032966",
+  "league": "NL",
+  "team": "FC Halifax Town",
+  "opponent": "Harrogate Town",
+  "arena": "The Shay",
+  "city": "Halifax, England",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "NL_2027032967",
+  "league": "NL",
+  "team": "Forest Green Rovers",
+  "opponent": "Kidderminster Harriers",
+  "arena": "The Bolt New Lawn",
+  "city": "Stroud, England",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "NL_2027032968",
+  "league": "NL",
+  "team": "Sutton United",
+  "opponent": "Yeovil Town",
+  "arena": "VBS Community Stadium",
+  "city": "Sutton, England",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "NL_2027032969",
+  "league": "NL",
+  "team": "Tamworth",
+  "opponent": "Solihull Moors",
+  "arena": "The Lamb Ground",
+  "city": "Tamworth, England",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "NL_2027032970",
+  "league": "NL",
+  "team": "Wealdstone",
+  "opponent": "Boreham Wood",
+  "arena": "Grosvenor Vale",
+  "city": "Ruislip, England",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "NL_2027032971",
+  "league": "NL",
+  "team": "Woking",
+  "opponent": "Aldershot Town",
+  "arena": "The Laithwaite Community Stadium",
+  "city": "Woking, England",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "NL_2027032972",
+  "league": "NL",
+  "team": "Worthing",
+  "opponent": "Eastleigh",
+  "arena": "Woodside Road",
+  "city": "Worthing, England",
+  "date": "2027-03-29T14:00Z"
+},
+
+{
+  "id": "NL_2027040301",
+  "league": "NL",
+  "team": "Hornchurch",
+  "opponent": "AFC Fylde",
+  "arena": "Hornchurch Stadium",
+  "city": "Upminster, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "NL_2027040302",
+  "league": "NL",
+  "team": "Carlisle United",
+  "opponent": "Altrincham",
+  "arena": "Brunton Park",
+  "city": "Carlisle, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "NL_2027040303",
+  "league": "NL",
+  "team": "Eastleigh",
+  "opponent": "Barrow",
+  "arena": "Silverlake Stadium",
+  "city": "Eastleigh, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "NL_2027040304",
+  "league": "NL",
+  "team": "Gateshead",
+  "opponent": "Aldershot Town",
+  "arena": "Gateshead International Stadium",
+  "city": "Gateshead, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "NL_2027040305",
+  "league": "NL",
+  "team": "Harrogate Town",
+  "opponent": "Forest Green Rovers",
+  "arena": "Marcy Fitness Stadium",
+  "city": "Harrogate, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "NL_2027040306",
+  "league": "NL",
+  "team": "Hartlepool United",
+  "opponent": "Boreham Wood",
+  "arena": "Victoria Park",
+  "city": "Hartlepool, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "NL_2027040307",
+  "league": "NL",
+  "team": "Kidderminster Harriers",
+  "opponent": "Solihull Moors",
+  "arena": "Aggborough",
+  "city": "Kidderminster, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "NL_2027040308",
+  "league": "NL",
+  "team": "Scunthorpe United",
+  "opponent": "Boston United",
+  "arena": "Glanford Park",
+  "city": "Scunthorpe, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "NL_2027040309",
+  "league": "NL",
+  "team": "Southend United",
+  "opponent": "Wealdstone",
+  "arena": "Roots Hall",
+  "city": "Southend-on-Sea, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "NL_2027040310",
+  "league": "NL",
+  "team": "Sutton United",
+  "opponent": "Worthing",
+  "arena": "VBS Community Stadium",
+  "city": "Sutton, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "NL_2027040311",
+  "league": "NL",
+  "team": "Woking",
+  "opponent": "Tamworth",
+  "arena": "The Laithwaite Community Stadium",
+  "city": "Woking, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "NL_2027040312",
+  "league": "NL",
+  "team": "Yeovil Town",
+  "opponent": "FC Halifax Town",
+  "arena": "Huish Park",
+  "city": "Yeovil, England",
+  "date": "2027-04-03T14:00Z"
+},
+
+{
+  "id": "NL_2027041013",
+  "league": "NL",
+  "team": "AFC Fylde",
+  "opponent": "Eastleigh",
+  "arena": "Mill Farm",
+  "city": "Preston, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "NL_2027041014",
+  "league": "NL",
+  "team": "Aldershot Town",
+  "opponent": "Southend United",
+  "arena": "The Recreation Ground",
+  "city": "Aldershot, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "NL_2027041015",
+  "league": "NL",
+  "team": "Altrincham",
+  "opponent": "Harrogate Town",
+  "arena": " The J. Davidson Stadium",
+  "city": "Altrincham, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "NL_2027041016",
+  "league": "NL",
+  "team": "Barrow",
+  "opponent": "Gateshead",
+  "arena": "Holker Street",
+  "city": "Barrow-in-Furness, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "NL_2027041017",
+  "league": "NL",
+  "team": "Boreham Wood",
+  "opponent": "Yeovil Town",
+  "arena": "Meadow Park",
+  "city": "Borehamwood, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "NL_2027041018",
+  "league": "NL",
+  "team": "Boston United",
+  "opponent": "Carlisle United",
+  "arena": "Jakemans Community Stadium",
+  "city": "Boston, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "NL_2027041019",
+  "league": "NL",
+  "team": "FC Halifax Town",
+  "opponent": "Kidderminster Harriers",
+  "arena": "The Shay",
+  "city": "Halifax, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "NL_2027041020",
+  "league": "NL",
+  "team": "Forest Green Rovers",
+  "opponent": "Woking",
+  "arena": "The Bolt New Lawn",
+  "city": "Stroud, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "NL_2027041021",
+  "league": "NL",
+  "team": "Solihull Moors",
+  "opponent": "Sutton United",
+  "arena": "Damson Park",
+  "city": "Solihull, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "NL_2027041022",
+  "league": "NL",
+  "team": "Tamworth",
+  "opponent": "Hornchurch",
+  "arena": "The Lamb Ground",
+  "city": "Tamworth, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "NL_2027041023",
+  "league": "NL",
+  "team": "Wealdstone",
+  "opponent": "Hartlepool United",
+  "arena": "Grosvenor Vale",
+  "city": "Ruislip, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "NL_2027041024",
+  "league": "NL",
+  "team": "Worthing",
+  "opponent": "Scunthorpe United",
+  "arena": "Woodside Road",
+  "city": "Worthing, England",
+  "date": "2027-04-10T14:00Z"
+},
+
+{
+  "id": "NL_2027041725",
+  "league": "NL",
+  "team": "AFC Fylde",
+  "opponent": "Sutton United",
+  "arena": "Mill Farm",
+  "city": "Preston, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "NL_2027041726",
+  "league": "NL",
+  "team": "Hornchurch",
+  "opponent": "Gateshead",
+  "arena": "Hornchurch Stadium",
+  "city": "Upminster, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "NL_2027041727",
+  "league": "NL",
+  "team": "Altrincham",
+  "opponent": "Tamworth",
+  "arena": " The J. Davidson Stadium",
+  "city": "Altrincham, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "NL_2027041728",
+  "league": "NL",
+  "team": "Boreham Wood",
+  "opponent": "Barrow",
+  "arena": "Meadow Park",
+  "city": "Borehamwood, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "NL_2027041729",
+  "league": "NL",
+  "team": "Boston United",
+  "opponent": "Worthing",
+  "arena": "Jakemans Community Stadium",
+  "city": "Boston, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "NL_2027041730",
+  "league": "NL",
+  "team": "Carlisle United",
+  "opponent": "FC Halifax Town",
+  "arena": "Brunton Park",
+  "city": "Carlisle, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "NL_2027041731",
+  "league": "NL",
+  "team": "Eastleigh",
+  "opponent": "Solihull Moors",
+  "arena": "Silverlake Stadium",
+  "city": "Eastleigh, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "NL_2027041732",
+  "league": "NL",
+  "team": "Forest Green Rovers",
+  "opponent": "Aldershot Town",
+  "arena": "The Bolt New Lawn",
+  "city": "Stroud, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "NL_2027041733",
+  "league": "NL",
+  "team": "Harrogate Town",
+  "opponent": "Southend United",
+  "arena": "Marcy Fitness Stadium",
+  "city": "Harrogate, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "NL_2027041734",
+  "league": "NL",
+  "team": "Hartlepool United",
+  "opponent": "Yeovil Town",
+  "arena": "Victoria Park",
+  "city": "Hartlepool, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "NL_2027041735",
+  "league": "NL",
+  "team": "Scunthorpe United",
+  "opponent": "Kidderminster Harriers",
+  "arena": "Glanford Park",
+  "city": "Scunthorpe, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "NL_2027041736",
+  "league": "NL",
+  "team": "Woking",
+  "opponent": "Wealdstone",
+  "arena": "The Laithwaite Community Stadium",
+  "city": "Woking, England",
+  "date": "2027-04-17T14:00Z"
+},
+
+{
+  "id": "NL_2027042437",
+  "league": "NL",
+  "team": "Aldershot Town",
+  "opponent": "AFC Fylde",
+  "arena": "The Recreation Ground",
+  "city": "Aldershot, England",
+  "date": "2027-04-24T11:30Z"
+},
+
+{
+  "id": "NL_2027042438",
+  "league": "NL",
+  "team": "Barrow",
+  "opponent": "Woking",
+  "arena": "Holker Street",
+  "city": "Barrow-in-Furness, England",
+  "date": "2027-04-24T11:30Z"
+},
+
+{
+  "id": "NL_2027042439",
+  "league": "NL",
+  "team": "FC Halifax Town",
+  "opponent": "Eastleigh",
+  "arena": "The Shay",
+  "city": "Halifax, England",
+  "date": "2027-04-24T11:30Z"
+},
+
+{
+  "id": "NL_2027042440",
+  "league": "NL",
+  "team": "Gateshead",
+  "opponent": "Boreham Wood",
+  "arena": "Gateshead International Stadium",
+  "city": "Gateshead, England",
+  "date": "2027-04-24T11:30Z"
+},
+
+{
+  "id": "NL_2027042441",
+  "league": "NL",
+  "team": "Kidderminster Harriers",
+  "opponent": "Boston United",
+  "arena": "Aggborough",
+  "city": "Kidderminster, England",
+  "date": "2027-04-24T11:30Z"
+},
+
+{
+  "id": "NL_2027042442",
+  "league": "NL",
+  "team": "Solihull Moors",
+  "opponent": "Hornchurch",
+  "arena": "Damson Park",
+  "city": "Solihull, England",
+  "date": "2027-04-24T11:30Z"
+},
+
+{
+  "id": "NL_2027042443",
+  "league": "NL",
+  "team": "Southend United",
+  "opponent": "Hartlepool United",
+  "arena": "Roots Hall",
+  "city": "Southend-on-Sea, England",
+  "date": "2027-04-24T11:30Z"
+},
+
+{
+  "id": "NL_2027042444",
+  "league": "NL",
+  "team": "Sutton United",
+  "opponent": "Carlisle United",
+  "arena": "VBS Community Stadium",
+  "city": "Sutton, England",
+  "date": "2027-04-24T11:30Z"
+},
+
+{
+  "id": "NL_2027042445",
+  "league": "NL",
+  "team": "Tamworth",
+  "opponent": "Forest Green Rovers",
+  "arena": "The Lamb Ground",
+  "city": "Tamworth, England",
+  "date": "2027-04-24T11:30Z"
+},
+
+{
+  "id": "NL_2027042446",
+  "league": "NL",
+  "team": "Wealdstone",
+  "opponent": "Scunthorpe United",
+  "arena": "Grosvenor Vale",
+  "city": "Ruislip, England",
+  "date": "2027-04-24T11:30Z"
+},
+
+{
+  "id": "NL_2027042447",
+  "league": "NL",
+  "team": "Worthing",
+  "opponent": "Altrincham",
+  "arena": "Woodside Road",
+  "city": "Worthing, England",
+  "date": "2027-04-24T11:30Z"
+},
+
+{
+  "id": "NL_2027042448",
+  "league": "NL",
+  "team": "Yeovil Town",
+  "opponent": "Harrogate Town",
+  "arena": "Huish Park",
+  "city": "Yeovil, England",
+  "date": "2027-04-24T11:30Z"
 }
 ]
