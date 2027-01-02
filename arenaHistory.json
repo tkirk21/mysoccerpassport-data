@@ -607,6 +607,154 @@
   },	
 
 
+
+
+
+  {
+    "currentArena": "New Balance Arena",
+    "teamName": "Atalanta",
+    "league": "SA",
+    "history": [
+      { "name": "Stadio Mario Brumana", "from": "1928-12-23", "to": "1945-06-30" },
+      { "name": "Stadio Comunale di Bergamo", "from": "1945-07-01", "to": "1994-06-30" },
+      { "name": "Stadio Atleti Azzurri d'Italia", "from": "1994-07-01", "to": "2019-06-30" },
+      { "name": "Gewiss Stadium", "from": "2019-07-01", "to": "2025-06-30" },
+      { "name": "Stadio di Bergamo", "from": "2025-07-01", "to": "2025-09-24" },
+      { "name": "New Balance Arena", "from": "2025-09-25", "to": null }
+    ]
+  },
+  {
+    "currentArena": "Stadio Renato Dall'Ara",
+    "teamName": "Bologna",
+    "league": "SA",
+    "history": [
+      { "name": "Stadio Littoriale", "from": "1927-05-29", "to": "1945-06-30" },
+      { "name": "Stadio Comunale di Bologna", "from": "1945-07-01", "to": "1984-06-02" },
+      { "name": "Stadio Renato Dall'Ara", "from": "1984-06-03", "to": null }
+    ]
+  },
+  {
+    "currentArena": "Unipol Domus",
+    "teamName": "Cagliari",
+    "league": "SA",
+    "history": [
+      { "name": "Sardegna Arena", "from": "2017-09-10", "to": "2021-07-22" },
+      { "name": "Unipol Domus", "from": "2021-07-23", "to": null }
+    ]
+  },
+  {
+    "currentArena": "Stadio Artemio Franchi",
+    "teamName": "Fiorentina",
+    "league": "SA",
+    "history": [
+      { "name": "Stadio Giovanni Berta", "from": "1931-09-13", "to": "1945-06-30" },
+      { "name": "Stadio Comunale di Firenze", "from": "1945-07-01", "to": "1991-11-25" },
+      { "name": "Stadio Artemio Franchi", "from": "1991-11-26", "to": null }
+    ]
+  },
+  {
+    "currentArena": "Stadio Luigi Ferraris",
+    "teamName": "Genoa",
+    "league": "SA",
+    "history": [
+      { "name": "Stadio di Via del Piano", "from": "1911-01-22", "to": "1932-12-31" },
+      { "name": "Stadio Luigi Ferraris", "from": "1933-01-01", "to": null }
+    ]
+  },
+  {
+    "currentArena": "Allianz Stadium",
+    "teamName": "Juventus",
+    "league": "SA",
+    "history": [
+      { "name": "Juventus Stadium", "from": "2011-09-08", "to": "2017-06-30" },
+      { "name": "Allianz Stadium", "from": "2017-07-01", "to": null }
+    ]
+  },
+  {
+    "currentArena": "Stadio Olimpico Grande Torino",
+    "teamName": "Juventus",
+    "league": "SA",
+    "history": [
+      { "name": "Stadio Benito Mussolini", "from": "1933-07-01", "to": "1945-06-30" },
+      { "name": "Stadio Comunale di Torino", "from": "1945-07-01", "to": "1986-06-30" },
+      { "name": "Stadio Comunale Vittorio Pozzo", "from": "1986-07-01", "to": "2005-11-28" },
+      { "name": "Stadio Olimpico di Torino", "from": "2005-11-29", "to": "2016-04-18" },
+      { "name": "Stadio Olimpico Grande Torino", "from": "2016-04-19", "to": null }
+    ]
+  },
+  {
+    "currentArena": "Stadio Olimpico",
+    "teamName": "Lazio",
+    "league": "SA",
+    "history": [
+      { "name": "Stadio dei Centomila", "from": "1953-05-17", "to": "1960-06-30" },
+      { "name": "Stadio Olimpico", "from": "1960-07-01", "to": null }
+    ]
+  },
+  {
+    "currentArena": "Stadio Brianteo",
+    "teamName": "Monza",
+    "league": "SA",
+    "history": [
+      { "name": "Stadio Brianteo", "from": "1988-08-28", "to": "2020-09-03" },
+      { "name": "U-Power Stadium", "from": "2020-09-04", "to": "2026-06-30" },
+      { "name": "Stadio Brianteo", "from": "2026-07-01", "to": null }
+    ]
+  },
+  {
+    "currentArena": "Stadio Diego Armando Maradona",
+    "teamName": "Napoli",
+    "league": "SA",
+    "history": [
+      { "name": "Stadio del Sole", "from": "1959-12-06", "to": "1963-06-30" },
+      { "name": "Stadio San Paolo", "from": "1963-07-01", "to": "2020-12-03" },
+      { "name": "Stadio Diego Armando Maradona", "from": "2020-12-04", "to": null }
+    ]
+  },
+  {
+    "currentArena": "Stadio Olimpico",
+    "teamName": "Roma",
+    "league": "SA",
+    "history": [
+      { "name": "Stadio dei Centomila", "from": "1953-05-17", "to": "1960-06-30" },
+      { "name": "Stadio Olimpico", "from": "1960-07-01", "to": null }
+    ]
+  },
+  {
+    "currentArena": "Mapei Stadium",
+    "teamName": "Sassuolo",
+    "league": "SA",
+    "history": [
+      { "name": "Stadio Giglio", "from": "1995-04-15", "to": "2012-03-10" },
+      { "name": "Stadio Città del Tricolore", "from": "2012-03-11", "to": "2013-07-07" },
+      { "name": "Mapei Stadium", "from": "2013-07-08", "to": null }
+    ]
+  },
+  {
+    "currentArena": "Stadio Olimpico Grande Torino",
+    "teamName": "Torino",
+    "league": "SA",
+    "history": [
+      { "name": "Stadio Benito Mussolini", "from": "1933-07-01", "to": "1945-06-30" },
+      { "name": "Stadio Comunale di Torino", "from": "1945-07-01", "to": "1986-06-30" },
+      { "name": "Stadio Comunale Vittorio Pozzo", "from": "1986-07-01", "to": "2005-11-28" },
+      { "name": "Stadio Olimpico di Torino", "from": "2005-11-29", "to": "2016-04-18" },
+      { "name": "Stadio Olimpico Grande Torino", "from": "2016-04-19", "to": null }
+    ]
+  },
+  {
+    "currentArena": "Bluenergy Stadium",
+    "teamName": "Udinese",
+    "league": "SA",
+    "history": [
+      { "name": "Stadio Friuli", "from": "1976-07-01", "to": "2016-01-16" },
+      { "name": "Dacia Arena", "from": "2016-01-17", "to": "2023-06-30" },
+      { "name": "Udinese Arena", "from": "2023-07-01", "to": "2023-09-26" },
+      { "name": "Bluenergy Stadium", "from": "2023-09-27", "to": null }
+    ]
+  },	
+
+
 	
 
 
